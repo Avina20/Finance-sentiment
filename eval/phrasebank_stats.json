@@ -1,0 +1,134 @@
+{
+  "duplicate_examples": [
+    {
+      "ids": [
+        929,
+        930
+      ],
+      "labels": [
+        "neutral",
+        "neutral"
+      ],
+      "sentence": "Ahlstrom 's share is quoted on the NASDAQ OMX Helsinki ."
+    },
+    {
+      "ids": [
+        1027,
+        1028
+      ],
+      "labels": [
+        "neutral",
+        "neutral"
+      ],
+      "sentence": "SSH Communications Security Corporation is headquartered in Helsinki , Finland ."
+    },
+    {
+      "ids": [
+        1409,
+        1410
+      ],
+      "labels": [
+        "neutral",
+        "neutral"
+      ],
+      "sentence": "The company serves customers in various industries , including process and resources , industrial machinery , architecture , building , construction , electrical , transportation , electronics , chemical , petrochemical , energy , and information technology , as well as catering and households ."
+    },
+    {
+      "ids": [
+        519,
+        520
+      ],
+      "labels": [
+        "neutral",
+        "neutral"
+      ],
+      "sentence": "The issuer is solely responsible for the content of this announcement ."
+    },
+    {
+      "ids": [
+        626,
+        627
+      ],
+      "labels": [
+        "neutral",
+        "neutral"
+      ],
+      "sentence": "The report profiles 614 companies including many key and niche players worldwide such as Black & Decker Corporation , Fiskars Corporation , Fiskars Brands , Inc. , Husqvarna Outdoor Products Inc. , K+S Group , Ryobi Technologies , Inc. , The Scotts Miracle-Gro Company , and Van Group , Inc. ."
+    }
+  ],
+  "duplicate_groups_conflicting_labels": 0,
+  "duplicate_sentence_extra_rows": 5,
+  "duplicate_sentence_groups": 5,
+  "label_counts": {
+    "negative": 303,
+    "neutral": 1391,
+    "positive": 570
+  },
+  "mojibake_ids": [
+    7,
+    47,
+    50,
+    54,
+    81,
+    85,
+    135,
+    416,
+    420,
+    450,
+    496,
+    513,
+    635,
+    659,
+    663,
+    683,
+    764,
+    817,
+    918,
+    922,
+    927,
+    968,
+    981,
+    1013,
+    1038,
+    1139,
+    1149,
+    1163,
+    1216,
+    1266,
+    1280,
+    1287,
+    1288,
+    1346,
+    1577,
+    1578,
+    1579,
+    1601,
+    1785,
+    1852,
+    1910,
+    1941,
+    2020,
+    2103,
+    2113,
+    2114,
+    2153
+  ],
+  "non_ascii_chars": {
+    "U+00A3": 3,
+    "U+00A6": 5,
+    "U+00AE": 3,
+    "U+00BC": 4,
+    "U+00C1": 2,
+    "U+00C2": 6,
+    "U+00D1": 5,
+    "U+00E0": 11,
+    "U+00E1": 4,
+    "U+00E4": 3,
+    "U+00E9": 2,
+    "U+00F1": 26,
+    "U+00F3": 6
+  },
+  "rows": 2264,
+  "rows_with_upstream_mojibake": 47,
+  "source_encoding": "iso-8859-1"
+}
