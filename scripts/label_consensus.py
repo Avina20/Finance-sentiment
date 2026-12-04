@@ -9,6 +9,7 @@ Usage: python scripts/label_consensus.py [--version v0] [--models m1,m2,m3]
 import argparse
 import json
 import sys
+import time
 
 import pandas as pd
 
@@ -55,6 +56,8 @@ def label_with(model, sample):
     for market, name in (("US", "US"), ("IN", "Indian")):
         rows = sample[sample["market"] == market].to_dict("records")
         for i in range(0, len(rows), BATCH):
+            if i > 0 and model.startswith("gemini"):
+                time.sleep(4)
             items = "\n".join(format_item(r) for r in rows[i:i + BATCH])
             res = generate_json(model, PROMPT.format(market=name, items=items), SCHEMA)
             for o in res["headlines"]:

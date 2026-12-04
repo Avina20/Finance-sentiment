@@ -1,0 +1,80 @@
+id,company_no,market,title,company,llm_gemini_3_5_flash_lite,llm_claude_haiku_5_5,review_label
+ae24aef7ba963697,1,IN,"NSE IPO shrinks as SBI, Bank of Baroda, MS Strategic trim their OFS size",State Bank of India,neutral,negative,neutral
+ae24aef7ba963697,2,IN,"NSE IPO shrinks as SBI, Bank of Baroda, MS Strategic trim their OFS size",Bank of Baroda,neutral,negative,neutral
+95b4bfb4187450b6,1,IN,"FirstCry-backed Swara Baby Products gets Sebi nod for ₹1,000 crore IPO",FirstCry (Brainbees Solutions),positive,neutral,neutral
+40b9ca3fbeab051b,1,IN,Reliance could be a cheaper way to own Jio after telecom unit's listing,Reliance Industries,positive,neutral,neutral
+e711ceb019286307,1,IN,"Ambani taps Reliance's 420,000 employees to boost Jio IPO participation",Reliance Industries,positive,neutral,neutral
+38af4e00ae0b3320,1,IN,"Axis Bank, Visa offer up to 20% off on festive purchases across 100+ brands",Axis Bank,positive,neutral,neutral
+d9fd3a987ac17cdb,1,IN,YES Bank sees no immediate need to raise capital after SC's AT1 verdict,YES Bank,positive,neutral,skip
+32581198eb327a11,1,IN,Indian Oil to trim West Asian oil imports under annual deals amid Iran war,Indian Oil,neutral,negative,negative
+1e3ca43f1e96b9d9,1,IN,Eternal plans global launch of privacy-focused AI platform Dark.AI in 2026,Eternal,positive,neutral,neutral
+96d67f99ea40e2ff,1,IN,Can AI keep your secrets safe? Eternal's dark.ai to offer encrypted chats,Eternal Ltd,positive,neutral,neutral
+f315dbd886dc2488,1,IN,What keeps some phones off Airtel Fast Lane despite 5G Standalone support,Bharti Airtel,negative,neutral,neutral
+997215308e1f06ce,1,IN,"Sun Pharma accepts bids worth ₹7,816 crore for two five-year bonds",Sun Pharmaceutical Industries,positive,neutral,neutral
+05e366de9f7dea81,1,IN,"Sunil Kumar appointed ONGC chairman for three years from December 7, 2026",Oil and Natural Gas Corporation,positive,neutral,neutral
+8ba967a267acd968,1,IN,"Acquisitions now a significant growth lever, says ITC CMD Sanjiv Puri",ITC,positive,neutral,neutral
+958c2b347f132992,1,IN,Bonfiglioli Transmissions shares list at par to IPO price despite 46x bids,Bonfiglioli Transmissions,neutral,negative,negative
+1409d595a21edb42,1,IN,"ITC extends Braille-enabled packaging to Fiama, takes total to 16 SKUs",ITC,positive,neutral,neutral
+6550c74d0bf88be2,1,IN,"Tata Steel announces ₹28,000 cr deal with APL Apollo Tubes for two units",Tata Steel,positive,neutral,positive
+6b13b5e41c722b20,1,IN,"Now, Tata Steel to buy 26.6% in APL Apollo Tubes for ₹15,511 crore",Tata Steel,positive,neutral,neutral
+ffef048b057ce218,1,IN,Tata Steel divests tubes biz: Will it unlock value? What analysts say,Tata Steel,positive,neutral,neutral
+0dcbf8bffa6f54b6,1,IN,"Motilal Oswal launches ₹3,000 cr fund to invest in Grade A office spaces",Motilal Oswal Financial Services,positive,neutral,neutral
+8361b7b2f708d836,1,IN,"Adani Airport Holdings raises nearly ₹2,790 crore from 360 ONE Asset",360 ONE Asset Management,positive,neutral,neutral
+d4725bde03a18fef,1,IN,Nexus Select Trust acquires Kolkata's Diamond Plaza Mall for ₹355 crore,Nexus Select Trust,positive,neutral,neutral
+8cad927a1392f671,1,US,SLB’s Move Beyond Oil Fields Has Jim Cramer’s Attention,SLB,neutral,positive,positive
+d4a37becd9ed381a,1,US,What Did Bloom Energy Stock Investors Miss Before The Run?,Bloom Energy,neutral,positive,positive
+70d442d9b17b104e,1,US,How Much Could You Lose In Plug Power Stock?,Plug Power,neutral,negative,negative
+74015d1cb33dbed1,1,US,General Mills Q1 Beat Masks Earnings Pressure While Guidance Holds,General Mills,positive,negative,negative
+e444422c0750660d,1,US,Will Occidental (OXY) Beat Estimates Again in Its Next Earnings Report?,Occidental,positive,neutral,neutral
+059c508959a73393,1,US,Should Tyson Foods Stock Holders Look At JM Smucker Instead?,Tyson Foods,neutral,negative,negative
+059c508959a73393,2,US,Should Tyson Foods Stock Holders Look At JM Smucker Instead?,J.M. Smucker,neutral,positive,positive
+162c9fe5c06ea36a,2,US,NextEra Energy (NEE) Has Bigger Growth Ambitions. Is Duke Energy (DUK) the Better Buy?,Duke Energy,neutral,negative,positive
+32f01f643d94cc59,2,US,Morgan Stanley Names Top Aerospace Pick to Replace FTAI,FTAI Aviation,positive,negative,negative
+73036b8fff978dfd,1,US,Amkor Technology (AMKR) Stock Gets Fair Value Trim As Analysts Split On AI Demand,Amkor Technology,negative,neutral,neutral
+a74eb12f41b45acf,1,US,Own Starbucks by Nov. 13 to Qualify for Its Nov. 27 Dividend. Here's How Many Shares You'd Need for $500 in Yearly Dividends.,Starbucks,positive,neutral,neutral
+89e617aee7673859,1,US,Is Johnson & Johnson Stock Ready For A MedTech Stall?,Johnson & Johnson,neutral,negative,negative
+addc9ee650df549a,1,US,Verizon customers face monthly fee for new iPhone feature,Verizon,positive,negative,negative
+596f12b8c29f4234,1,US,"Merck, Moderna Unveil Cancer Vaccine Data — After A Leak Stole Their Thunder",Merck,neutral,negative,negative
+596f12b8c29f4234,2,US,"Merck, Moderna Unveil Cancer Vaccine Data — After A Leak Stole Their Thunder",Moderna,neutral,negative,negative
+f610e7dc2c38a7d4,1,US,Walmart (WMT) Advances While Market Declines: Some Information for Investors,Walmart,positive,neutral,positive
+b21306f4a93752b8,1,US,Oracle (ORCL) Stock Looks Cheap As Shares Fell 55%,Oracle,neutral,positive,positive
+4dfa10b5fa5063d2,1,US,Visa Partners Singapore Tourism Board to Strengthen Singapore's Global Destination Appeal,Visa,positive,neutral,neutral
+c0c7afe0ed2adabf,1,US,Is Walmart (WMT) Getting Too Expensive on Earnings?,Walmart,neutral,negative,negative
+4b3b82a44cdb7f3e,1,US,I've Covered Tesla for Over a Decade. Here's Whether It's a Stock to Buy More Than 21% Below Its Record.,Tesla,neutral,negative,negative
+7d20457f431a1237,1,US,ETFs Are Net Sellers of SLB (SLB) on Oct. 30,SLB,negative,neutral,neutral
+e918feafeb960423,1,US,"First Trust WCM Intl Equity ETF (WCMI) Adds Transocean, Viking on Oct. 30",Transocean,positive,neutral,neutral
+e918feafeb960423,2,US,"First Trust WCM Intl Equity ETF (WCMI) Adds Transocean, Viking on Oct. 30",Viking Holdings,positive,neutral,neutral
+068edc2391f1e3d6,1,US,What Vanguard U.S. Momentum Factor ETF (VFMO) Sold: Vertiv Leads on Oct. 30,Vertiv,negative,neutral,neutral
+73399231ffa74ae9,1,US,Why You Should Think About Bloom Energy Differently Now,Bloom Energy,neutral,positive,positive
+260fe526ac0960b7,1,US,Should Sherwin-Williams Stock Holders Look At Albemarle Instead?,Sherwin-Williams,neutral,negative,negative
+260fe526ac0960b7,2,US,Should Sherwin-Williams Stock Holders Look At Albemarle Instead?,Albemarle,neutral,positive,positive
+211f5b1c378cd147,1,US,What Could Send Constellation Energy Stock Higher?,Constellation Energy,neutral,positive,positive
+f5d1df567c090102,1,US,"Which Gives You More Of A Profit Rebound, Mondelez Or Hershey?",Mondelez International,positive,negative,negative
+3c7bbc2fe5e136d6,1,US,Is Linde (LIN) Reasonably Priced Given Its Earnings Strength?,Linde,positive,neutral,neutral
+8d2344e4fd9ac9da,1,US,Exelon (EXC) Study Warns Northern Illinois Could Face Nearly Double Severe Rainfall,Exelon,neutral,negative,negative
+d5544fba7234e86c,1,US,Why Mondelez Stock Stands Out As Rates Stay Higher For Longer,Mondelez International,positive,negative,negative
+5d03ecc3b25f1714,1,US,Profit Return Might Change The Case For Investing In Air Products And Chemicals Stock (APD),Air Products and Chemicals,neutral,positive,positive
+6590f13c66ad8623,1,US,"Beat the Market the Zacks Way: Vera Bradley, Herc, Visa in Focus",Vera Bradley,positive,neutral,neutral
+6590f13c66ad8623,2,US,"Beat the Market the Zacks Way: Vera Bradley, Herc, Visa in Focus",Herc Holdings,positive,neutral,neutral
+6590f13c66ad8623,3,US,"Beat the Market the Zacks Way: Vera Bradley, Herc, Visa in Focus",Visa,positive,neutral,neutral
+ef985d1596ebeb5d,1,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",AstraZeneca,neutral,positive,positive
+ef985d1596ebeb5d,2,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",Linde,neutral,positive,positive
+ef985d1596ebeb5d,3,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",Eaton,neutral,positive,positive
+ef985d1596ebeb5d,4,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",Franklin Resources,neutral,positive,positive
+ef985d1596ebeb5d,5,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",BV Financial,neutral,positive,positive
+b3c2fcbcf540d585,1,US,Will Buyers Defend Constellation Energy Stock At $263?,Constellation Energy,neutral,negative,negative
+31fbd94e88333cd1,1,US,"Copper’s Recent Selloff Could Present Long-Term Buying Opportunity, UBS Says: Report",UBS Group,neutral,positive,positive
+0f8994794a939fa6,1,US,Was There Any Sign Solstice Stock Would Run?,Solstice Advanced Materials,neutral,negative,negative
+7e55228f25ab2769,1,US,28 ETFs Add to Dominion Energy (D) on Nov. 18,Dominion Energy,positive,neutral,neutral
+a15035d41792ee8e,1,US,State Street Industrial Select Sector SPDR (XLI) Adds GE and RTX on Wednesday,GE Aerospace,positive,neutral,neutral
+a15035d41792ee8e,2,US,State Street Industrial Select Sector SPDR (XLI) Adds GE and RTX on Wednesday,RTX,positive,neutral,neutral
+7863eee01c285f11,1,US,Greg Abel Nearly Doubled Berkshire’s Lennar Stake and Added a $689 Million IPO Position,Berkshire Hathaway,neutral,positive,positive
+a8de44251cdf7611,1,US,"Realty Income Pays Dividends Every Month. Here's What You Can Expect $10,000 Invested to Pay Monthly in 2027.",Realty Income,positive,neutral,neutral
+fb6893be981532e1,1,US,Procter & Gamble (PG) Stock Sees Modest Fair Value Lift After Investor Day Updates,Procter & Gamble,positive,neutral,neutral
+65f7ba97deb1050d,1,US,Bill Ackman Likes Netflix Under $60. Michael Burry Is Waiting for the High $30s. Who’s Right?,Netflix,neutral,positive,positive
+46e1a782c7154698,2,US,Apple vs. Broadcom: Comparing Revenue Trends Amid the Artificial Intelligence Boom,Broadcom,neutral,positive,positive
+c771c76295058988,2,US,"S&P 500, Nasdaq End Best Session Since April Last Year On Optimism Led By Jensen Huang’s Reinstatement — NVDA, NASA, TTWO, AMZN In Focus",Take-Two Interactive,positive,neutral,neutral
+048a066e35a25b48,1,US,What Microsoft (MSFT)'s Enterprise AI Partnerships Mean For Shareholders,Microsoft,neutral,positive,positive
+c76289c74b920823,1,US,Bloom Energy Stock What Changed in AI Data Center Demand,Bloom Energy,neutral,positive,positive
+d3a64127ab3e358e,1,US,"SpaceX, Tesla directors negotiate potential $3.5 trillion merger, FT reports",Tesla,positive,neutral,neutral
+8220f8ab7a6178ed,1,US,"Trump, Nvidia and power: could we be nearing the end of tech’s Gilded Age?",Nvidia,negative,neutral,neutral

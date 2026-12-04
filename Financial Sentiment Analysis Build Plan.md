@@ -8,9 +8,11 @@ Ship a financial sentiment signal for US and Indian equities that predicts somet
 
 The rule: data coverage and predictive value beat model accuracy. Once a change moves the eval set by less than about 2 points, stop tuning and spend the time on coverage instead.
 
-## Progress (updated Nov 17, 2026)
+No need to run collect_feed anymore. We have enough data now.
 
-Current position: Step 0 (eval set). The borrowed sets are done and frozen. The pipeline for our own data is built and dry-run tested, but has not been run with real LLMs yet.
+## Progress (updated Dec 4, 2026)
+
+Current position: Baseline complete. FinBERT and LLM zero-shot evaluated on all three eval sets. LLM zero-shot is the stronger baseline overall; FinBERT leads only on PhraseBank (its training distribution). Ready for Step 1: fine-tune on SEntFiN.
 
 ### Done
 
@@ -32,11 +34,12 @@ Decisions made along the way:
 
 ### To do (Step 0)
 
-- [ ] Add Gemini and Anthropic keys to `.env` (see `.env.example`).
-- [ ] Re-run `collect_feeds.py`. The feeds only hold a few days each, so the 3-month spread has to be accumulated.
-- [ ] Run extraction, sampling and labeling for `v0`.
-- [ ] Mark the 50 spot-check rows and settle disagreements (ask a trader about the leftovers).
-- [ ] Freeze `eval/own_v0.csv`.
+- [x] Add Gemini and Anthropic keys to `.env` (see `.env.example`).
+- [x] Run extraction, sampling and labeling for `v0` (claude-haiku-5-5; Gemini was down).
+- [x] Mark the 50 spot-check rows.
+- [x] Freeze `eval/own_v0.csv` — 415 pairs from 320 headlines (200 US, 120 IN).
+- [x] Re-run `label_consensus.py --models gemini-3.5-flash-lite,claude-haiku-5-5 --version v1`; 79 disagreements reviewed by human.
+- [x] Freeze `eval/own_v1.csv` — 414 pairs from 319 headlines (200 US, 119 IN); 78 human labels + 336 LLM-consensus labels.
 - [ ] Before fine-tuning: drop the few train headlines that near-duplicate holdout headlines (e.g. "copper nickel rise…" vs "nickel copper rise…").
 
 Known gaps:
@@ -45,11 +48,28 @@ Known gaps:
 - `v0` is mostly recent news. Cut a `v1` once about 3 months are collected.
 - Yahoo and Business Standard RSS terms likely limit use to personal, non-commercial purposes. Check before this becomes a paid product.
 
+### Baseline results (Dec 4, 2026)
+
+`python scripts/baseline.py --llm-model claude-haiku-5-5` — 3,344 examples total.
+
+| Model | PhraseBank (US) | SEntFiN (IN) | own_v1 US | own_v1 IN |
+| --- | --- | --- | --- | --- |
+| FinBERT | **97.2 / 96.3** | 66.5 / 66.7 | 55.5 / 54.1 | 78.8 / 79.1 |
+| claude-haiku-5-5 zero-shot | 84.8 / 85.1 | **82.3 / 82.7** | 76.4 / 77.2 | **92.7 / 93.2** |
+
+Numbers are accuracy / macro-F1. Error CSVs in `results/`.
+
+Findings:
+- FinBERT dominates PhraseBank (trained on the same distribution) but fails on modern US news (own_v1/US: 55.5%).
+- LLM zero-shot is consistent across markets and handles Indian vocabulary without fine-tuning.
+- Biggest FinBERT gap: own_v1/US (55.5% vs LLM 76.4%) — partly distribution shift, partly a measurement artifact: FinBERT labels the whole headline, but own_v1 has per-company labels. In multi-company headlines FinBERT gives the same prediction for all companies; the LLM receives the company name and can split them. The gap is real but slightly exaggerated.
+- Next lever: fine-tune on SEntFiN to close FinBERT's India gap; check if it also fixes the US gap.
+
 ### Next steps
 
-1. Finish Step 0 (the list above).
-2. Baseline: run FinBERT and LLM zero-shot on SEntFiN holdout, PhraseBank and `own_v0`; report accuracy and macro-F1 per market; sort errors into buckets.
-3. Step 1: fine-tune on `train/sentfin_train.csv` (licence is cleared).
+1. ~~Baseline~~ ✓ done.
+2. Sort `results/errors_finbert.csv` into error buckets: Indian vocabulary, multi-company, neutral-vs-positive confusion.
+3. Step 1: fine-tune FinBERT on `train/sentfin_train.csv` (licence is cleared); re-eval on all three sets.
 
 ## Step 0: Eval set (1–2 days, no hand-labeling)
 
@@ -110,41 +130,7 @@ These four steps take roughly two weeks and cover most of the product's value.
 | 3 | Test against returns | 2–3 days | Aggregate daily sentiment per ticker; check correlation with next-day returns and volatility. This is the real success metric. |
 | 4 | Distill if LLM won | \~2 days | LLM labels \~20k headlines, train a small model on them. Cuts cost 10–100x. |
 
-- [x] Confirm SEntFiN license allows commercial use before step 1 (repo is MIT licensed)
 - [ ] If step 3 shows no predictive signal, stop and rethink sources or aggregation before adding anything else
 
-## Gated work (only if the gate passes)
 
-Each item has a cheap test first. Build only if the test says yes.
-
-| Work | Gate (cheap test first) | If it passes | Effort |
-| --- | --- | --- | --- |
-| Hinglish social sentiment | Pull 2–3 weeks of Hinglish posts on 20–30 tickers. Do they surface events or sentiment shifts English news missed or reported later? | Multi-LLM consensus labeling, human spot-checks, fine-tune MuRIL starting from SemEval-2020 Task 9 data | 2–3 weeks |
-| Target-aware sentiment | Do customers ask questions like "good for the company, bad for consumers"? | Borrow the FinancES setup: separate labels for company, competitors and consumers | \~1 week |
-| Hindi domain pretraining | Only after Hinglish work proves Hindi carries signal | Continue pretraining MuRIL on Hindi business news, then label 500–1,000 examples (the FinBERT-PT-BR recipe) | Weeks |
-
-## Skip list
-
-These cost hours or weeks for small or no gains. Revisit only with a specific reason.
-
-| Skip | Reason | Revisit if |
-| --- | --- | --- |
-| Building a custom lexicon (Chinese/German-style) | Transformers beat dictionaries on accuracy | A client demands fully explainable scores |
-| Translating Financial PhraseBank to Hindi | Old European news, formal tone, non-commercial license | Never, for a paid product |
-| Hindi newspapers as a source | Mostly rewrites of English reporting | The duplicate test shows unique content |
-| Model shopping, ensembles, hyperparameter sweeps | This is where the 0.05 gains live | Eval gains are still above 2 points per change |
-| Hugging Face models without a paper | Often leaked or unvalidated; one Japanese model reports 100% accuracy | Never as a primary model |
-
-## Key resources and license checks
-
-| Resource | Used in | License to confirm |
-| --- | --- | --- |
-| [FinBERT (ProsusAI)](https://github.com/ProsusAI/finBERT) | Baseline | Check repo license |
-| [SEntFiN 1.0](https://github.com/pyRis/SEntFiN) ([paper](https://arxiv.org/pdf/2305.12257)) | Step 1, step 2 | MIT (confirmed) |
-| [Financial PhraseBank](https://huggingface.co/datasets/takala/financial_phrasebank) | US eval only | CC BY-NC-SA 3.0 (confirmed): no training for the product |
-| [SemEval-2020 Task 9 Hinglish data](https://arxiv.org/abs/2601.05091) | Hinglish (gated) | Check task data terms |
-| [FinBERT-PT-BR](https://huggingface.co/lucas-leme/FinBERT-PT-BR) | Recipe reference for Hindi pretraining | Reference only |
-| [FinancES 2023](http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6571) | Target-aware design (gated) | Reference only |
-| [Arabic Saudi LLM sentiment](https://aclanthology.org/2026.osact-1.2/) | LLM consensus labeling recipe | Reference only |
-
-Open question: which LLM to use for zero-shot at production volume. For labeling, decided: one model per vendor (Gemini, OpenAI, Claude).
+For zero-shot - always use the cheapest LLM. Always use cheapest LLM, for all kinds of task unless specified by human explicitly.
