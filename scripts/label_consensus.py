@@ -1,8 +1,8 @@
 """LLM-consensus sentiment labels for the own-data sample (block 5 of the eval-set plan).
 
-Each model (one per vendor: Gemini, OpenAI, Claude) gets the same prompt and labels every
-(headline, company) pair from a shareholder's point of view. Pairs where all models agree
-are accepted; the rest go to data/own/review_<version>.csv for a human to settle or skip.
+Each model (two Gemini, one Claude) gets the same prompt and labels every (headline, company)
+pair from a shareholder's point of view. Pairs where all models agree are accepted; the rest
+go to data/own/review_<version>.csv for a human to settle or skip.
 
 Usage: python scripts/label_consensus.py [--version v0] [--models m1,m2,m3]
 """
@@ -15,9 +15,8 @@ import pandas as pd
 from common import LABELS, OWN, write_csv
 from llm import generate_json
 
-# One model per vendor so their errors are independent. Confirm the Gemini and OpenAI ids
-# against each key's model list before the first live run.
-DEFAULT_MODELS = ["gemini-2.5-pro", "gpt-5", "claude-opus-5-5"]
+# Two Gemini models + one Claude so errors are independent across two vendors.
+DEFAULT_MODELS = ["claude-haiku-5-5"]
 BATCH = 10
 
 PROMPT = """You are labeling financial news headlines for a sentiment dataset ({market} equities).

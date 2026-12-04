@@ -11,7 +11,7 @@ from common import HEADLINES, OWN, read_jsonl, write_jsonl
 from llm import generate_json
 
 ENTITIES = OWN / "entities.jsonl"
-DEFAULT_MODEL = "claude-opus-5-5"
+DEFAULT_MODEL = "claude-haiku-5-5"
 BATCH = 20
 
 EXCHANGE = {"US": "a US exchange (NYSE or Nasdaq)", "IN": "India's NSE"}

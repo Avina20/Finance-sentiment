@@ -1,14 +1,14 @@
-"""One structured-output call for three vendors, so labels can come from independent models.
+"""One structured-output call for two vendors, so labels can come from independent models.
 
   generate_json(model, prompt, schema) -> parsed JSON matching `schema`
 
 The vendor is picked from the model name: `gemini-*` -> Google Gemini (REST), `claude-*` ->
-Anthropic, anything else -> OpenAI. `schema` is standard JSON Schema with an object at the
-top level, every property required and additionalProperties false (the strictest common
-subset; it is converted for Gemini).
+Anthropic. `schema` is standard JSON Schema with an object at the top level, every property
+required and additionalProperties false (the strictest common subset; it is converted for
+Gemini).
 
 Keys come from the environment or a git-ignored `.env` in the project root:
-GEMINI_API_KEY, OPENAI_API_KEY, ANTHROPIC_API_KEY.
+GEMINI_API_KEY, ANTHROPIC_API_KEY.
 
 Every response is cached under data/llm_cache/<model>/<sha256 of request>.json, so re-runs
 cost nothing and reproduce the same labels.
@@ -47,7 +47,7 @@ def vendor(model):
         return "gemini"
     if model.startswith("claude-"):
         return "anthropic"
-    return "openai"
+    raise ValueError(f"Unknown model vendor for '{model}'; prefix must be 'gemini-' or 'claude-'")
 
 
 # --- Gemini (REST) ----------------------------------------------------------------------
@@ -121,25 +121,7 @@ def _anthropic(model, prompt, schema):
     return next(b.text for b in resp.content if b.type == "text")
 
 
-# --- OpenAI (SDK) -----------------------------------------------------------------------
-
-def _openai(model, prompt, schema):
-    import openai
-    if "openai" not in _clients:
-        _clients["openai"] = openai.OpenAI(api_key=api_key("OPENAI_API_KEY"),
-                                           max_retries=MAX_TRIES)
-    resp = _clients["openai"].responses.create(
-        model=model,
-        input=prompt,
-        text={"format": {"type": "json_schema", "name": "labels", "schema": schema,
-                         "strict": True}},
-    )
-    if resp.status != "completed":
-        raise RuntimeError(f"{model}: status {resp.status} ({resp.incomplete_details})")
-    return resp.output_text
-
-
-_BACKENDS = {"gemini": _gemini, "anthropic": _anthropic, "openai": _openai}
+_BACKENDS = {"gemini": _gemini, "anthropic": _anthropic}
 
 
 def generate_json(model, prompt, schema):
