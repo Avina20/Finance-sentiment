@@ -43,10 +43,11 @@ LLM zero-shot is more consistent across markets.*
 
 ## Key takeaways:
 
-FinBERT dominates PhraseBank (97.2%) -  it was trained on this style of text
-FinBERT struggles with modern US news (own_v1/US: 55.5%) - probably distribution shift from its training data
-LLM is much more consistent across markets of different countries (84% US, 84% IN)
-LLM wins on Indian news (SEntFiN: 82.3% vs FinBERT's 66.5%) , as no vocabulary gap
+- FinBERT dominates PhraseBank (97.2%), because it was trained on this style of text
+- FinBERT struggles with modern US news (Feed_v1/US: 55.5%) - probably distribution shift from its training data
+- LLM is much more consistent across markets of different countries (84% US, 84% IN)
+- LLM wins on Indian news (SEntFiN: 82.3% vs FinBERT's 66.5%) , as no vocabulary gap
+
 Error CSVs saved to results/errors_finbert.csv and results/errors_llm.csv for bucket analysis
 
 ### FinBERT is brittle outside its training distribution; LLM zero-shot is the stronger baseline. 
