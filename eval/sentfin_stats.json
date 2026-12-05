@@ -1,0 +1,179 @@
+{
+  "conflict_examples": [
+    {
+      "decisions": [
+        "{'Asian shares': 'neutral'}",
+        "{'Asian shares': 'negative'}"
+      ],
+      "s_no": [
+        5695,
+        8950
+      ],
+      "titles": [
+        "Asian shares flat as investors digest Greek deal",
+        "Asian shares flat as investors digest Greek deal"
+      ]
+    },
+    {
+      "decisions": [
+        "{'Netflix': 'neutral'}",
+        "{'Netflix': 'negative'}"
+      ],
+      "s_no": [
+        6246,
+        9400
+      ],
+      "titles": [
+        "Carl Icahn says his firm sold remainder of Netflix stake",
+        "Carl Icahn says his firm sold remainder of Netflix stake"
+      ]
+    },
+    {
+      "decisions": [
+        "{'Empee Distilleries': 'neutral'}",
+        "{'Empee Distilleries': 'negative'}"
+      ],
+      "s_no": [
+        3960,
+        9428
+      ],
+      "titles": [
+        "Empee Distilleries reports Q3 net loss at Rs 2.47 crore",
+        "Empee Distilleries reports Q3 net loss at Rs 2.47 crore"
+      ]
+    },
+    {
+      "decisions": [
+        "{'Nifty': 'neutral'}",
+        "{'Nifty': 'negative'}"
+      ],
+      "s_no": [
+        5764,
+        9016
+      ],
+      "titles": [
+        "Flat Nifty OI data hints at trend reversal",
+        "Flat Nifty OI data hints at trend reversal"
+      ]
+    },
+    {
+      "decisions": [
+        "{'IDFC Mutual Fund': 'neutral'}",
+        "{'IDFC Mutual Fund': 'negative'}"
+      ],
+      "s_no": [
+        6076,
+        9256
+      ],
+      "titles": [
+        "Kenneth Andrade exits IDFC Mutual Fund leaving investors jittery",
+        "Kenneth Andrade exits IDFC Mutual Fund leaving investors jittery"
+      ]
+    }
+  ],
+  "dedup_rows": 10678,
+  "entities_per_headline": {
+    "1": 7906,
+    "2": 2223,
+    "3": 484,
+    "4": 104,
+    "5": 32,
+    "6": 3,
+    "7": 1
+  },
+  "entity_label_counts": {
+    "negative": 3814,
+    "neutral": 5517,
+    "positive": 5074
+  },
+  "exact_duplicate_title_extra_rows": 67,
+  "exact_duplicate_title_groups": 67,
+  "headline_label_counts_raw": {
+    "multi/mixed": 1233,
+    "multi/negative": 335,
+    "multi/neutral": 753,
+    "multi/positive": 526,
+    "single/negative": 2376,
+    "single/neutral": 2693,
+    "single/positive": 2837
+  },
+  "holdout_entity_label_counts": {
+    "negative": 176,
+    "neutral": 258,
+    "positive": 232
+  },
+  "holdout_entity_rows": 666,
+  "holdout_rows": 500,
+  "max_stratum_drift_pct": 0.11,
+  "normalised_duplicate_extra_rows": 68,
+  "normalised_duplicate_groups": 68,
+  "normalised_duplicate_groups_conflicting": 7,
+  "normalised_duplicate_groups_differing_but_not_conflicting": 5,
+  "parse_fallback_rows": 13,
+  "parse_fallback_s_no": [
+    3615,
+    3783,
+    4909,
+    5014,
+    5321,
+    7226,
+    8167,
+    8202,
+    9624,
+    9824,
+    10269,
+    10355,
+    10621
+  ],
+  "raw_rows": 10753,
+  "rows_dropped_in_conflicting_groups": 14,
+  "rows_with_repeated_entity_key": 0,
+  "seed": 42,
+  "strata": {
+    "multi/mixed": {
+      "dedup_n": 1226,
+      "dedup_pct": 11.48,
+      "holdout_n": 57,
+      "holdout_pct": 11.4
+    },
+    "multi/negative": {
+      "dedup_n": 335,
+      "dedup_pct": 3.14,
+      "holdout_n": 16,
+      "holdout_pct": 3.2
+    },
+    "multi/neutral": {
+      "dedup_n": 750,
+      "dedup_pct": 7.02,
+      "holdout_n": 35,
+      "holdout_pct": 7.0
+    },
+    "multi/positive": {
+      "dedup_n": 522,
+      "dedup_pct": 4.89,
+      "holdout_n": 24,
+      "holdout_pct": 4.8
+    },
+    "single/negative": {
+      "dedup_n": 2364,
+      "dedup_pct": 22.14,
+      "holdout_n": 111,
+      "holdout_pct": 22.2
+    },
+    "single/neutral": {
+      "dedup_n": 2652,
+      "dedup_pct": 24.84,
+      "holdout_n": 124,
+      "holdout_pct": 24.8
+    },
+    "single/positive": {
+      "dedup_n": 2829,
+      "dedup_pct": 26.49,
+      "holdout_n": 133,
+      "holdout_pct": 26.6
+    }
+  },
+  "total_entity_labels": 14405,
+  "train_entity_rows": 13647,
+  "train_rows": 10178
+}

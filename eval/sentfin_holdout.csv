@@ -1,0 +1,501 @@
+S No.,Title,Decisions,decisions_json,Words,n_entities,entity_type,headline_label
+10,Genpact appoints Edward J Fitzpatrick as CFO,{'Genpact': 'neutral'},"{""Genpact"": ""neutral""}",7,1,single,neutral
+32,Yes Bank launches Sovereign Gold Bond,{'Yes Bank': 'neutral'},"{""Yes Bank"": ""neutral""}",6,1,single,neutral
+36,Wonderla Holidays IPO subscribed 98% on second day,{'Wonderla Holidays': 'neutral'},"{""Wonderla Holidays"": ""neutral""}",8,1,single,neutral
+86,Sistema on way to market,{'Sistema': 'neutral'},"{""Sistema"": ""neutral""}",5,1,single,neutral
+110,20 companies approach Sebi with public offer proposals,{'Sebi': 'neutral'},"{""Sebi"": ""neutral""}",8,1,single,neutral
+189,Sameer Garde appointed Philips Healthcare South Asia President,{'Philips Healthcare': 'neutral'},"{""Philips Healthcare"": ""neutral""}",8,1,single,neutral
+193,Parabolic Drugs IPO opens on June 14,{'Parabolic Drugs': 'neutral'},"{""Parabolic Drugs"": ""neutral""}",7,1,single,neutral
+222,Pre-market: Nifty seen opening flat; Economic Survey eyed,{'Nifty': 'neutral'},"{""Nifty"": ""neutral""}",8,1,single,neutral
+235,"MTS appoints heads of Karnataka, UP (West) circles",{'MTS': 'neutral'},"{""MTS"": ""neutral""}",8,1,single,neutral
+316,Q1 earnings analysis: Jammu and Kashmir Bank,{'Jammu and Kashmir Bank': 'neutral'},"{""Jammu and Kashmir Bank"": ""neutral""}",7,1,single,neutral
+326,Check out experts' recommendations on infra stocks,{'infra stocks': 'neutral'},"{""infra stocks"": ""neutral""}",7,1,single,neutral
+342,IIFL Commodities behind NSEL defamation notice?,"{'IIFL Commodities': 'neutral', 'NSEL': 'neutral'}","{""IIFL Commodities"": ""neutral"", ""NSEL"": ""neutral""}",6,2,multi,neutral
+365,KK Maheshwari appointed as Grasim MD,{'Grasim': 'neutral'},"{""Grasim"": ""neutral""}",6,1,single,neutral
+375,"GMR, investors rework their investment in GEL","{'GMR': 'neutral', 'GEL': 'neutral'}","{""GMR"": ""neutral"", ""GEL"": ""neutral""}",7,2,multi,neutral
+409,Important support for EUR/USD lies at $1.3588/86,{'EUR/USD': 'neutral'},"{""EUR/USD"": ""neutral""}",7,1,single,neutral
+427,Crude reserves filling to begin after March 2016,{'Crude': 'neutral'},"{""Crude"": ""neutral""}",8,1,single,neutral
+458,BSNL IPO may happen next fiscal: Disinvestment Secretary,{'BSNL': 'neutral'},"{""BSNL"": ""neutral""}",8,1,single,neutral
+475,Bond yields little changed; buyback news to support,{'Bond': 'neutral'},"{""Bond"": ""neutral""}",8,1,single,neutral
+477,BGR Energy can test 370 levels: Mitesh Thacker,{'BGR Energy': 'neutral'},"{""BGR Energy"": ""neutral""}",8,1,single,neutral
+501,"Apple Inc announces seven-part bond for buybacks, dividends",{'Apple Inc': 'neutral'},"{""Apple Inc"": ""neutral""}",8,1,single,neutral
+505,Sanjiv Mediratta joins Amalgamated Bean Coffee Trading Company,{'Amalgamated Bean Coffee Trading Company': 'neutral'},"{""Amalgamated Bean Coffee Trading Company"": ""neutral""}",8,1,single,neutral
+518,7050 to 7080 cash level for Nifty: Ashwani Gujral,{'Nifty': 'neutral'},"{""Nifty"": ""neutral""}",9,1,single,neutral
+574,Global design pact: IKEA to rope in NIFT students,{'IKEA': 'neutral'},"{""IKEA"": ""neutral""}",9,1,single,neutral
+610,Keki Mistry joins advisory board of Cox & Kings,{'Cox & Kings': 'neutral'},"{""Cox & Kings"": ""neutral""}",9,1,single,neutral
+615,Limited options in banking space to pick: Harendra Kumar,{'banking space': 'neutral'},"{""banking space"": ""neutral""}",9,1,single,neutral
+616,Lodha Developers gives guidance for debut US dollar bond,{'Lodha Developers': 'neutral'},"{""Lodha Developers"": ""neutral""}",9,1,single,neutral
+640,Nifty to test 6900 levels; top five trading strategies,{'Nifty': 'neutral'},"{""Nifty"": ""neutral""}",9,1,single,neutral
+645,NMCE to launch select forward agri contracts this month,{'NMCE': 'neutral'},"{""NMCE"": ""neutral""}",9,1,single,neutral
+670,Pre-market: Nifty seen opening flat; mat retest 8100 levels,{'Nifty': 'neutral'},"{""Nifty"": ""neutral""}",9,1,single,neutral
+672,"Pre-market: Nifty seen opening flat; may reclaim 7,800 levels",{'Nifty': 'neutral'},"{""Nifty"": ""neutral""}",9,1,single,neutral
+682,Recommend wait and watch for Reliance Communications: Deven Choksey,{'Reliance Communications': 'neutral'},"{""Reliance Communications"": ""neutral""}",9,1,single,neutral
+687,Reliance will participate in a bigger way: Kunj Bansal,{'Reliance': 'neutral'},"{""Reliance"": ""neutral""}",9,1,single,neutral
+707,SEBI enhances vigil for money laundering through stock market,{'SEBI': 'neutral'},"{""SEBI"": ""neutral""}",9,1,single,neutral
+717,Sebi to soon notify norms to regulate research analysts,{'Sebi': 'neutral'},"{""Sebi"": ""neutral""}",9,1,single,neutral
+766,Vipul Prakash to be Pepsi-Co marketing head in India,{'Pepsi-Co': 'neutral'},"{""Pepsi-Co"": ""neutral""}",9,1,single,neutral
+768,Visa Steel appoints Punkaj Kumar Bajaj as new CEO,{'Visa Steel': 'neutral'},"{""Visa Steel"": ""neutral""}",9,1,single,neutral
+772,Waiting for Nifty to move above 5570-5575: Mitesh Thacker,{'Nifty': 'neutral'},"{""Nifty"": ""neutral""}",9,1,single,neutral
+787,"Yuan little changed on PBOC guidance, seen trading narrowly",{'Yuan': 'neutral'},"{""Yuan"": ""neutral""}",9,1,single,neutral
+791,Ace to launch direct delivery from sellers' location in Gujarat,{'Ace': 'neutral'},"{""Ace"": ""neutral""}",10,1,single,neutral
+816,China sets stage for opening commodity futures to foreign investors,"{'China': 'neutral', 'commodity futures': 'neutral'}","{""China"": ""neutral"", ""commodity futures"": ""neutral""}",10,2,multi,neutral
+832,ECB QE: What markets expect and what it might mean,{'ECB': 'neutral'},"{""ECB"": ""neutral""}",10,1,single,neutral
+859,GlaxoSmithKline posts Rs 79.75 cr net profit in Dec quarter,{'GlaxoSmithKline': 'neutral'},"{""GlaxoSmithKline"": ""neutral""}",10,1,single,neutral
+867,HCL Infosystems announces key additions to its Board of Directors,{'HCL Infosystems': 'neutral'},"{""HCL Infosystems"": ""neutral""}",10,1,single,neutral
+885,"IRFC may raise Rs 6,300 crore via rupee-denominate bonds abroad",{'IRFC': 'neutral'},"{""IRFC"": ""neutral""}",10,1,single,neutral
+894,Ketan Mehta eyes $10 mn from PE players for Maya,{'Maya': 'neutral'},"{""Maya"": ""neutral""}",10,1,single,neutral
+986,"Sensex likely to hit 31,000 by December 2015, says Citigroup","{'Sensex': 'neutral', 'Citigroup': 'neutral'}","{""Sensex"": ""neutral"", ""Citigroup"": ""neutral""}",10,2,multi,neutral
+998,Target of Rs 268 for LIC Housing Finance: Rajat Bose,{'LIC Housing Finance': 'neutral'},"{""LIC Housing Finance"": ""neutral""}",10,1,single,neutral
+1000,Technofab Engg files red herring prospectus with RoC for IPO,"{'Technofab Engg': 'neutral', 'RoC': 'neutral'}","{""Technofab Engg"": ""neutral"", ""RoC"": ""neutral""}",10,2,multi,neutral
+1004,Top brokers recommend 'subscribe' to Syngene International IPO; here why,{'Syngene International': 'neutral'},"{""Syngene International"": ""neutral""}",10,1,single,neutral
+1015,"War clouds over Crimea: Sensex ends below 21K, gold glitters","{'gold': 'positive', 'Sensex': 'negative'}","{""gold"": ""positive"", ""Sensex"": ""negative""}",10,2,multi,mixed
+1030,"Anil Ambani-led Reliance Infrastructure appoints ex-Vedanta chief, MS Mehta, as CEO",{'Reliance Infrastructure': 'neutral'},"{""Reliance Infrastructure"": ""neutral""}",11,1,single,neutral
+1032,"Asia shares steady, investors look to next phase of Greek deal",{'Asia shares': 'neutral'},"{""Asia shares"": ""neutral""}",11,1,single,neutral
+1055,Delhi International Airport keen on bond issue to repay bank loans,{'Delhi International Airport': 'neutral'},"{""Delhi International Airport"": ""neutral""}",11,1,single,neutral
+1063,"Early elections could provide needed impetus to markets: Pankaj Pandey, ICICIdirect.com",{'ICICIdirect.com': 'neutral'},"{""ICICIdirect.com"": ""neutral""}",11,1,single,neutral
+1128,Markets will move sideways before next upside starts:  Ashwani Gujral,{'Markets': 'negative'},"{""Markets"": ""negative""}",11,1,single,negative
+1142,NCC's Rs 600 cr rights issue to open on September 29,{'NCC': 'neutral'},"{""NCC"": ""neutral""}",11,1,single,neutral
+1168,"Relief temporary for DLF, analysts advise investors to avoid long bets",{'DLF': 'neutral'},"{""DLF"": ""neutral""}",11,1,single,neutral
+1172,SC dismisses Sebi's plea for insider trading charges against Samir Arora,{'Sebi': 'neutral'},"{""Sebi"": ""neutral""}",11,1,single,neutral
+1193,Top BSE stakeholder urges FM Arun Jaitley to review exchange norms,{'BSE': 'neutral'},"{""BSE"": ""neutral""}",11,1,single,neutral
+1200,What investors should expect from State Bank of India Q1 results?,{'State Bank of India': 'neutral'},"{""State Bank of India"": ""neutral""}",11,1,single,neutral
+1208,ZEE Entertainment Q2 PAT at Rs 243 crore; in-line with estimates,{'ZEE Entertainment': 'neutral'},"{""ZEE Entertainment"": ""neutral""}",11,1,single,neutral
+1228,CVCI ropes in Citigroup to find buyers for stake in Sharekhan: Sources,"{'CVCI': 'neutral', ' Citigroup': 'neutral', 'Sharekhan': 'neutral'}","{""CVCI"": ""neutral"", "" Citigroup"": ""neutral"", ""Sharekhan"": ""neutral""}",12,3,multi,neutral
+1300,"UTI Mutual Fund appoints Suraj Kaeley as group president, sales & marketing",{'UTI Mutual Fund': 'neutral'},"{""UTI Mutual Fund"": ""neutral""}",12,1,single,neutral
+1324,Forward Markets Commision allows  national commodity bourses to impose different deal charges,"{'Forward Markets Commision': 'neutral', 'national commodity bourses': 'neutral'}","{""Forward Markets Commision"": ""neutral"", ""national commodity bourses"": ""neutral""}",13,2,multi,neutral
+1366,"Citigroup sees Sensex at 35,000 by June 2016, but trims Dec-2015 target to 32,200","{'Citigroup': 'neutral', 'Sensex': 'neutral'}","{""Citigroup"": ""neutral"", ""Sensex"": ""neutral""}",14,2,multi,neutral
+1501,Sun Pharmas stocks surge after merger with Taro,"{'Sun Pharma': 'positive', 'Taro': 'neutral'}","{""Sun Pharma"": ""positive"", ""Taro"": ""neutral""}",8,2,multi,mixed
+1504,Subex rises on order win from Idea Cellular,"{'Subex': 'positive', 'Idea Cellular': 'neutral'}","{""Subex"": ""positive"", ""Idea Cellular"": ""neutral""}",8,2,multi,mixed
+1547,Satyam merger boosts Tech Mahindras balance sheet,"{'Satyam': 'positive', 'Tech Mahindra': 'positive'}","{""Satyam"": ""positive"", ""Tech Mahindra"": ""positive""}",7,2,multi,positive
+1562,RILs Q1 show triggers bullish bets,{'RIL': 'positive'},"{""RIL"": ""positive""}",6,1,single,positive
+1563,Rice procurement crosses 20o lakh tonne,{'Rice': 'positive'},"{""Rice"": ""positive""}",6,1,single,positive
+1577,Railways linked stocks gain ahead of budget,{'Railways linked stocks': 'positive'},"{""Railways linked stocks"": ""positive""}",7,1,single,positive
+1606,Noida Toll Bridge stocks gain on value buying,{'Noida Toll Bridge': 'positive'},"{""Noida Toll Bridge"": ""positive""}",8,1,single,positive
+1645,Macros suddenly turning supportive for markets: Ajay Bodke,{'markets': 'positive'},"{""markets"": ""positive""}",8,1,single,positive
+1650,Manappuram up on dividend payout,{'Manappuram': 'positive'},"{""Manappuram"": ""positive""}",5,1,single,positive
+1654,Macquarie puts 'outperform' on Mahindra & Mahindra,"{'Mahindra & Mahindra': 'positive', 'Macquarie': 'neutral'}","{""Mahindra & Mahindra"": ""positive"", ""Macquarie"": ""neutral""}",7,2,multi,mixed
+1715,Heidelberg is an interesting stock: Deepak Mohoni,{'Heidelberg': 'positive'},"{""Heidelberg"": ""positive""}",7,1,single,positive
+1740,Gold jumps 1.5 pct overnight after airliner downed,{'Gold': 'positive'},"{""Gold"": ""positive""}",8,1,single,positive
+1751,GAIL to benefit most from RasGas price tweak,{'GAIL': 'positive'},"{""GAIL"": ""positive""}",8,1,single,positive
+1757,Financial Technologies rises 2.83% on FCCB redemption,{'Financial Technologies': 'positive'},"{""Financial Technologies"": ""positive""}",7,1,single,positive
+1783,DLF gains momentum as Q2 PAT grows 9%,{'DLF': 'positive'},"{""DLF"": ""positive""}",8,1,single,positive
+1795,Dalmia Bharat up on deal talks,{'Dalmia Bharat': 'positive'},"{""Dalmia Bharat"": ""positive""}",6,1,single,positive
+1863,Ambuja Cements a good bet: Deepak Mohoni,{'Ambuja Cements': 'positive'},"{""Ambuja Cements"": ""positive""}",7,1,single,positive
+1960,Deutsche Bank and Diageo outperform weaker European stock markets,"{'Deutsche Bank': 'positive', 'Diageo': 'positive'}","{""Deutsche Bank"": ""positive"", ""Diageo"": ""positive""}",9,2,multi,positive
+1971,Emami gains 1.4% as it enters male deodorant space,{'Emami': 'positive'},"{""Emami"": ""positive""}",9,1,single,positive
+1994,Gold firm near 3-week high on China rate cut,{'Gold': 'neutral'},"{""Gold"": ""neutral""}",9,1,single,neutral
+2015,Insurance companies raise holdings in equities as markets correct,{'Insurance companies': 'neutral'},"{""Insurance companies"": ""neutral""}",9,1,single,neutral
+2061,NSE's stock option strategy pays off as volumes soar,{'NSE': 'positive'},"{""NSE"": ""positive""}",9,1,single,positive
+2104,Rupiah scales two-month high after Jokowi wins presidential election,{'Rupiah': 'positive'},"{""Rupiah"": ""positive""}",9,1,single,positive
+2111,Sensex@record high: How to play the market from here,{'Sensex': 'positive'},"{""Sensex"": ""positive""}",9,1,single,positive
+2144,"Uco Bank still has the momentum: Deepak Mohoni, trendwatchindia.com","{'Uco Bank': 'positive', 'trendwatchindia.com': 'neutral'}","{""Uco Bank"": ""positive"", ""trendwatchindia.com"": ""neutral""}",9,2,multi,mixed
+2180,APL Apollo Tubes hits record high; HDFC MF buys shares,"{'APL Apollo Tubes': 'positive', 'HDFC': 'neutral'}","{""APL Apollo Tubes"": ""positive"", ""HDFC"": ""neutral""}",10,2,multi,mixed
+2188,Berger Paints Q3 net up 31.44% to Rs 43.85 cr,{'Berger Paints': 'positive'},"{""Berger Paints"": ""positive""}",10,1,single,positive
+2209,Chennai Petroleum Q2 profit soars 2-fold to Rs 120.34 crore,{'Chennai Petroleum': 'positive'},"{""Chennai Petroleum"": ""positive""}",10,1,single,positive
+2274,"Gulf markets edge up on positive Q4 bank results, dividends",{'Gulf markets': 'positive'},"{""Gulf markets"": ""positive""}",10,1,single,positive
+2280,Hindalco shares surge over 3% as company bags maximum mines,{'Hindalco': 'positive'},"{""Hindalco"": ""positive""}",10,1,single,positive
+2383,Pfizer Q2 net profit up 33% at Rs 69.59 crore,{'Pfizer': 'positive'},"{""Pfizer"": ""positive""}",10,1,single,positive
+2416,RSWM Dec qtr net up four-fold to Rs 39.89 cr,{'RSWM': 'positive'},"{""RSWM"": ""positive""}",10,1,single,positive
+2445,Strides Arcolab shares gain 9% on merger with Shasun Pharma,"{'Strides Arcolab': 'positive', 'Shasun Pharma': 'neutral'}","{""Strides Arcolab"": ""positive"", ""Shasun Pharma"": ""neutral""}",10,2,multi,mixed
+2454,"Tight supply lifts mentha oil futures, up 0.53 per cent",{'mentha oil futures': 'positive'},"{""mentha oil futures"": ""positive""}",10,1,single,positive
+2464,"Uptrend still on in Indiabulls Finance: Kunal Saraogi, Technical Analyst",{'Indiabulls Finance': 'positive'},"{""Indiabulls Finance"": ""positive""}",10,1,single,positive
+2502,Ashwani Gujral's top picks: Good time to look at beaten-down mid-caps,{'mid-caps': 'neutral'},"{""mid-caps"": ""neutral""}",11,1,single,neutral
+2513,"Bhushan Steel could be a bigger reward giver: Deepak Mohoni, trendwatchindia.com","{'Bhushan Steel': 'positive', 'trendwatchindia.com': 'neutral'}","{""Bhushan Steel"": ""positive"", ""trendwatchindia.com"": ""neutral""}",11,2,multi,mixed
+2579,"Gold snaps 4-day falling trend on low level buying, global cues",{'Gold': 'neutral'},"{""Gold"": ""neutral""}",11,1,single,neutral
+2581,Goodyear India FY10 net up 2.35 pc to Rs 74.81 cr,{'Goodyear India': 'positive'},"{""Goodyear India"": ""positive""}",11,1,single,positive
+2584,Greenply Industries Q1 net profit up 15% at Rs 26.70 crore,{'Greenply Industries': 'positive'},"{""Greenply Industries"": ""positive""}",11,1,single,positive
+2601,"Improved margins, declining prices make cement stocks attractive: Motilal Oswal Securities",{'Motilal Oswal Securities': 'positive'},"{""Motilal Oswal Securities"": ""positive""}",11,1,single,positive
+2640,"Network18 gets shareholder nod to raise up to Rs 1,000 crore",{'Network18': 'positive'},"{""Network18"": ""positive""}",11,1,single,positive
+2660,"Persistent Systems rallies nearly 5%, hits 52-week high on expansion plans",{'Persistent System': 'positive'},"{""Persistent System"": ""positive""}",11,1,single,positive
+2664,"Pick M&M at a target price of Rs 1,470: Pankaj Pandey",{'M&M': 'positive'},"{""M&M"": ""positive""}",11,1,single,positive
+2685,Rupee poised to rally amid prospects of boost in forex reserves,{'Rupee': 'positive'},"{""Rupee"": ""positive""}",11,1,single,positive
+2707,State-run companies an inexpensive play on PM Modi reforms: Morgan Stanley,{'Morgan Stanley': 'neutral'},"{""Morgan Stanley"": ""neutral""}",11,1,single,neutral
+2737,Vijaya Bank Q1 net profit up 22% to Rs 161 crore,{'Vijaya Bank': 'positive'},"{""Vijaya Bank"": ""positive""}",11,1,single,positive
+2739,Weakness on BJP's Bihar loss would be a buying opportunity: CLSA,{'CLSA': 'neutral'},"{""CLSA"": ""neutral""}",11,1,single,neutral
+2749,7370 mark could be the next support level for Nifty: Mitesh Thacker,{'Nifty': 'positive'},"{""Nifty"": ""positive""}",12,1,single,positive
+2750,7680-7700 on the Nifty remains an important level to watch: Mitesh Thacker,{'Nifty': 'neutral'},"{""Nifty"": ""neutral""}",12,1,single,neutral
+2759,Agri stocks to scale up further despite the recent run: Dhiraj Sachdev,{'Agri stocks': 'positive'},"{""Agri stocks"": ""positive""}",12,1,single,positive
+2760,Airlines surge upto 10% as ATF prices slashed by 7.3 per cent,{'Airlines': 'positive'},"{""Airlines"": ""positive""}",12,1,single,positive
+2772,Aurobindo Pharma rallies 3% on USFDA nod to market generic anti-infective drug,{'Aurobindo Pharma': 'positive'},"{""Aurobindo Pharma"": ""positive""}",12,1,single,positive
+2786,"Construction players to get impetus from Budget 2015: Vinay Khattar, Edelweiss Financial","{'Construction players': 'positive', 'Edelweiss Financial': 'neutral'}","{""Construction players"": ""positive"", ""Edelweiss Financial"": ""neutral""}",12,2,multi,mixed
+2810,Fullerton India Credit Q1 net jumps 51 pc to Rs 43 crore,{'Fullerton India Credit': 'positive'},"{""Fullerton India Credit"": ""positive""}",12,1,single,positive
+2814,"Have strong overweight position on auto ancillaries: BP Singh, Pramerica Mutual Fund",{'auto ancillaries': 'positive'},"{""auto ancillaries"": ""positive""}",12,1,single,positive
+2816,HDFC Bank Q4 net profit up 20.7% YoY; in line with estimates,{'HDFC Bank': 'positive'},"{""HDFC Bank"": ""positive""}",12,1,single,positive
+2847,Karur Vysya Bank Q4 net up 17 pc at Rs 115 cr,{'Karur Vysya Ban': 'positive'},"{""Karur Vysya Ban"": ""positive""}",12,1,single,positive
+2851,Liquidity flowing into emerging markets will help Hindalco move up: Seshadri Bharathan,{'Hindalco': 'positive'},"{""Hindalco"": ""positive""}",12,1,single,positive
+2854,Man Industries surges over 19% intraday on Rs 510 crore export order,{'Man Industries': 'positive'},"{""Man Industries"": ""positive""}",12,1,single,positive
+2857,Maruti has potential to rise 10-15% if market sentiment improves: Deven Choksey.,{'Maruti': 'positive'},"{""Maruti"": ""positive""}",12,1,single,positive
+2860,Mastek: Lower operating costs and lesser forex loss result in margin expansion,{'Mastek': 'positive'},"{""Mastek"": ""positive""}",12,1,single,positive
+2878,Premium valuation for TCS justified among large cap IT stocks: Dipan Mehta,{'TCS': 'positive'},"{""TCS"": ""positive""}",12,1,single,positive
+2934,UB Group to hike stake in MCFL; to buy shares from Zuari,"{'MCFL': 'positive', 'UB Group': 'neutral'}","{""MCFL"": ""positive"", ""UB Group"": ""neutral""}",12,2,multi,mixed
+2972,Edelweiss doubles investor wealth in 2014; Rakesh Jhunjhunwala picks up 1 crore shares,{'Edelweiss': 'positive'},"{""Edelweiss"": ""positive""}",13,1,single,positive
+2999,"Jet, SpiceJet shares Soars on Etihad Deal as brokers turned bullish on aviation","{'Jet': 'positive', 'SpiceJet': 'positive', 'Etihad': 'neutral'}","{""Jet"": ""positive"", ""SpiceJet"": ""positive"", ""Etihad"": ""neutral""}",13,3,multi,mixed
+3020,"NBCC surges 5% as co bags order worth Rs 3,000 crore from AIIMS",{'NBCC': 'positive'},"{""NBCC"": ""positive""}",13,1,single,positive
+3064,Tremendous value in midcap companies; top 5 wealth-creating ideas for next 6-12 months,{'midcap companies': 'positive'},"{""midcap companies"": ""positive""}",13,1,single,positive
+3109,"Rajan pulls off a surprise, cuts repo rate by 50 basis points, stocks rally",{'stocks': 'positive'},"{""stocks"": ""positive""}",14,1,single,positive
+3131,"Citi maintains Sensex December-end target of 32,200, expects 24% upside for index by June '16","{'Sensex': 'positive', 'Citi': 'neutral'}","{""Sensex"": ""positive"", ""Citi"": ""neutral""}",15,2,multi,mixed
+3133,Consumption related stocks rally up to 1% on expected boost from 7th Pay Commission recos,{'Consumption related stocks': 'positive'},"{""Consumption related stocks"": ""positive""}",15,1,single,positive
+3152,"Orient Cement surprises Street with Q4 results; stock jumps over 12% intraday, but ends flat",{'Orient Cement': 'positive'},"{""Orient Cement"": ""positive""}",15,1,single,positive
+3199,"TD Power to bag strong profits in the next 3 years: Girish Pai, Nirmal Bang Institutional Equities","{'TD Power': 'positive', 'Nirmal Bang Institutional Equities': 'neutral'}","{""TD Power"": ""positive"", ""Nirmal Bang Institutional Equities"": ""neutral""}",17,2,multi,mixed
+3210,With 65% stock return PC Jeweller shines in a tough market with a focus on diamonds & exports,{'PC Jeweller': 'positive'},"{""PC Jeweller"": ""positive""}",18,1,single,positive
+3255,"Iraqi turmoil hits Turkish assets, emerging markets lacklustre",{'Turkish assets': 'negative'},"{""Turkish assets"": ""negative""}",8,1,single,negative
+3323,Prakash Industries in a big downtrend: Ambareesh Baliga,{'Prakash Industries': 'negative'},"{""Prakash Industries"": ""negative""}",8,1,single,negative
+3398,Sell Kingfisher Airlines and United Spirits: Ashwani Gujral,"{'Kingfisher Airlines': 'negative', 'United Spirits': 'negative'}","{""Kingfisher Airlines"": ""negative"", ""United Spirits"": ""negative""}",8,2,multi,negative
+3415,Bearish on Infosys: Gaurav Mehta,{'Infosys': 'negative'},"{""Infosys"": ""negative""}",5,1,single,negative
+3420,Deutsche Bank downgrades Indian equities to neutral,"{'Indian equities': 'negative', 'Deutsche Bank': 'neutral'}","{""Indian equities"": ""negative"", ""Deutsche Bank"": ""neutral""}",7,2,multi,mixed
+3438,Gold demand halves despite fall in prices,{'Gold': 'negative'},"{""Gold"": ""negative""}",7,1,single,negative
+3474,"European shares weaken after disappointing French, German data",{'European shares': 'negative'},"{""European shares"": ""negative""}",8,1,single,negative
+3497,DB Realty defers announcement of financial results,{'DB Realty': 'negative'},"{""DB Realty"": ""negative""}",7,1,single,negative
+3509,Copper prices dive amid low overseas trends,{'Copper': 'negative'},"{""Copper"": ""negative""}",7,1,single,negative
+3520,"China yuan slips, seen rangebound in short term",{'China yuan': 'negative'},"{""China yuan"": ""negative""}",8,1,single,negative
+3535,Cardamom futures down on weak demand,{'Cardamom futures': 'negative'},"{""Cardamom futures"": ""negative""}",6,1,single,negative
+3565,Dependence on power sector may hit BHELs margins,{'BHEL': 'negative'},"{""BHEL"": ""negative""}",8,1,single,negative
+3607,"ABB: Fewer orders, rising input costs hurt profits",{'ABB': 'negative'},"{""ABB"": ""negative""}",8,1,single,negative
+3732,FTSE falls as Hong Kong unrest hits Asia-exposed stocks,{'FTSE': 'negative'},"{""FTSE"": ""negative""}",9,1,single,negative
+3747,Hindalco's profit after tax expected to decline by 33%,{'Hindalco': 'negative'},"{""Hindalco"": ""negative""}",9,1,single,negative
+3775,Marico looks bullish but don't buy it: Sandeep Wagle,{'Marico': 'negative'},"{""Marico"": ""negative""}",9,1,single,negative
+3784,Mustardseed futures slip on weak trend in spot market,{'Mustardseed futures': 'negative'},"{""Mustardseed futures"": ""negative""}",9,1,single,negative
+3795,OMC stocks are not very fundamental call: UTI AMC,{'OMC stocks': 'negative'},"{""OMC stocks"": ""negative""}",9,1,single,negative
+3803,Panacea Biotec Q2 net loss at Rs 56 crore,{'Panacea Biotec': 'neutral'},"{""Panacea Biotec"": ""neutral""}",9,1,single,neutral
+3839,SAT upholds SEBI ruling against FTIL on stake sales,"{'SAT': 'neutral', 'SEBI': 'neutral', 'FTIL': 'neutral'}","{""SAT"": ""neutral"", ""SEBI"": ""neutral"", ""FTIL"": ""neutral""}",9,3,multi,neutral
+3865,Sugar turns bitter for india mills as losses mount,{'Sugar': 'negative'},"{""Sugar"": ""negative""}",9,1,single,negative
+3868,Surya Pharma CDR fails; bankers to start recovery process,{'Surya Pharma': 'negative'},"{""Surya Pharma"": ""negative""}",9,1,single,negative
+3871,Tecpro Systems ties up with Pneuplan Oy; stock down,"{'Tecpro Systems': 'negative', 'Pneuplan Oy': 'neutral'}","{""Tecpro Systems"": ""negative"", ""Pneuplan Oy"": ""neutral""}",9,2,multi,mixed
+3903,ACC Q2 net dips 79 pc to Rs 86.31 cr,{'ACC': 'negative'},"{""ACC"": ""negative""}",10,1,single,negative
+3917,Britannia Q3 PAT declines 36.9 pc to Rs 29.1 cr,{'Britannia': 'negative'},"{""Britannia"": ""negative""}",10,1,single,negative
+3919,"Cairn India Q3 PAT down 5% at 2,884 cr, QoQ",{'Cairn India': 'negative'},"{""Cairn India"": ""negative""}",10,1,single,negative
+3921,Canara Bank Q4 profit down 16% at Rs 611 crore,{'Canara Bank': 'negative'},"{""Canara Bank"": ""negative""}",10,1,single,negative
+3940,Delta Corp can get down to 40 levels: Ashwani Gujral,{'Delta Corp': 'negative'},"{""Delta Corp"": ""negative""}",10,1,single,negative
+3947,Do not prefer United Spirits at current levels: Avinnash Gorakssakar,{'United Spirits': 'negative'},"{""United Spirits"": ""negative""}",10,1,single,negative
+3953,"Easy ride over for shipping companies, global slowdown a drag",{'shipping companies': 'negative'},"{""shipping companies"": ""negative""}",10,1,single,negative
+3972,"Global stocks slump as ECB disappoints, US rate debate rages",{'Global stocks': 'negative'},"{""Global stocks"": ""negative""}",10,1,single,negative
+3978,Gontermann-Peipers (India) posts Rs 5.65 crore net loss in Q1,{'Gontermann-Peipers': 'neutral'},"{""Gontermann-Peipers"": ""neutral""}",10,1,single,neutral
+3981,Hardening rupee fails to attract NRIs to invest in India,{'rupee': 'negative'},"{""rupee"": ""negative""}",10,1,single,negative
+4005,"Indonesian rupiah weakens 1.1 per cent to 13,550 per dollar",{'Indonesian rupiah': 'negative'},"{""Indonesian rupiah"": ""negative""}",10,1,single,negative
+4013,IT stocks fall as much as 5% on strong rupee,"{'rupee': 'positive', 'IT stocks': 'negative'}","{""rupee"": ""positive"", ""IT stocks"": ""negative""}",10,2,multi,mixed
+4017,JP Associates' Q2 profit nearly halved at Rs 68 crore,{'JP Associates': 'negative'},"{""JP Associates"": ""negative""}",10,1,single,negative
+4054,Private banks rally may stall as FII stake nears limit,{'Private banks': 'positive'},"{""Private banks"": ""positive""}",10,1,single,positive
+4064,SAIL to speed up coal acquisition plan abroad; stock down,{'SAIL': 'negative'},"{""SAIL"": ""negative""}",10,1,single,negative
+4083,SPARC net loss widens to Rs 9.40 crore in Q4,{'SPARC': 'negative'},"{""SPARC"": ""negative""}",10,1,single,negative
+4116,"Worried about Infosys' stability of margins: Saurabh Mukherjea, Ambit Capital","{'Infosys': 'negative', 'Ambit Capital': 'neutral'}","{""Infosys"": ""negative"", ""Ambit Capital"": ""neutral""}",10,2,multi,mixed
+4206,"Foreign brokerages expect a market correction, say positive poll outcome factored",{'Foreign brokerages': 'negative'},"{""Foreign brokerages"": ""negative""}",11,1,single,negative
+4213,Go short in metal stocks that are in green: Ashwani Gujral,{'metal stocks': 'negative'},"{""metal stocks"": ""negative""}",11,1,single,negative
+4217,Gold declines to 1-week low as Fed seen cutting more stimulus,{'Gold': 'negative'},"{""Gold"": ""negative""}",11,1,single,negative
+4302,"SBI Q3 profit down 10 per cent at Rs 3,354.94 cr",{'SBI': 'negative'},"{""SBI"": ""negative""}",11,1,single,negative
+4307,Sell Bharti Airtel with a target of Rs 315: Prakash Gaba,{'Bharti Airtel': 'negative'},"{""Bharti Airtel"": ""negative""}",11,1,single,negative
+4337,"Syndicate Bank tanks over 7%, hits 52-week low post Q1 numbers",{'Syndicate Bank': 'negative'},"{""Syndicate Bank"": ""negative""}",11,1,single,negative
+4340,"Target for Indiabulls is 225, stop loss around 145-150: Kunal Bothra",{'Indiabulls': 'negative'},"{""Indiabulls"": ""negative""}",11,1,single,negative
+4352,Wall Street slips from record; focus shifts to US Federal Reserve,{'Wall Street': 'negative'},"{""Wall Street"": ""negative""}",11,1,single,negative
+4366,Adani Power slips over 2% on reports of over-valuation of equipment imports,{'Adani Power': 'negative'},"{""Adani Power"": ""negative""}",12,1,single,negative
+4388,Commodity bourses turnover drops by over 36 pc in April-December of FY'14,{'Commodity bourses': 'negative'},"{""Commodity bourses"": ""negative""}",12,1,single,negative
+4397,"Eicher Motors a case of over-expectation, stock doesn't look cheap: Kunj Bansal",{'Eicher Motors': 'negative'},"{""Eicher Motors"": ""negative""}",12,1,single,negative
+4438,"Macro headwinds are against the auto stocks: Vikas Khemani, Edelweiss Securities Ltd",{'auto stocks': 'negative'},"{""auto stocks"": ""negative""}",12,1,single,negative
+4447,Muthoot Finance net profit falls 28 per cent to Rs 194 crore,{'Muthoot Finance': 'negative'},"{""Muthoot Finance"": ""negative""}",12,1,single,negative
+4498,Short sell Reliance Capital in case of a sell off: Deepak Mohoni,{'Reliance Capital': 'negative'},"{""Reliance Capital"": ""negative""}",12,1,single,negative
+4500,Siemens net slump 90 pc to Rs 29.9 cr in March qtr,{'Siemens': 'negative'},"{""Siemens"": ""negative""}",12,1,single,negative
+4502,"Slower project execution, drop in business verticals to weigh heavy on L&T",{'L&T': 'negative'},"{""L&T"": ""negative""}",12,1,single,negative
+4574,"If global markets fall, 5300 on Nifty would be difficult: Deepak Mohoni, trendwatchindia.com",{'Nifty': 'negative'},"{""Nifty"": ""negative""}",13,1,single,negative
+4583,MCX paid Rs 709 crore to FTIL & group of companies: PwC report,"{'MCX': 'neutral', 'FTIL': 'neutral'}","{""MCX"": ""neutral"", ""FTIL"": ""neutral""}",13,2,multi,neutral
+4593,Pfizer net profit declines 56.11 per cent to Rs 220.85 crore in FY14,{'Pfizer': 'negative'},"{""Pfizer"": ""negative""}",13,1,single,negative
+4601,Sahara chief Subrata Roy should be punished for contempt: SEBI to Supreme Court,"{'Sahara': 'negative', 'SEBI': 'neutral'}","{""Sahara"": ""negative"", ""SEBI"": ""neutral""}",13,2,multi,mixed
+4609,"Sinking Chinese stock market: How exposed are you, how did the bubble begin",{'Chinese stock market': 'negative'},"{""Chinese stock market"": ""negative""}",13,1,single,negative
+4615,Strict import curbs drop gold demand by 13.5% in 2014: World Gold Council,{'World Gold Council': 'neutral'},"{""World Gold Council"": ""neutral""}",13,1,single,neutral
+4618,"Swiss franc hits three week low versus euro, talk of SNB intervention swirls","{'Swiss franc': 'negative', 'euro': 'neutral'}","{""Swiss franc"": ""negative"", ""euro"": ""neutral""}",13,2,multi,mixed
+4654,"Real Estate Bill just a temporary sentiment booster, says Mehraboon Irani on realty stocks",{'realty stocks': 'negative'},"{""realty stocks"": ""negative""}",14,1,single,negative
+4657,Retail stocks take a hit as AAP says no to FDI-funded stores in Delhi,{'Retail stocks': 'negative'},"{""Retail stocks"": ""negative""}",14,1,single,negative
+4692,JBCPL stock suffers drastic dip post J&J deal; co to grow other biz with sale proceeds,{'JBCPL': 'negative'},"{""JBCPL"": ""negative""}",16,1,single,negative
+4712,Blue-chips lead from front on board rejigs,{'Blue-chips': 'positive'},"{""Blue-chips"": ""positive""}",7,1,single,positive
+4767,"Corporation Bank, Bank of Maharashtra, Karnataka Bank great options in mid-sized banking stocks: Avinnash Gorakssakar","{'Corporation Bank': 'positive', 'Bank of Maharashtra': 'positive', 'Karnataka Bank': 'positive'}","{""Corporation Bank"": ""positive"", ""Bank of Maharashtra"": ""positive"", ""Karnataka Bank"": ""positive""}",15,3,multi,positive
+4772,"Insider trading: Sebi slaps notices, fines on staff of top corporates like Wipro, ITC, M&M","{'Wipro': 'negative', 'ITC': 'negative', 'M&M': 'negative'}","{""Wipro"": ""negative"", ""ITC"": ""negative"", ""M&M"": ""negative""}",15,3,multi,negative
+4793,"Bajaj Finserv, Max India, Reliance Capital rally as Cabinet clears 49% FDI in Insurance","{'Bajaj Finserv': 'positive', 'Max India': 'positive', 'Reliance Capital': 'positive'}","{""Bajaj Finserv"": ""positive"", ""Max India"": ""positive"", ""Reliance Capital"": ""positive""}",14,3,multi,positive
+4835,"Betting on South Indian Bank, MMTC, Oberoi Realty and Bombay Burmah: G Chokkalingam","{'South Indian Bank': 'positive', 'MMTC': 'positive', 'Oberoi Realty': 'positive', 'Bombay Burmah': 'positive'}","{""South Indian Bank"": ""positive"", ""MMTC"": ""positive"", ""Oberoi Realty"": ""positive"", ""Bombay Burmah"": ""positive""}",13,4,multi,positive
+4911,"Positive on oil and gas stocks: Sadanand Shetty, Taurus Asset Management Company","{'oil and gas stocks': 'positive', 'Taurus Asset Management Company': 'neutral'}","{""oil and gas stocks"": ""positive"", ""Taurus Asset Management Company"": ""neutral""}",12,2,multi,mixed
+4923,"Spicejet, Jet Airways rally over 7% each as OMCs slash ATF prices","{'Spicejet': 'positive', 'Jet Airways': 'positive'}","{""Spicejet"": ""positive"", ""Jet Airways"": ""positive""}",12,2,multi,positive
+4929,UBS initiates coverage on Bharat Forge and Motherson Sumi with a 'buy',"{'Bharat Forge': 'positive', 'Motherson Sumi': 'positive', 'UBS': 'neutral'}","{""Bharat Forge"": ""positive"", ""Motherson Sumi"": ""positive"", ""UBS"": ""neutral""}",12,3,multi,mixed
+4930,"Unitech, DLF, HDIL bottomed out, 5-7% upside from is visible: Sandeep Wagle","{'Unitech': 'positive', 'DLF': 'positive', 'HDIL': 'positive'}","{""Unitech"": ""positive"", ""DLF"": ""positive"", ""HDIL"": ""positive""}",12,3,multi,positive
+4946,"Two-wheeler stocks available at compelling valuations, prefer Hero MotoCorp: Harendra Kumar","{'Hero MotoCorp': 'positive', 'Two-wheeler stocks': 'negative'}","{""Hero MotoCorp"": ""positive"", ""Two-wheeler stocks"": ""negative""}",11,2,multi,mixed
+4956,"Bank, Realty & Auto stocks slip after RBI keeps rates unchanged","{'Bank': 'negative', 'Realty': 'negative', 'Auto stocks': 'negative'}","{""Bank"": ""negative"", ""Realty"": ""negative"", ""Auto stocks"": ""negative""}",11,3,multi,negative
+4962,"Chart Check from Angel Broking for Tuesday, March 20: Glaxo, Arvind","{'Glaxo': 'neutral', 'Arvind': 'neutral'}","{""Glaxo"": ""neutral"", ""Arvind"": ""neutral""}",11,2,multi,neutral
+5009,"Sensex, Nifty hit fresh record high; top ten stocks in focus","{'Sensex': 'positive', 'Nifty': 'positive'}","{""Sensex"": ""positive"", ""Nifty"": ""positive""}",11,2,multi,positive
+5010,"Sensex, Nifty trading in a range; top 20 intraday trading ideas","{'Sensex': 'neutral', 'Nifty': 'neutral'}","{""Sensex"": ""neutral"", ""Nifty"": ""neutral""}",11,2,multi,neutral
+5042,"Adani Ports, Lanco, Punj drop as bidding for projects restricted","{'Adani Ports': 'negative', 'Lanco': 'negative', 'Punj': 'negative'}","{""Adani Ports"": ""negative"", ""Lanco"": ""negative"", ""Punj"": ""negative""}",10,3,multi,negative
+5063,CERC order slightly negative for NTPC and Power Grid: CLSA,"{'NTPC': 'negative', 'Power Grid': 'negative', 'CLSA': 'neutral'}","{""NTPC"": ""negative"", ""Power Grid"": ""negative"", ""CLSA"": ""neutral""}",10,3,multi,mixed
+5065,"Seoul shares poised to gain for 3rd day, won eases","{'Seoul shares': 'positive', 'won': 'negative'}","{""Seoul shares"": ""positive"", ""won"": ""negative""}",10,2,multi,mixed
+5076,"Essar Oil, Essar Ports crack as promoters deny delisting plans","{'Essar Oil': 'negative', 'Essar Ports': 'negative'}","{""Essar Oil"": ""negative"", ""Essar Ports"": ""negative""}",10,2,multi,negative
+5122,"Sensex in red, Nifty below 7,850; top 20 trading ideas","{'Sensex': 'negative', 'Nifty': 'negative'}","{""Sensex"": ""negative"", ""Nifty"": ""negative""}",10,2,multi,negative
+5123,"Sensex in red; technology, auto and realty lead the fall","{'Sensex': 'negative', 'technology': 'negative', 'auto': 'negative', 'realty': 'negative'}","{""Sensex"": ""negative"", ""technology"": ""negative"", ""auto"": ""negative"", ""realty"": ""negative""}",10,4,multi,negative
+5174,"MMTC-PAMP gold, silver coins stock sold out on Dhanteras","{'gold': 'positive', 'silver': 'positive'}","{""gold"": ""positive"", ""silver"": ""positive""}",9,2,multi,positive
+5189,"Sensex rangebound ahead of Christmas holiday; Nifty50 holds 7,850","{'Sensex': 'neutral', 'Nifty50': 'neutral'}","{""Sensex"": ""neutral"", ""Nifty50"": ""neutral""}",9,2,multi,neutral
+5202,"Tech leads Nasdaq, S&P 500; Disney sparks media selloff","{'Tech': 'positive', 'Nasdaq': 'neutral', 'S&P 500': 'neutral', 'Disney': 'neutral'}","{""Tech"": ""positive"", ""Nasdaq"": ""neutral"", ""S&P 500"": ""neutral"", ""Disney"": ""neutral""}",9,4,multi,mixed
+5211,"HCC, Nagarjuna Constructions look robust: Anand Tandon, Brics Securities","{'HCC': 'positive', 'Nagarjuna Constructions': 'positive', 'Brics Securities': 'neutral'}","{""HCC"": ""positive"", ""Nagarjuna Constructions"": ""positive"", ""Brics Securities"": ""neutral""}",9,3,multi,mixed
+5230,Adequate stocks drag down mentha oil futures 0.53%,{'mentha oil futures': 'negative'},"{""mentha oil futures"": ""negative""}",8,1,single,negative
+5236,"Banks, realty decline ahead of RBI policy meet","{'Banks': 'negative', 'realty': 'negative'}","{""Banks"": ""negative"", ""realty"": ""negative""}",8,2,multi,negative
+5243,"Dealing room: Petronet, Just Dial, Godrej Properties, PVR","{'Petronet': 'neutral', 'Just Dial': 'neutral', 'Godrej Properties': 'neutral', 'PVR': 'neutral'}","{""Petronet"": ""neutral"", ""Just Dial"": ""neutral"", ""Godrej Properties"": ""neutral"", ""PVR"": ""neutral""}",8,4,multi,neutral
+5343,"Rice, soya pick up on better rains","{'Rice': 'positive', 'soya': 'positive'}","{""Rice"": ""positive"", ""soya"": ""positive""}",7,2,multi,positive
+5350,"Copper, nickel rise on global cues","{'Copper': 'positive', 'nickel': 'positive'}","{""Copper"": ""positive"", ""nickel"": ""positive""}",6,2,multi,positive
+5366,"Asian shares sag, dollar steadies","{'Asian shares': 'negative', 'dollar': 'neutral'}","{""Asian shares"": ""negative"", ""dollar"": ""neutral""}",5,2,multi,mixed
+5396,Rupee-dollar may move within 44.70-45.20 band,"{'Rupee': 'neutral', 'dollar': 'neutral'}","{""Rupee"": ""neutral"", ""dollar"": ""neutral""}",6,2,multi,neutral
+5397,Religare launches new trading portal,{'Religare': 'neutral'},"{""Religare"": ""neutral""}",5,1,single,neutral
+5406,OPEC vs Shale: The big debate,"{'OPEC': 'neutral', 'Shale': 'neutral'}","{""OPEC"": ""neutral"", ""Shale"": ""neutral""}",6,2,multi,neutral
+5411,Downside risk to NIIT looks limited,{'NIIT': 'neutral'},"{""NIIT"": ""neutral""}",6,1,single,neutral
+5413,Nifty to stay stock-specific: Mitesh Thacker,{'Nifty': 'neutral'},"{""Nifty"": ""neutral""}",6,1,single,neutral
+5419,Morgan Stanley India head steps down,{'Morgan Stanley India': 'neutral'},"{""Morgan Stanley India"": ""neutral""}",6,1,single,neutral
+5422,Micromax plans Rs 426-crore IPO,{'Micromax': 'neutral'},"{""Micromax"": ""neutral""}",5,1,single,neutral
+5442,Day trading guide by IIFL,{'IIFL': 'neutral'},"{""IIFL"": ""neutral""}",5,1,single,neutral
+5444,HSBC holds oil at $60,"{'HSBC': 'neutral', 'oil': 'neutral'}","{""HSBC"": ""neutral"", ""oil"": ""neutral""}",5,2,multi,neutral
+5499,Axeon appoints ex-Peugeot India boss Rajesh Nellore,"{'Axeon': 'neutral', 'Peugeot India': 'neutral'}","{""Axeon"": ""neutral"", ""Peugeot India"": ""neutral""}",7,2,multi,neutral
+5501,Bharti Airtel Q2 results: Ten key takeaways,{'Bharti Airtel': 'neutral'},"{""Bharti Airtel"": ""neutral""}",7,1,single,neutral
+5544,Gold-linked money pooling schemes under Sebi scanner,"{'Gold': 'neutral', 'Sebi': 'neutral'}","{""Gold"": ""neutral"", ""Sebi"": ""neutral""}",7,2,multi,neutral
+5566,JSW Steel promoter hikes stake in company,{'JSW Steel': 'neutral'},"{""JSW Steel"": ""neutral""}",7,1,single,neutral
+5573,Markets may consolidate post Budget: Ashwani Gujral,{'Markets': 'neutral'},"{""Markets"": ""neutral""}",7,1,single,neutral
+5593,Nihilent Technologies considering IPO in 12-18 months,{'Nihilent Technologies': 'neutral'},"{""Nihilent Technologies"": ""neutral""}",7,1,single,neutral
+5609,Polycom appoints Geoff Thomas as APAC President,"{'Polycom': 'neutral', 'APAC': 'neutral'}","{""Polycom"": ""neutral"", ""APAC"": ""neutral""}",7,2,multi,neutral
+5611,Prestige Estates Projects IPO: What experts say,{'Prestige Estates Projects': 'neutral'},"{""Prestige Estates Projects"": ""neutral""}",7,1,single,neutral
+5622,Replanting to help tea cos raise yield,{'tea cos': 'neutral'},"{""tea cos"": ""neutral""}",7,1,single,neutral
+5624,Rocket Internet joins rush of e-commerce listings,{'Rocket Internet': 'neutral'},"{""Rocket Internet"": ""neutral""}",7,1,single,neutral
+5634,Sebi relaxes debt-equity conversion norms for banks,"{'Sebi': 'neutral', 'banks': 'neutral'}","{""Sebi"": ""neutral"", ""banks"": ""neutral""}",7,2,multi,neutral
+5654,TCS shares end flat after Mitsubishi deal,"{'TCS': 'neutral', 'Mitsubishi': 'neutral'}","{""TCS"": ""neutral"", ""Mitsubishi"": ""neutral""}",7,2,multi,neutral
+5680,Aircel Appoints Kaizad Heerjee as Chief Operating Officer,{'Aircel': 'neutral'},"{""Aircel"": ""neutral""}",8,1,single,neutral
+5690,"April 12, 2014: Mecklai Financial report on rupee","{'Mecklai Financial': 'neutral', 'rupee': 'neutral'}","{""Mecklai Financial"": ""neutral"", ""rupee"": ""neutral""}",8,2,multi,neutral
+5693,Asia Index launches S&P BSE India Infrastructure Index,{'Asia Index': 'neutral'},"{""Asia Index"": ""neutral""}",8,1,single,neutral
+5710,"BSE currency derivatives turnover tops Rs 4,000 crore",{'BSE currency derivatives': 'neutral'},"{""BSE currency derivatives"": ""neutral""}",8,1,single,neutral
+5737,Decoding the cryogenic engine used in ISRO's launch,{'ISRO': 'neutral'},"{""ISRO"": ""neutral""}",8,1,single,neutral
+5740,"DQE India plans IPO, chalks out expansion plans",{'DQE India': 'neutral'},"{""DQE India"": ""neutral""}",8,1,single,neutral
+5745,Emami names Ajith Babu Narasimha new healthcare CEO,{'Emami': 'neutral'},"{""Emami"": ""neutral""}",8,1,single,neutral
+5827,MSCI shifting most of its operations to India,{'MSCI': 'neutral'},"{""MSCI"": ""neutral""}",8,1,single,neutral
+5864,Pre-market: Nifty seen opening flat; may retest 8350,{'Nifty': 'neutral'},"{""Nifty"": ""neutral""}",8,1,single,neutral
+5871,Race hots up for U K Sinha's successor,{'Race': 'neutral'},"{""Race"": ""neutral""}",8,1,single,neutral
+5957,Achhe Din' ahead as quarterly results reflect market optimism,{'market': 'positive'},"{""market"": ""positive""}",9,1,single,positive
+5982,Billionaire John Paulson retains stake in biggest gold ETP,{'gold': 'neutral'},"{""gold"": ""neutral""}",9,1,single,neutral
+6009,Commexes asked to implement FSLRC suggestion from next month,{'Commexes': 'neutral'},"{""Commexes"": ""neutral""}",9,1,single,neutral
+6045,Gurmit Singh joins Yahoo India as new Managing Director,{'Yahoo India': 'neutral'},"{""Yahoo India"": ""neutral""}",9,1,single,neutral
+6046,Guruvayur temple to buy 10 kg saffron every month,{'saffron': 'neutral'},"{""saffron"": ""neutral""}",9,1,single,neutral
+6051,HSBC securities registers for new Foreign Portfolio Investor scheme,{'HSBC securities': 'neutral'},"{""HSBC securities"": ""neutral""}",9,1,single,neutral
+6062,"Indian funds, HNIs eye slice of Alibaba mega IPO","{'Indian funds': 'neutral', 'HNI': 'neutral', 'Alibaba': 'neutral'}","{""Indian funds"": ""neutral"", ""HNI"": ""neutral"", ""Alibaba"": ""neutral""}",9,3,multi,neutral
+6064,Infosys Q3 earnings: Five things to watch out for,{'Infosys': 'neutral'},"{""Infosys"": ""neutral""}",9,1,single,neutral
+6103,MT Educare plans IPO for college campus in Karnataka,{'MT Educare': 'neutral'},"{""MT Educare"": ""neutral""}",9,1,single,neutral
+6107,New consent order norms in a few weeks: Sebi,{'Sebi': 'neutral'},"{""Sebi"": ""neutral""}",9,1,single,neutral
+6109,NHPC reports Rs 719 cr net profit for Q1,{'NHPC': 'neutral'},"{""NHPC"": ""neutral""}",9,1,single,neutral
+6113,Nikkei steady as China data arrives in-line with expectations,{'Nikkei': 'neutral'},"{""Nikkei"": ""neutral""}",9,1,single,neutral
+6130,Piramal Enterprises Q1 net profit at Rs 4.08 crore,{'Piramal Enterprises': 'neutral'},"{""Piramal Enterprises"": ""neutral""}",9,1,single,neutral
+6137,PSU banks showing some signs of life: Ajay Bodke,{'PSU banks': 'neutral'},"{""PSU banks"": ""neutral""}",9,1,single,neutral
+6164,Sebi allows 100 alternative funds to operate in India,{'Sebi': 'neutral'},"{""Sebi"": ""neutral""}",9,1,single,neutral
+6175,Sebi to act tough in high-profile insider trading cases,{'Sebi': 'neutral'},"{""Sebi"": ""neutral""}",9,1,single,neutral
+6195,Target for Nifty Future seen at 9180-9200: Ashish Chaturmohta,{'Nifty Future': 'neutral'},"{""Nifty Future"": ""neutral""}",9,1,single,neutral
+6198,"Tata Sons appoints Sunil Sinha Resident Director, MENA region",{'Tata Sons': 'neutral'},"{""Tata Sons"": ""neutral""}",9,1,single,neutral
+6203,The fundamental road ahead: Markets seen rangebound in December,{'Markets': 'neutral'},"{""Markets"": ""neutral""}",9,1,single,neutral
+6229,Adani Group to hit global bond mkt with $1.5-bn issue,{'Adani Group': 'neutral'},"{""Adani Group"": ""neutral""}",10,1,single,neutral
+6234,Atul Auto will find resistance around Rs 128-130: Ashwani Gujral,{'Atul Auto': 'neutral'},"{""Atul Auto"": ""neutral""}",10,1,single,neutral
+6254,Clariant Chemicals posts Rs 166.77 crore net profit in 2013,{'Clariant Chemicals': 'neutral'},"{""Clariant Chemicals"": ""neutral""}",10,1,single,neutral
+6271,F&O Tracker: Nifty likely to end at 8400 on expiry,{'Nifty': 'neutral'},"{""Nifty"": ""neutral""}",10,1,single,neutral
+6339,Matrimony.com files papers to raise Rs 600-700 cr via IPO,{'Matrimony.com': 'neutral'},"{""Matrimony.com"": ""neutral""}",10,1,single,neutral
+6343,MF revival will be top on new SEBI chief's list,{'SEBI': 'neutral'},"{""SEBI"": ""neutral""}",10,1,single,neutral
+6354,Nifty can move beyond 7000 only post elections: Arvind Sanger,{'Nifty': 'neutral'},"{""Nifty"": ""neutral""}",10,1,single,neutral
+6379,Rakesh Sethi takes over as new CMD of Allahabad Bank,{'Allahabad Bank': 'neutral'},"{""Allahabad Bank"": ""neutral""}",10,1,single,neutral
+6394,Sebi issues norms for sharing KYC details with financial regulators,{'Sebi': 'neutral'},"{""Sebi"": ""neutral""}",10,1,single,neutral
+6441,2014: A year for midcaps - Do you have a strategy?,{'midcaps': 'positive'},"{""midcaps"": ""positive""}",11,1,single,positive
+6550,"Markets overbought, hence there could be momentum loss: Mitesh Thacker, miteshthacker.com","{'miteshthacker.com': 'neutral', 'Markets': 'neutral'}","{""miteshthacker.com"": ""neutral"", ""Markets"": ""neutral""}",11,2,multi,neutral
+6590,RIL case: SAT seeks Sebi clarity on new consent mechanism norms,"{'RIL': 'neutral', 'SAT': 'neutral', 'Sebi': 'neutral'}","{""RIL"": ""neutral"", ""SAT"": ""neutral"", ""Sebi"": ""neutral""}",11,3,multi,neutral
+6603,SelectUSA arrives to lure SMEs to set up shop in USA,"{'SelectUSA': 'neutral', 'USA': 'neutral'}","{""SelectUSA"": ""neutral"", ""USA"": ""neutral""}",11,2,multi,neutral
+6686,Grey IPO market shows signs of revival with Sensex scaling new peaks,{'Sensex': 'neutral'},"{""Sensex"": ""neutral""}",12,1,single,neutral
+6699,Jawed Habib files IPO application with SEBI to raise Rs 60 cr,"{'Jawed Habib': 'neutral', 'SEBI': 'neutral'}","{""Jawed Habib"": ""neutral"", ""SEBI"": ""neutral""}",12,2,multi,neutral
+6713,MSCI to be flexible on review schedule for China A share inclusion,{'MSCI': 'neutral'},"{""MSCI"": ""neutral""}",12,1,single,neutral
+6714,Multiple positives already priced in: Moderate your expectations from markets in 2015,{'markets': 'neutral'},"{""markets"": ""neutral""}",12,1,single,neutral
+6732,RBI monetary policy to set the tone for stock market this week,"{'RBI': 'neutral', 'stock market': 'neutral'}","{""RBI"": ""neutral"", ""stock market"": ""neutral""}",12,2,multi,neutral
+6759,"Unsure about deregulation impact on fertilizers: Sanjeev Prasad, ED, Kotak Institutional Equities",{'Kotak Institutional Equities': 'neutral'},"{""Kotak Institutional Equities"": ""neutral""}",12,1,single,neutral
+6765,World's first fixed income Indian ETF to be traded on Deutsche Bourse,{'Deutsche Bourse': 'neutral'},"{""Deutsche Bourse"": ""neutral""}",12,1,single,neutral
+6819,Railways finance arm to issue Rs 6000 crore tax-free bonds in current fiscal,{'Railways': 'neutral'},"{""Railways"": ""neutral""}",13,1,single,neutral
+6871,"Asset allocation a better strategy for individual investor: Prashant Sharma, Max New York Life Insurance",{'Max New York Life Insurance': 'neutral'},"{""Max New York Life Insurance"": ""neutral""}",15,1,single,neutral
+6884,"Trying to find where weakness is coming from in financial space:  Jitendra Mehta, Edelweiss",{'Edelweiss': 'neutral'},"{""Edelweiss"": ""neutral""}",15,1,single,neutral
+6959,NBFC space looks attractive: Gaurav Doshi,{'NBFC': 'positive'},"{""NBFC"": ""positive""}",6,1,single,positive
+6988,Muzaffarnagars Gur industry recovers post-riot,{'Gur industry': 'positive'},"{""Gur industry"": ""positive""}",5,1,single,positive
+6995,Firstsource Solutions Q3 net jumps three-fold,{'Firstsource Solutions': 'positive'},"{""Firstsource Solutions"": ""positive""}",6,1,single,positive
+7016,Caustic soda rises on industrial demand,{'Caustic soda': 'positive'},"{""Caustic soda"": ""positive""}",6,1,single,positive
+7019,Castorseed futures recover on short covering,{'Castorseed': 'positive'},"{""Castorseed"": ""positive""}",6,1,single,positive
+7028,Ashoka Buildcon shares surge over 15%,{'Ashoka Buildcon': 'positive'},"{""Ashoka Buildcon"": ""positive""}",6,1,single,positive
+7054,Bonds up on delayed rate increase speculation,{'Bonds': 'positive'},"{""Bonds"": ""positive""}",7,1,single,positive
+7057,Buoyant StanChart helps Europe stocks bounce back,"{'StanChart': 'positive', 'Europe stocks': 'positive'}","{""StanChart"": ""positive"", ""Europe stocks"": ""positive""}",7,2,multi,positive
+7075,Defence stocks: Investors go on the offensive,{'Defence stocks': 'positive'},"{""Defence stocks"": ""positive""}",7,1,single,positive
+7079,Dish TV's prospects looking bright: Sandip Sabharwal,{'Dish TV': 'positive'},"{""Dish TV"": ""positive""}",7,1,single,positive
+7110,"Industrial demand lifts nickel futures, rises 0.72%",{'nickel': 'positive'},"{""nickel"": ""positive""}",7,1,single,positive
+7135,Near term bottoms of Nifty shifting higher,{'Nifty': 'positive'},"{""Nifty"": ""positive""}",7,1,single,positive
+7139,"Overseas cues, spot demand lift nickel futures",{'nickel': 'positive'},"{""nickel"": ""positive""}",7,1,single,positive
+7152,Recommend Lupin in pharmaceutical space: G Chokkalingam,{'Lupin': 'positive'},"{""Lupin"": ""positive""}",7,1,single,positive
+7156,Rouble continues gains as oil price firms,"{'Rouble': 'positive', 'oil': 'positive'}","{""Rouble"": ""positive"", ""oil"": ""positive""}",7,2,multi,positive
+7161,Select edible oils up on retailers demand,{'Select edible oils': 'positive'},"{""Select edible oils"": ""positive""}",7,1,single,positive
+7179,Turmeric futures gain 0.79% on rising demand,{'Turmeric': 'positive'},"{""Turmeric"": ""positive""}",7,1,single,positive
+7183,Very bullish on NBFC space: Sudip Bandyopadhyay,{'NBFC': 'positive'},"{""NBFC"": ""positive""}",7,1,single,positive
+7213,"Auto, pharma top wealth creators in 4 years","{'Auto': 'positive', 'pharma': 'positive'}","{""Auto"": ""positive"", ""pharma"": ""positive""}",8,2,multi,positive
+7215,Balrampur Chini Mills Q2 net up by four-fold,{'Balrampur Chini Mills': 'positive'},"{""Balrampur Chini Mills"": ""positive""}",8,1,single,positive
+7220,Bharat Forge seems a safe bet: Deepak Mohoni,{'Bharat Forge': 'positive'},"{""Bharat Forge"": ""positive""}",8,1,single,positive
+7236,City Union Bank attractive bet for long-term investors,{'City Union Bank': 'positive'},"{""City Union Bank"": ""positive""}",8,1,single,positive
+7252,Emkay raises TCS target price to Rs 1075,"{'TCS': 'positive', 'Emkay': 'neutral'}","{""TCS"": ""positive"", ""Emkay"": ""neutral""}",8,2,multi,mixed
+7261,Festival season to rev up gold jewellery business,{'gold jewellery': 'positive'},"{""gold jewellery"": ""positive""}",8,1,single,positive
+7325,Patel Integrated Logistics rallies 45% in two days,{'Patel Integrated Logistics': 'positive'},"{""Patel Integrated Logistics"": ""positive""}",8,1,single,positive
+7326,Petronet LNG is a good pick: Rajesh Jain,{'Petronet LNG': 'positive'},"{""Petronet LNG"": ""positive""}",8,1,single,positive
+7334,Raghuram Rajan's 'rate-cut' talk cheer markets; Sensex rallies,"{'Sensex': 'positive', 'markets': 'positive'}","{""Sensex"": ""positive"", ""markets"": ""positive""}",8,2,multi,positive
+7363,SKS Microfinance seen struggling short-term; stock up 9%,{'SKS Microfinance': 'positive'},"{""SKS Microfinance"": ""positive""}",8,1,single,positive
+7391,Very bullish about current market scenario: Taher Badshah,{'market': 'positive'},"{""market"": ""positive""}",8,1,single,positive
+7417,Asia stocks hit 3-yr high on promising economic signs,{'Asia stocks': 'positive'},"{""Asia stocks"": ""positive""}",9,1,single,positive
+7433,BPO Hinduja Global Q1 revenue rises but profit halves,{'Hinduja Global': 'positive'},"{""Hinduja Global"": ""positive""}",9,1,single,positive
+7448,CCL Products rallies over 11% on strong Q2 results,{'CCL Products': 'positive'},"{""CCL Products"": ""positive""}",9,1,single,positive
+7461,Crompton Greaves December quarter Net up 27.67 per cent,{'Crompton Greaves': 'positive'},"{""Crompton Greaves"": ""positive""}",9,1,single,positive
+7477,Eicher Motors jumps 3% on hike in FII limit,{'Eicher Motors': 'positive'},"{""Eicher Motors"": ""positive""}",9,1,single,positive
+7500,"Firm demand, tight arrivals lift cardamom futures by 0.85%",{'cardamom': 'positive'},"{""cardamom"": ""positive""}",9,1,single,positive
+7502,Fortis Healthcare rises over 3 pc on acquisition move,{'Fortis Healthcare': 'positive'},"{""Fortis Healthcare"": ""positive""}",9,1,single,positive
+7514,Gold's safe-haven gains from Greece fizzle on robust dollar,"{'Gold': 'positive', 'dollar': 'positive'}","{""Gold"": ""positive"", ""dollar"": ""positive""}",9,2,multi,positive
+7538,Infosys leads CNX IT rally ahead of Q1FY15 results,{'Infosys': 'positive'},"{""Infosys"": ""positive""}",9,1,single,positive
+7555,Kitex Garments surges as Motilal Oswal sees 50% upside,"{'Kitex Garments': 'positive', 'Motilal Oswal': 'neutral'}","{""Kitex Garments"": ""positive"", ""Motilal Oswal"": ""neutral""}",9,2,multi,mixed
+7604,Patni Computers zooms 8 pc on stake sale buzz,{'Patni Computers': 'positive'},"{""Patni Computers"": ""positive""}",9,1,single,positive
+7609,"Potato futures extend gains, climb 3% on strong demand",{'Potato': 'positive'},"{""Potato"": ""positive""}",9,1,single,positive
+7634,SBBJ Q2 profit rises 48pc at Rs 127 crore,{'SBBJ': 'positive'},"{""SBBJ"": ""positive""}",9,1,single,positive
+7635,SCI to operate GAILs nine LNG ships; stock rallies,"{'SCI': 'positive', 'GAIL': 'neutral'}","{""SCI"": ""positive"", ""GAIL"": ""neutral""}",9,2,multi,mixed
+7639,Shalimar paints has good headroom for growth: Prakash Diwan,{'Shalimar paints': 'positive'},"{""Shalimar paints"": ""positive""}",9,1,single,positive
+7642,Shares flirt with record highs on ECB easing bets,{'ECB': 'positive'},"{""ECB"": ""positive""}",9,1,single,positive
+7685,Ultratech Cement shares jump nearly 6% post strong earnings,{'Ultratech Cement': 'positive'},"{""Ultratech Cement"": ""positive""}",9,1,single,positive
+7702,Yes Bank reports yet another quarter of stellar performance,{'Yes Bank': 'positive'},"{""Yes Bank"": ""positive""}",9,1,single,positive
+7704,Yuan strengthens for sixth day despite flat midpoint fix,{'Yuan': 'positive'},"{""Yuan"": ""positive""}",9,1,single,positive
+7711,ACC's October-December net profit rises 9.74% to Rs 276 crore,{'ACC': 'positive'},"{""ACC"": ""positive""}",10,1,single,positive
+7728,Aurobindo Pharma can be bought for long term: Ashwani Gujral,{'Aurobindo Pharma': 'positive'},"{""Aurobindo Pharma"": ""positive""}",10,1,single,positive
+7732,Balaji Amines Q1 net rises 9.4% to Rs 9.31 crore,{'Balaji Amines': 'positive'},"{""Balaji Amines"": ""positive""}",10,1,single,positive
+7735,"Berger Paints gains 8% on robust Q1 results, expansion plans",{'Berger Paints': 'positive'},"{""Berger Paints"": ""positive""}",10,1,single,positive
+7748,Broader market stocks that can rally 20% in short term,{'Broader market stocks': 'positive'},"{""Broader market stocks"": ""positive""}",10,1,single,positive
+7760,Chemical company BASF India Q1 net profit up by 36%,{'BASF India': 'positive'},"{""BASF India"": ""positive""}",10,1,single,positive
+7772,Corporation Bank Q3 net rises 16% to Rs 147 crore,{'Corporation Bank': 'positive'},"{""Corporation Bank"": ""positive""}",10,1,single,positive
+7774,"Cyclical stocks come full circle, ride high on earnings upgrades",{'Cyclical stocks': 'positive'},"{""Cyclical stocks"": ""positive""}",10,1,single,positive
+7898,"MTNL raises Rs 3,768.97 crore through bonds this fiscal: Government",{'MTNL': 'positive'},"{""MTNL"": ""positive""}",10,1,single,positive
+7916,OIS rates surge to highest in nearly 3-months after CPI,{'OIS': 'positive'},"{""OIS"": ""positive""}",10,1,single,positive
+7919,OnMobile Q1 Net soars 48 pc to Rs 14.06 cr,{'OnMobile': 'positive'},"{""OnMobile"": ""positive""}",10,1,single,positive
+7956,"See a Nifty upmove, but not overly long: Sandeep Wagle",{'Nifty': 'neutral'},"{""Nifty"": ""neutral""}",10,1,single,neutral
+7963,Shoppers Stop may raise upto Rs 350-cr through QIP route,{'Shoppers Stop': 'positive'},"{""Shoppers Stop"": ""positive""}",10,1,single,positive
+7999,USFDA reports no observations in Granules India plant; stock surges,{'Granules India': 'positive'},"{""Granules India"": ""positive""}",10,1,single,positive
+8031,Bharti Infratel hits 52-week high on tower deal with Reliance Jio,"{'Bharti Infratel': 'positive', 'Reliance Jio': 'neutral'}","{""Bharti Infratel"": ""positive"", ""Reliance Jio"": ""neutral""}",11,2,multi,mixed
+8059,Commexes turnover to cross Rs 112 lakh crore in 2010-11 fiscal,{'Commexes': 'positive'},"{""Commexes"": ""positive""}",11,1,single,positive
+8082,Federal Bank Q1 net profit rises 30% to Rs 190.35 crore,{'Federal Bank': 'positive'},"{""Federal Bank"": ""positive""}",11,1,single,positive
+8135,Kalindee Rail promoters plan to hike stake to avoid take over,{'Kalindee Rail': 'positive'},"{""Kalindee Rail"": ""positive""}",11,1,single,positive
+8169,"Nomura Holdings Inc: Sensex to touch 30,310 points by August 2015","{'Sensex': 'positive', 'Nomura neutralings Inc': 'neutral'}","{""Sensex"": ""positive"", ""Nomura neutralings Inc"": ""neutral""}",11,2,multi,mixed
+8174,Opto Circuits Q4 net profit up 68% at Rs 111.05 crore,{'Opto Circuits': 'positive'},"{""Opto Circuits"": ""positive""}",11,1,single,positive
+8186,"Prestige Estates Q2 sales bookings up 29% at Rs 1,486 crore",{'Prestige Estates': 'positive'},"{""Prestige Estates"": ""positive""}",11,1,single,positive
+8189,"Q1 numbers, crude oulook, midcap rally lifting tyre stocks: Harendra Kumar",{'tyre stocks': 'positive'},"{""tyre stocks"": ""positive""}",11,1,single,positive
+8202,Samsung shares could gain as much as 50 per cent: Barron's,"{'Samsung': 'positive', 'Barron's': 'neutral'}","{""Samsung"": ""positive"", ""Barron's"": ""neutral""}",11,2,multi,mixed
+8205,SAT upholds Sebi order on 9 entities in Rich Universe case,"{'Rich Universe': 'negative', 'SAT': 'neutral', 'Sebi': 'neutral'}","{""Rich Universe"": ""negative"", ""SAT"": ""neutral"", ""Sebi"": ""neutral""}",11,3,multi,mixed
+8214,"Singapore dollar near 1-month high after easing, GDP; Asia FX up","{'Singapore dollar': 'positive', 'Asia FX': 'positive'}","{""Singapore dollar"": ""positive"", ""Asia FX"": ""positive""}",11,2,multi,positive
+8236,Talbros Auto top bet from auto componenet space: P Phani Sekhar,{'Talbros Auto': 'positive'},"{""Talbros Auto"": ""positive""}",11,1,single,positive
+8256,Varun Shipping FY11 profit up 17.45 pc at Rs 14.74 crore,{'Varun Shipping': 'positive'},"{""Varun Shipping"": ""positive""}",11,1,single,positive
+8265,100 days of Narendra Modi government: Sensex rallies nearly 9%; top bets,{'Sensex': 'positive'},"{""Sensex"": ""positive""}",12,1,single,positive
+8275,Beaten-down brokers revive business as stock markets rally on new government optimism,{'stock markets': 'positive'},"{""stock markets"": ""positive""}",12,1,single,positive
+8293,CMC is a good mid-cap IT stock for the portfolio: Deepak Mohoni,{'CMC': 'positive'},"{""CMC"": ""positive""}",12,1,single,positive
+8312,Expect Maruti stocks to hold up with upcoming product launches: Pramod Gubbi,{'Maruti': 'positive'},"{""Maruti"": ""positive""}",12,1,single,positive
+8315,Exposure to the Middle East market helped Voltas perform well: Dipen Shah,{'Voltas': 'positive'},"{""Voltas"": ""positive""}",12,1,single,positive
+8325,Goldman Sachs: The S&P 500 will hit another all-time high before year-end,{'Goldman Sachs': 'neutral'},"{""Goldman Sachs"": ""neutral""}",12,1,single,neutral
+8329,"Have high expectations from the real estate sector: Rajesh Jain, Market Strategist",{'real estate sector': 'positive'},"{""real estate sector"": ""positive""}",12,1,single,positive
+8332,Hinduja Global Sol Q3 profit more than doubles to Rs 54.1 crore,{'Hinduja Global Sol': 'positive'},"{""Hinduja Global Sol"": ""positive""}",12,1,single,positive
+8361,LT Foods Q4 net jumps more than seven-fold at Rs 9.69 crore,{'LT Foods': 'positive'},"{""LT Foods"": ""positive""}",12,1,single,positive
+8366,Money is flowing to early cyclical plays like capital good: Prashasta Seth,{'capital good': 'positive'},"{""capital good"": ""positive""}",12,1,single,positive
+8391,Puravankara Q4 net up 71% at Rs 79 crore; interim dividend 50%,{'Puravankara': 'positive'},"{""Puravankara"": ""positive""}",12,1,single,positive
+8432,"TTK Prestige has been a big performing stock: CK Narayan, Sharyans Resources","{'TTK Prestige': 'positive', 'Sharyans Resources': 'neutral'}","{""TTK Prestige"": ""positive"", ""Sharyans Resources"": ""neutral""}",12,2,multi,mixed
+8433,TV18 Broadcast Q3 Net up 16.83 per cent at Rs 60.37 crore,{'TV18 Broadcast': 'positive'},"{""TV18 Broadcast"": ""positive""}",12,1,single,positive
+8528,"Some upside still left in Vijaya Bank: Devang Mehta, Anand Rathi Financial Services","{'Vijaya Bank': 'positive', 'Anand Rathi Financial Services': 'neutral'}","{""Vijaya Bank"": ""positive"", ""Anand Rathi Financial Services"": ""neutral""}",13,2,multi,mixed
+8560,Deccan Gold Mines gets Sebi's nod to raise Rs 44 crore through rights issue,"{'Deccan Gold Mines': 'positive', 'Sebi': 'neutral'}","{""Deccan Gold Mines"": ""positive"", ""Sebi"": ""neutral""}",14,2,multi,mixed
+8581,"Offshore yuan surges by more than 1 per cent, set for biggest daily gain",{'yuan': 'positive'},"{""yuan"": ""positive""}",14,1,single,positive
+8596,"With auto sales gaining pace, brokers say auto ancillaries can give over 20% returns",{'auto ancillaries': 'positive'},"{""auto ancillaries"": ""positive""}",14,1,single,positive
+8641,"State Bank of India beats estimates, Q4  net up 23%, bad loan ratio down",{'State Bank of India': 'positive'},"{""State Bank of India"": ""positive""}",15,1,single,positive
+8644,"There is a lot of positivity in the Nifty: Sandeep Wagle, APTART Technical Advisory Services","{'Nifty': 'positive', 'APTART Technical Advisory Services': 'neutral'}","{""Nifty"": ""positive"", ""APTART Technical Advisory Services"": ""neutral""}",15,2,multi,mixed
+8655,Metals and mining companies will now have to operate more efficiently to generate profits: Pramod Gubbi,"{'Metals': 'positive', 'mining companies': 'positive'}","{""Metals"": ""positive"", ""mining companies"": ""positive""}",16,2,multi,positive
+8670,"Month on month sales numbers of auto sector have improved: Gaurang Shah, Geojit BNP Paribas Financial Services","{'auto sector': 'positive', 'Geojit BNP Paribas Financial Services': 'neutral'}","{""auto sector"": ""positive"", ""Geojit BNP Paribas Financial Services"": ""neutral""}",17,2,multi,mixed
+8674,Samvat 2072 starts on a cheerful note; Sensex up 124 points in biggest 'new year' gain since 2010,{'Sensex': 'positive'},"{""Sensex"": ""positive""}",18,1,single,positive
+8697,Trade steel stocks today: Deepak Mohoni,{'steel stocks': 'negative'},"{""steel stocks"": ""negative""}",6,1,single,negative
+8721,NTPC shares slip as Barclays downgrades,"{'NTPC': 'negative', 'Barclays': 'neutral'}","{""NTPC"": ""negative"", ""Barclays"": ""neutral""}",6,2,multi,mixed
+8732,Maize futures dip on selling pressure,{'Maize': 'negative'},"{""Maize"": ""negative""}",6,1,single,negative
+8785,Mullaperiyar dam dispute hampers cardamom trade,{'cardamom': 'negative'},"{""cardamom"": ""negative""}",6,1,single,negative
+8792,Ashoka Buildcon's net profit slips; stock flat,{'Ashoka Buildcon': 'negative'},"{""Ashoka Buildcon"": ""negative""}",7,1,single,negative
+8834,European shares shaky despite US Federal assurance,{'European shares': 'negative'},"{""European shares"": ""negative""}",7,1,single,negative
+8837,Firstsource in a persistent decline: Deepak Mohoni,{'Firstsource': 'negative'},"{""Firstsource"": ""negative""}",7,1,single,negative
+8935,"Underweight on commodities: Vijai Mantri, Pramerica MF","{'commodities': 'negative', 'Pramerica MF': 'neutral'}","{""commodities"": ""negative"", ""Pramerica MF"": ""neutral""}",7,2,multi,mixed
+8960,Bearish on ONGC and other OMCs: G Chokkalingam,"{'ONGC': 'negative', 'OMCs': 'negative'}","{""ONGC"": ""negative"", ""OMCs"": ""negative""}",8,2,multi,negative
+9002,"Edible oils fall on sluggish demand, global cues",{'Edible oils': 'negative'},"{""Edible oils"": ""negative""}",8,1,single,negative
+9090,Pulses slide as government intensifies crackdown against hoarding,{'Pulses': 'negative'},"{""Pulses"": ""negative""}",8,1,single,negative
+9104,Select edible oils remain weak on stockists selling,{'Select edible oils': 'negative'},"{""Select edible oils"": ""negative""}",8,1,single,negative
+9113,Slow Asian demand despite multi-year low gold prices,{'gold': 'negative'},"{""gold"": ""negative""}",8,1,single,negative
+9125,Tax worries drag rupee to over one-month low,{'rupee': 'negative'},"{""rupee"": ""negative""}",8,1,single,negative
+9143,"Wipro: Growth could be weak in FY15, too",{'Wipro': 'negative'},"{""Wipro"": ""negative""}",8,1,single,negative
+9164,Aviva stake buyers walk out of negotiations over valuations,{'Aviva': 'negative'},"{""Aviva"": ""negative""}",9,1,single,negative
+9182,"Brent steady under $109, set for second weekly loss",{'B': 'negative'},"{""B"": ""negative""}",9,1,single,negative
+9227,Galaxy Surfactants withdraws IPO a day before its closing,{'Galaxy Surfactants': 'negative'},"{""Galaxy Surfactants"": ""negative""}",9,1,single,negative
+9249,Jain Irrigation head lower to 81-82 levels: Ashwani Gujral,{'Jain Irrigation': 'negative'},"{""Jain Irrigation"": ""negative""}",9,1,single,negative
+9287,"Nikkei drops as pension buying slows, Wall Street sags",{'Nikkei': 'negative'},"{""Nikkei"": ""negative""}",9,1,single,negative
+9299,Prism Cement reports Rs 20-crore standalone loss in July-September,{'Prism Cement': 'negative'},"{""Prism Cement"": ""negative""}",9,1,single,negative
+9319,"Russia MICEX falls below 1,400 points, lowest since mid-May",{'Russia MICEX': 'negative'},"{""Russia MICEX"": ""negative""}",9,1,single,negative
+9346,Stay away from Infosys at current levels: Pramod Gubbi,{'Infosys': 'negative'},"{""Infosys"": ""negative""}",9,1,single,negative
+9373,2G scam: DB Realty shares down on CBI probe report,{'DB Realty': 'negative'},"{""DB Realty"": ""negative""}",10,1,single,negative
+9383,"Aurobindo Pharma shares fall; company comes under USFDA lens, again",{'Aurobindo Pharma': 'negative'},"{""Aurobindo Pharma"": ""negative""}",10,1,single,negative
+9407,Citigroup downgrades Maruti Suzuki to 'neutral' from 'buy' citing valuations,"{'Maruti Suzuki': 'negative', 'Citigroup': 'neutral'}","{""Maruti Suzuki"": ""negative"", ""Citigroup"": ""neutral""}",10,2,multi,mixed
+9409,Colgate Palmolive Q1 net down 27.16% at Rs 134.91 crore,{'Colgate Palmolive': 'negative'},"{""Colgate Palmolive"": ""negative""}",10,1,single,negative
+9411,Corporation Bank Q3 profit dips 58% to Rs 127 crore,{'Corporation Bank': 'negative'},"{""Corporation Bank"": ""negative""}",10,1,single,negative
+9440,Fortis Healthcare to transfer land assets to REIT; stock down,"{'Fortis Healthcare': 'negative', 'REIT': 'neutral'}","{""Fortis Healthcare"": ""negative"", ""REIT"": ""neutral""}",10,2,multi,mixed
+9442,Gitanjali Gems Q3 Net declines 70.6% at Rs 50.46 cr,{'Gitanjali Gems': 'negative'},"{""Gitanjali Gems"": ""negative""}",10,1,single,negative
+9446,GMDC Q3 net 4.71 pc down at Rs 71.19 cr,{'GMDC': 'negative'},"{""GMDC"": ""negative""}",10,1,single,negative
+9483,IT stocks drag Sensex lower; top ten stocks in focus,"{'IT stocks': 'negative', 'Sensex': 'negative'}","{""IT stocks"": ""negative"", ""Sensex"": ""negative""}",10,2,multi,negative
+9496,Mahindra & Mahindra Financial's prospects don't look promising: Mayuresh Joshi,{'Mahindra & Mahindra Financial': 'negative'},"{""Mahindra & Mahindra Financial"": ""negative""}",10,1,single,negative
+9549,"South Korean stocks fall on profit-taking, flat for holiday-shortened week",{'South Korean stocks': 'negative'},"{""South Korean stocks"": ""negative""}",10,1,single,negative
+9552,SSTL net loss widens to Rs 391 cr in Q1,{'SSTL': 'negative'},"{""SSTL"": ""negative""}",10,1,single,negative
+9555,Stay out of Hindustan Copper at the moment: Ashit Suri,{'Hindustan Copper': 'negative'},"{""Hindustan Copper"": ""negative""}",10,1,single,negative
+9556,Sterling edges down on dovish BoE comments; eyes on Fed,"{'Sterling': 'negative', 'BoE': 'neutral'}","{""Sterling"": ""negative"", ""BoE"": ""neutral""}",10,2,multi,mixed
+9563,Temptation Foods Q3 net declines 55.53% at Rs 7.87 cr,{'Temptation Foods': 'negative'},"{""Temptation Foods"": ""negative""}",10,1,single,negative
+9570,U.S. billionaire Wilbur Ross cashes out Bank of Ireland stake,{'Bank of Ireland': 'negative'},"{""Bank of Ireland"": ""negative""}",10,1,single,negative
+9586,Wockhardt's stock plummets 8% today; not an opportunity to buy,{'Wockhardt': 'negative'},"{""Wockhardt"": ""negative""}",10,1,single,negative
+9595,5-year OIS rate at 16-month low on early rate cut hopes,{'5-year': 'negative'},"{""5-year"": ""negative""}",11,1,single,negative
+9627,Commodities brace for more woe ahead of US Federal rate decision,{'Commodities': 'negative'},"{""Commodities"": ""negative""}",11,1,single,negative
+9641,Essar Shipping falls 2.5% as delisting price at discount to CMP,{'Essar Shipping': 'negative'},"{""Essar Shipping"": ""negative""}",11,1,single,negative
+9660,Future Capital FY'11 net profit down 26% at Rs 44.15 crore,{'Future Capital': 'negative'},"{""Future Capital"": ""negative""}",11,1,single,negative
+9752,Sell Adani Power with a target of Rs 44: Prakash Gaba,{'Adani Power': 'negative'},"{""Adani Power"": ""negative""}",11,1,single,negative
+9758,Sell DLF Ltd with target price of Rs 158: Sandeep Wagle,{'DLF Ltd': 'negative'},"{""DLF Ltd"": ""negative""}",11,1,single,negative
+9762,Sell ICICI Bank with a target of Rs 1390: Sandeep Wagle,{'ICICI Bank': 'negative'},"{""ICICI Bank"": ""negative""}",11,1,single,negative
+9774,Sterling near 4-week low vs euro ahead of UK inflation data,{'Sterling': 'negative'},"{""Sterling"": ""negative""}",11,1,single,negative
+9792,Wipro can slide down to levels closer to 555: Prakash Gaba,{'Wipro': 'negative'},"{""Wipro"": ""negative""}",11,1,single,negative
+9803,Amtek Auto cracks as company's June quarter loss nearly doubles on year,{'Amtek Auto': 'negative'},"{""Amtek Auto"": ""negative""}",12,1,single,negative
+9820,Core Projects Q3 net profit dips by 21% to Rs 24.43 cr,{'Core Projects': 'negative'},"{""Core Projects"": ""negative""}",12,1,single,negative
+9888,S Korean shares pare losses after dipping to 2-month low; won firmer,{'S Korean shares': 'negative'},"{""S Korean shares"": ""negative""}",12,1,single,negative
+9924,Volatility of earnings stream is lower in large cap IT: Prateek Agarwal,{'large cap IT': 'negative'},"{""large cap IT"": ""negative""}",12,1,single,negative
+9951,"Cement consumption unlikely to increase in near term: Prateek Agarwal, ASK Investment Managers","{'Cement': 'negative', 'ASK Investment Managers': 'neutral'}","{""Cement"": ""negative"", ""ASK Investment Managers"": ""neutral""}",13,2,multi,mixed
+9965,HDIL Q2 net profit down 70% at Rs 42.7 crore; income up 66%,{'HDIL': 'negative'},"{""HDIL"": ""negative""}",13,1,single,negative
+9986,Organic growth for TechM unlikely to pick up in next 2-3 quarters: Sabharwal,{'TechM': 'negative'},"{""TechM"": ""negative""}",13,1,single,negative
+9987,"Outlook for most defence stocks not sunny: G Chokkalingam, Equinomics Research & Advisory","{'defence stocks': 'negative', 'Equinomics Research & Advisory': 'neutral'}","{""defence stocks"": ""negative"", ""Equinomics Research & Advisory"": ""neutral""}",13,2,multi,mixed
+9989,Paper stocks like BILT do not make very exciting tradable bets: Vijay Bhambwani,{'BILT': 'negative'},"{""BILT"": ""negative""}",13,1,single,negative
+9997,Sell Motherson Sumi Systems Ltd with a target of Rs 400: Prakash Gaba,{'Motherson Sumi Systems': 'negative'},"{""Motherson Sumi Systems"": ""negative""}",13,1,single,negative
+10007,Sugar costlier by up to Rs 2 per kg on import duty hike,{'Sugar': 'negative'},"{""Sugar"": ""negative""}",13,1,single,negative
+10014,Viom Networks pushes back IPO plans to April 2016 as market turn sluggish,{'Viom Networks': 'negative'},"{""Viom Networks"": ""negative""}",13,1,single,negative
+10020,"Zinc futures fall 0.17 per cent on low spot demand, weak global cues",{'Zinc': 'negative'},"{""Zinc"": ""negative""}",13,1,single,negative
+10025,Australian shares falls for third day straight as growth data reduces rate hike prospects,{'Australian shares': 'negative'},"{""Australian shares"": ""negative""}",14,1,single,negative
+10073,"D-Street fears a volatility spike on uncertainty over Fed, heavy FPI selling and weak Rupee",{'Rupee': 'negative'},"{""Rupee"": ""negative""}",15,1,single,negative
+10092,"State Bank of India Q3 net profit down 34% to Rs 2234 crore, lags estimates",{'State Bank of India': 'negative'},"{""State Bank of India"": ""negative""}",15,1,single,negative
+10097,"Lack of substantial increase in the rural income is impacting M&M: Sandeep J Shah, Sampriti Capital","{'M&M': 'negative', 'Sampriti Capital': 'neutral'}","{""M&M"": ""negative"", ""Sampriti Capital"": ""neutral""}",16,2,multi,mixed
+10219,"Chart Check from Angel Broking for Tuesday, March 06: Asian Paints, Educomp Solutions","{'Asian Paints': 'neutral', 'Educomp Solutions': 'neutral'}","{""Asian Paints"": ""neutral"", ""Educomp Solutions"": ""neutral""}",13,2,multi,neutral
+10235,"PSUs CIL, NHPC and NMDC may buy back shares to bail out government","{'CIL': 'neutral', 'NHPC': 'neutral', 'NMDC': 'neutral'}","{""CIL"": ""neutral"", ""NHPC"": ""neutral"", ""NMDC"": ""neutral""}",13,3,multi,neutral
+10241,South Korean shares slide to 3-week low on China growth worries; won up,"{'won': 'positive', 'South Korean shares': 'negative'}","{""won"": ""positive"", ""South Korean shares"": ""negative""}",13,2,multi,mixed
+10274,"GMR Infra, GVK Power & Infra and IVRCL expected to report losses","{'GMR Infra': 'negative', 'GVK Power & Infra': 'negative', 'IVRCL': 'negative'}","{""GMR Infra"": ""negative"", ""GVK Power & Infra"": ""negative"", ""IVRCL"": ""negative""}",12,3,multi,negative
+10290,"ONGC, GAIL our top bets in OMCs: Tirthankar Patnaik, Religare Capital Markets","{'ONGC': 'positive', 'GAIL': 'positive', 'Religare Capital Markets': 'neutral'}","{""ONGC"": ""positive"", ""GAIL"": ""positive"", ""Religare Capital Markets"": ""neutral""}",12,3,multi,mixed
+10320,"Not positive on metal pack including Hindalco: Pankaj Pandey, HoR, ICICIdirect.com","{'metal pack': 'negative', 'Hindalco': 'negative', 'ICICIdirect.com': 'neutral'}","{""metal pack"": ""negative"", ""Hindalco"": ""negative"", ""ICICIdirect.com"": ""neutral""}",11,3,multi,mixed
+10323,"Auto, realty, bank stocks trading mixed ahead of RBI policy meet","{'Auto': 'neutral', 'realty': 'neutral', 'bank stocks': 'neutral'}","{""Auto"": ""neutral"", ""realty"": ""neutral"", ""bank stocks"": ""neutral""}",11,3,multi,neutral
+10342,"Focus on inorganic growth, talent pool gives TCS, HCL an edge","{'TCS': 'positive', 'HCL': 'positive'}","{""TCS"": ""positive"", ""HCL"": ""positive""}",11,2,multi,positive
+10358,"Nifty, Sensex end at record closing high; metals, capital goods lead","{'Nifty': 'positive', 'Sensex': 'positive', 'metals': 'positive', 'capital goods': 'positive'}","{""Nifty"": ""positive"", ""Sensex"": ""positive"", ""metals"": ""positive"", ""capital goods"": ""positive""}",11,4,multi,positive
+10377,Sensex shines brighter than gold; returns over 600% in 14 years,"{'Sensex': 'positive', 'gold': 'neutral'}","{""Sensex"": ""positive"", ""gold"": ""neutral""}",11,2,multi,mixed
+10388,Wall Street ends near flat; Dow hits record for fourth day,"{'Dow': 'positive', 'Wall Street': 'neutral'}","{""Dow"": ""positive"", ""Wall Street"": ""neutral""}",11,2,multi,mixed
+10393,"ABB, BHEL better than L&T at the moment: Deepak Mohoni","{'ABB, BHEL': 'positive', 'L&T': 'neutral'}","{""ABB, BHEL"": ""positive"", ""L&T"": ""neutral""}",10,2,multi,mixed
+10394,"Asia stocks muted as jobs data awaited, Greece risk rises",{'Asia stocks': 'neutral'},"{""Asia stocks"": ""neutral""}",10,1,single,neutral
+10467,"Manappuram Finance, Muthoot Finance crack; down over 20% in April","{'Manappuram Finance': 'negative', 'Muthoot Finance': 'negative'}","{""Manappuram Finance"": ""negative"", ""Muthoot Finance"": ""negative""}",10,2,multi,negative
+10491,"S&P, Markit finalists for $1 billion-plus Barclays index unit: Sources","{'S&P': 'positive', 'Markit': 'positive', 'Barclays': 'neutral'}","{""S&P"": ""positive"", ""Markit"": ""positive"", ""Barclays"": ""neutral""}",10,3,multi,mixed
+10500,"Sensex rangebound, Nifty holds 7650 levels; top 20 trading ideas","{'Sensex': 'neutral', 'Nifty': 'neutral'}","{""Sensex"": ""neutral"", ""Nifty"": ""neutral""}",10,2,multi,neutral
+10508,Spectrum Auction: Bharti Airtel & Idea Cellular outperforms broader market,"{'Bharti Airtel': 'positive', 'Idea Cellular': 'positive'}","{""Bharti Airtel"": ""positive"", ""Idea Cellular"": ""positive""}",10,2,multi,positive
+10543,European stock slip at open; London FTSE down 0.21%,"{'European stock': 'positive', 'London FTSE': 'positive'}","{""European stock"": ""positive"", ""London FTSE"": ""positive""}",9,2,multi,positive
+10559,"Jet Airways, Kingfisher gains on 26% FDI in aviation","{'Jet Airways': 'positive', 'Kingfisher': 'positive'}","{""Jet Airways"": ""positive"", ""Kingfisher"": ""positive""}",9,2,multi,positive
+10573,Reduce overdependence on IT and pharma stocks: Dhiraj Sachdev,"{'IT': 'negative', 'pharma stocks': 'negative'}","{""IT"": ""negative"", ""pharma stocks"": ""negative""}",9,2,multi,negative
+10580,"SEB reforms positive for PNB, Canara Bank: Deutsche Bank","{'PNB': 'positive', 'Canara Bank': 'positive', 'SEB': 'neutral', 'Deutsche Bank': 'neutral'}","{""PNB"": ""positive"", ""Canara Bank"": ""positive"", ""SEB"": ""neutral"", ""Deutsche Bank"": ""neutral""}",9,4,multi,mixed
+10587,Sensex snaps 2-day fall; IT Index plunges over 4%,"{'Sensex': 'negative', 'IT Index': 'negative'}","{""Sensex"": ""negative"", ""IT Index"": ""negative""}",9,2,multi,negative
+10615,"Parag Milk Foods, Maini Precision Products file for IPO","{'Parag Milk Foods': 'neutral', 'Maini': 'neutral'}","{""Parag Milk Foods"": ""neutral"", ""Maini"": ""neutral""}",9,2,multi,neutral
+10624,Russian rouble down over 1 per cent versus dollar,"{'Russian rouble': 'negative', 'dollar': 'neutral'}","{""Russian rouble"": ""negative"", ""dollar"": ""neutral""}",9,2,multi,mixed
+10625,"Select copra drops on reduced demand, black pepper slips","{'Select copra': 'negative', 'black pepper': 'negative'}","{""Select copra"": ""negative"", ""black pepper"": ""negative""}",9,2,multi,negative
+10655,"Gold, silver extend losses on weak global cues","{'Gold': 'negative', 'silver': 'negative'}","{""Gold"": ""negative"", ""silver"": ""negative""}",8,2,multi,negative
+10683,IT and pharma sectors broadly currency play: Mitesh Thacker,"{'IT': 'neutral', 'pharma': 'neutral'}","{""IT"": ""neutral"", ""pharma"": ""neutral""}",9,2,multi,neutral
+10697,"Vedanta, Hindalco to exit Sensex on December 21","{'Vedanta': 'negative', 'Hindalco': 'negative', 'Sensex': 'neutral'}","{""Vedanta"": ""negative"", ""Hindalco"": ""negative"", ""Sensex"": ""neutral""}",8,3,multi,mixed
+10714,Prefer auto and pharmaceutical stocks: Taher Badshah,"{'auto': 'positive', 'pharmaceutical stocks': 'positive'}","{""auto"": ""positive"", ""pharmaceutical stocks"": ""positive""}",7,2,multi,positive

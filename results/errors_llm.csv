@@ -1,0 +1,535 @@
+dataset,market,text,company,true_label,pred,model
+sentfin,IN,Wonderla Holidays IPO subscribed 98% on second day,Wonderla Holidays,neutral,positive,claude-haiku-5-5
+sentfin,IN,IIFL Commodities behind NSEL defamation notice?,IIFL Commodities,neutral,negative,claude-haiku-5-5
+sentfin,IN,IIFL Commodities behind NSEL defamation notice?,NSEL,neutral,negative,claude-haiku-5-5
+sentfin,IN,Bond yields little changed; buyback news to support,Bond,neutral,positive,claude-haiku-5-5
+sentfin,IN,BGR Energy can test 370 levels: Mitesh Thacker,BGR Energy,neutral,positive,claude-haiku-5-5
+sentfin,IN,"Apple Inc announces seven-part bond for buybacks, dividends",Apple Inc,neutral,positive,claude-haiku-5-5
+sentfin,IN,Limited options in banking space to pick: Harendra Kumar,banking space,neutral,negative,claude-haiku-5-5
+sentfin,IN,Nifty to test 6900 levels; top five trading strategies,Nifty,neutral,negative,claude-haiku-5-5
+sentfin,IN,Reliance will participate in a bigger way: Kunj Bansal,Reliance,neutral,positive,claude-haiku-5-5
+sentfin,IN,Ace to launch direct delivery from sellers' location in Gujarat,Ace,neutral,positive,claude-haiku-5-5
+sentfin,IN,GlaxoSmithKline posts Rs 79.75 cr net profit in Dec quarter,GlaxoSmithKline,neutral,positive,claude-haiku-5-5
+sentfin,IN,Ketan Mehta eyes $10 mn from PE players for Maya,Maya,neutral,positive,claude-haiku-5-5
+sentfin,IN,"Sensex likely to hit 31,000 by December 2015, says Citigroup",Sensex,neutral,positive,claude-haiku-5-5
+sentfin,IN,Target of Rs 268 for LIC Housing Finance: Rajat Bose,LIC Housing Finance,neutral,positive,claude-haiku-5-5
+sentfin,IN,Top brokers recommend 'subscribe' to Syngene International IPO; here why,Syngene International,neutral,positive,claude-haiku-5-5
+sentfin,IN,"War clouds over Crimea: Sensex ends below 21K, gold glitters",gold,positive,neutral,claude-haiku-5-5
+sentfin,IN,"Anil Ambani-led Reliance Infrastructure appoints ex-Vedanta chief, MS Mehta, as CEO",Reliance Infrastructure,neutral,positive,claude-haiku-5-5
+sentfin,IN,Delhi International Airport keen on bond issue to repay bank loans,Delhi International Airport,neutral,positive,claude-haiku-5-5
+sentfin,IN,"Early elections could provide needed impetus to markets: Pankaj Pandey, ICICIdirect.com",ICICIdirect.com,neutral,positive,claude-haiku-5-5
+sentfin,IN,Markets will move sideways before next upside starts:  Ashwani Gujral,Markets,negative,neutral,claude-haiku-5-5
+sentfin,IN,NCC's Rs 600 cr rights issue to open on September 29,NCC,neutral,negative,claude-haiku-5-5
+sentfin,IN,"Relief temporary for DLF, analysts advise investors to avoid long bets",DLF,neutral,negative,claude-haiku-5-5
+sentfin,IN,Forward Markets Commision allows  national commodity bourses to impose different deal charges,national commodity bourses,neutral,positive,claude-haiku-5-5
+sentfin,IN,Sun Pharmas stocks surge after merger with Taro,Taro,neutral,positive,claude-haiku-5-5
+sentfin,IN,Rice procurement crosses 20o lakh tonne,Rice,positive,neutral,claude-haiku-5-5
+sentfin,IN,Macquarie puts 'outperform' on Mahindra & Mahindra,Macquarie,neutral,positive,claude-haiku-5-5
+sentfin,IN,Gold jumps 1.5 pct overnight after airliner downed,Gold,positive,neutral,claude-haiku-5-5
+sentfin,IN,Gold firm near 3-week high on China rate cut,Gold,neutral,positive,claude-haiku-5-5
+sentfin,IN,Sensex@record high: How to play the market from here,Sensex,positive,neutral,claude-haiku-5-5
+sentfin,IN,Ashwani Gujral's top picks: Good time to look at beaten-down mid-caps,mid-caps,neutral,positive,claude-haiku-5-5
+sentfin,IN,"Bhushan Steel could be a bigger reward giver: Deepak Mohoni, trendwatchindia.com",trendwatchindia.com,neutral,positive,claude-haiku-5-5
+sentfin,IN,"Gold snaps 4-day falling trend on low level buying, global cues",Gold,neutral,positive,claude-haiku-5-5
+sentfin,IN,"Network18 gets shareholder nod to raise up to Rs 1,000 crore",Network18,positive,neutral,claude-haiku-5-5
+sentfin,IN,Rupee poised to rally amid prospects of boost in forex reserves,Rupee,positive,neutral,claude-haiku-5-5
+sentfin,IN,State-run companies an inexpensive play on PM Modi reforms: Morgan Stanley,Morgan Stanley,neutral,positive,claude-haiku-5-5
+sentfin,IN,7370 mark could be the next support level for Nifty: Mitesh Thacker,Nifty,positive,neutral,claude-haiku-5-5
+sentfin,IN,"Construction players to get impetus from Budget 2015: Vinay Khattar, Edelweiss Financial",Edelweiss Financial,neutral,positive,claude-haiku-5-5
+sentfin,IN,Panacea Biotec Q2 net loss at Rs 56 crore,Panacea Biotec,neutral,negative,claude-haiku-5-5
+sentfin,IN,SAT upholds SEBI ruling against FTIL on stake sales,FTIL,neutral,negative,claude-haiku-5-5
+sentfin,IN,Gontermann-Peipers (India) posts Rs 5.65 crore net loss in Q1,Gontermann-Peipers,neutral,negative,claude-haiku-5-5
+sentfin,IN,Hardening rupee fails to attract NRIs to invest in India,rupee,negative,neutral,claude-haiku-5-5
+sentfin,IN,Private banks rally may stall as FII stake nears limit,Private banks,positive,negative,claude-haiku-5-5
+sentfin,IN,"Target for Indiabulls is 225, stop loss around 145-150: Kunal Bothra",Indiabulls,negative,positive,claude-haiku-5-5
+sentfin,IN,MCX paid Rs 709 crore to FTIL & group of companies: PwC report,MCX,neutral,negative,claude-haiku-5-5
+sentfin,IN,MCX paid Rs 709 crore to FTIL & group of companies: PwC report,FTIL,neutral,positive,claude-haiku-5-5
+sentfin,IN,Strict import curbs drop gold demand by 13.5% in 2014: World Gold Council,World Gold Council,neutral,negative,claude-haiku-5-5
+sentfin,IN,"Swiss franc hits three week low versus euro, talk of SNB intervention swirls",euro,neutral,positive,claude-haiku-5-5
+sentfin,IN,"Real Estate Bill just a temporary sentiment booster, says Mehraboon Irani on realty stocks",realty stocks,negative,positive,claude-haiku-5-5
+sentfin,IN,Blue-chips lead from front on board rejigs,Blue-chips,positive,neutral,claude-haiku-5-5
+sentfin,IN,UBS initiates coverage on Bharat Forge and Motherson Sumi with a 'buy',UBS,neutral,positive,claude-haiku-5-5
+sentfin,IN,"Unitech, DLF, HDIL bottomed out, 5-7% upside from is visible: Sandeep Wagle",Unitech,positive,neutral,claude-haiku-5-5
+sentfin,IN,"Two-wheeler stocks available at compelling valuations, prefer Hero MotoCorp: Harendra Kumar",Two-wheeler stocks,negative,positive,claude-haiku-5-5
+sentfin,IN,"Tech leads Nasdaq, S&P 500; Disney sparks media selloff",Nasdaq,neutral,positive,claude-haiku-5-5
+sentfin,IN,"Tech leads Nasdaq, S&P 500; Disney sparks media selloff",S&P 500,neutral,positive,claude-haiku-5-5
+sentfin,IN,"Tech leads Nasdaq, S&P 500; Disney sparks media selloff",Disney,neutral,negative,claude-haiku-5-5
+sentfin,IN,Religare launches new trading portal,Religare,neutral,positive,claude-haiku-5-5
+sentfin,IN,Downside risk to NIIT looks limited,NIIT,neutral,positive,claude-haiku-5-5
+sentfin,IN,Morgan Stanley India head steps down,Morgan Stanley India,neutral,negative,claude-haiku-5-5
+sentfin,IN,Axeon appoints ex-Peugeot India boss Rajesh Nellore,Axeon,neutral,positive,claude-haiku-5-5
+sentfin,IN,Axeon appoints ex-Peugeot India boss Rajesh Nellore,Peugeot India,neutral,negative,claude-haiku-5-5
+sentfin,IN,Gold-linked money pooling schemes under Sebi scanner,Gold,neutral,negative,claude-haiku-5-5
+sentfin,IN,JSW Steel promoter hikes stake in company,JSW Steel,neutral,positive,claude-haiku-5-5
+sentfin,IN,Replanting to help tea cos raise yield,tea cos,neutral,positive,claude-haiku-5-5
+sentfin,IN,Rocket Internet joins rush of e-commerce listings,Rocket Internet,neutral,positive,claude-haiku-5-5
+sentfin,IN,Sebi relaxes debt-equity conversion norms for banks,banks,neutral,positive,claude-haiku-5-5
+sentfin,IN,"BSE currency derivatives turnover tops Rs 4,000 crore",BSE currency derivatives,neutral,positive,claude-haiku-5-5
+sentfin,IN,"DQE India plans IPO, chalks out expansion plans",DQE India,neutral,positive,claude-haiku-5-5
+sentfin,IN,Commexes asked to implement FSLRC suggestion from next month,Commexes,neutral,negative,claude-haiku-5-5
+sentfin,IN,"Indian funds, HNIs eye slice of Alibaba mega IPO",Alibaba,neutral,positive,claude-haiku-5-5
+sentfin,IN,NHPC reports Rs 719 cr net profit for Q1,NHPC,neutral,positive,claude-haiku-5-5
+sentfin,IN,Piramal Enterprises Q1 net profit at Rs 4.08 crore,Piramal Enterprises,neutral,negative,claude-haiku-5-5
+sentfin,IN,PSU banks showing some signs of life: Ajay Bodke,PSU banks,neutral,positive,claude-haiku-5-5
+sentfin,IN,Sebi to act tough in high-profile insider trading cases,Sebi,neutral,positive,claude-haiku-5-5
+sentfin,IN,Clariant Chemicals posts Rs 166.77 crore net profit in 2013,Clariant Chemicals,neutral,positive,claude-haiku-5-5
+sentfin,IN,Nifty can move beyond 7000 only post elections: Arvind Sanger,Nifty,neutral,negative,claude-haiku-5-5
+sentfin,IN,"Markets overbought, hence there could be momentum loss: Mitesh Thacker, miteshthacker.com",miteshthacker.com,neutral,negative,claude-haiku-5-5
+sentfin,IN,"Markets overbought, hence there could be momentum loss: Mitesh Thacker, miteshthacker.com",Markets,neutral,negative,claude-haiku-5-5
+sentfin,IN,Grey IPO market shows signs of revival with Sensex scaling new peaks,Sensex,neutral,positive,claude-haiku-5-5
+sentfin,IN,MSCI to be flexible on review schedule for China A share inclusion,MSCI,neutral,positive,claude-haiku-5-5
+sentfin,IN,Multiple positives already priced in: Moderate your expectations from markets in 2015,markets,neutral,negative,claude-haiku-5-5
+sentfin,IN,World's first fixed income Indian ETF to be traded on Deutsche Bourse,Deutsche Bourse,neutral,positive,claude-haiku-5-5
+sentfin,IN,"Trying to find where weakness is coming from in financial space:  Jitendra Mehta, Edelweiss",Edelweiss,neutral,negative,claude-haiku-5-5
+sentfin,IN,SKS Microfinance seen struggling short-term; stock up 9%,SKS Microfinance,positive,negative,claude-haiku-5-5
+sentfin,IN,BPO Hinduja Global Q1 revenue rises but profit halves,Hinduja Global,positive,negative,claude-haiku-5-5
+sentfin,IN,Gold's safe-haven gains from Greece fizzle on robust dollar,Gold,positive,negative,claude-haiku-5-5
+sentfin,IN,"MTNL raises Rs 3,768.97 crore through bonds this fiscal: Government",MTNL,positive,neutral,claude-haiku-5-5
+sentfin,IN,OIS rates surge to highest in nearly 3-months after CPI,OIS,positive,neutral,claude-haiku-5-5
+sentfin,IN,"See a Nifty upmove, but not overly long: Sandeep Wagle",Nifty,neutral,positive,claude-haiku-5-5
+sentfin,IN,Shoppers Stop may raise upto Rs 350-cr through QIP route,Shoppers Stop,positive,negative,claude-haiku-5-5
+sentfin,IN,"Singapore dollar near 1-month high after easing, GDP; Asia FX up",Singapore dollar,positive,neutral,claude-haiku-5-5
+sentfin,IN,"Singapore dollar near 1-month high after easing, GDP; Asia FX up",Asia FX,positive,neutral,claude-haiku-5-5
+sentfin,IN,"TTK Prestige has been a big performing stock: CK Narayan, Sharyans Resources",Sharyans Resources,neutral,positive,claude-haiku-5-5
+sentfin,IN,"Some upside still left in Vijaya Bank: Devang Mehta, Anand Rathi Financial Services",Anand Rathi Financial Services,neutral,positive,claude-haiku-5-5
+sentfin,IN,Deccan Gold Mines gets Sebi's nod to raise Rs 44 crore through rights issue,Deccan Gold Mines,positive,neutral,claude-haiku-5-5
+sentfin,IN,"Offshore yuan surges by more than 1 per cent, set for biggest daily gain",yuan,positive,neutral,claude-haiku-5-5
+sentfin,IN,"There is a lot of positivity in the Nifty: Sandeep Wagle, APTART Technical Advisory Services",APTART Technical Advisory Services,neutral,positive,claude-haiku-5-5
+sentfin,IN,Metals and mining companies will now have to operate more efficiently to generate profits: Pramod Gubbi,Metals,positive,neutral,claude-haiku-5-5
+sentfin,IN,Metals and mining companies will now have to operate more efficiently to generate profits: Pramod Gubbi,mining companies,positive,neutral,claude-haiku-5-5
+sentfin,IN,Trade steel stocks today: Deepak Mohoni,steel stocks,negative,neutral,claude-haiku-5-5
+sentfin,IN,"Brent steady under $109, set for second weekly loss",B,negative,neutral,claude-haiku-5-5
+sentfin,IN,Fortis Healthcare to transfer land assets to REIT; stock down,REIT,neutral,positive,claude-haiku-5-5
+sentfin,IN,"South Korean stocks fall on profit-taking, flat for holiday-shortened week",South Korean stocks,negative,neutral,claude-haiku-5-5
+sentfin,IN,5-year OIS rate at 16-month low on early rate cut hopes,5-year,negative,neutral,claude-haiku-5-5
+sentfin,IN,S Korean shares pare losses after dipping to 2-month low; won firmer,S Korean shares,negative,neutral,claude-haiku-5-5
+sentfin,IN,Volatility of earnings stream is lower in large cap IT: Prateek Agarwal,large cap IT,negative,positive,claude-haiku-5-5
+sentfin,IN,Sugar costlier by up to Rs 2 per kg on import duty hike,Sugar,negative,neutral,claude-haiku-5-5
+sentfin,IN,"PSUs CIL, NHPC and NMDC may buy back shares to bail out government",CIL,neutral,positive,claude-haiku-5-5
+sentfin,IN,"PSUs CIL, NHPC and NMDC may buy back shares to bail out government",NHPC,neutral,positive,claude-haiku-5-5
+sentfin,IN,"PSUs CIL, NHPC and NMDC may buy back shares to bail out government",NMDC,neutral,positive,claude-haiku-5-5
+sentfin,IN,South Korean shares slide to 3-week low on China growth worries; won up,won,positive,neutral,claude-haiku-5-5
+sentfin,IN,Sensex shines brighter than gold; returns over 600% in 14 years,gold,neutral,negative,claude-haiku-5-5
+sentfin,IN,"ABB, BHEL better than L&T at the moment: Deepak Mohoni",L&T,neutral,negative,claude-haiku-5-5
+sentfin,IN,"Asia stocks muted as jobs data awaited, Greece risk rises",Asia stocks,neutral,negative,claude-haiku-5-5
+sentfin,IN,"S&P, Markit finalists for $1 billion-plus Barclays index unit: Sources",S&P,positive,neutral,claude-haiku-5-5
+sentfin,IN,"S&P, Markit finalists for $1 billion-plus Barclays index unit: Sources",Markit,positive,neutral,claude-haiku-5-5
+sentfin,IN,European stock slip at open; London FTSE down 0.21%,European stock,positive,negative,claude-haiku-5-5
+sentfin,IN,European stock slip at open; London FTSE down 0.21%,London FTSE,positive,negative,claude-haiku-5-5
+sentfin,IN,Sensex snaps 2-day fall; IT Index plunges over 4%,Sensex,negative,positive,claude-haiku-5-5
+phrasebank,US,"The Lithuanian beer market made up 14.41 million liters in January , a rise of 0.8 percent from the year-earlier figure , the Lithuanian Brewers ' Association reporting citing the results from its members .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"In January , traffic , measured in revenue passenger kilometres RPK , went up by 3.2 % and capacity , measured in available seat kilometres ASK , rose by 12.2 % .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Net sales totaled EUR 93.6 mn , up from EUR 93.2 mn in the corresponding period in 2005 .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"The major breweries increased their domestic beer sales by 4.5 per cent last year , to 256.88 million litres from 245.92 million litres in 2004 .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Advertising and circulation revenues grew by 3.4 % and by 0.4 % , respectively .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"However , the proportion of the paid standing orders grew in 2009 .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Olvi , which controls a 94 percent stake in Ragutis through A. Le Coq , said in its annual report published earlier this year that the Lithuanian brewery 's sales reached 15.04 million euros last year , a rise of 20.4 percent from 12.49 million euros in 2004 .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,Sales of security and system packaging increased slightly .,,positive,neutral,claude-haiku-5-5
+phrasebank,US,"The company 's scheduled traffic , measured in revenue passenger kilometres RPK , grew by just over 2 % and nearly 3 % more passengers were carried on scheduled flights than in February 2009 .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Ruukki 's delivery includes steel structures , including installation , for Krakeroy bascule bridge and steel piles for the bridge foundations .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The contract covers the manufacturing , surface-treatment and installation of the steel structures .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Under the rental agreement , Stockmann was committed to invest in the building of a bridge over the Gogol Street or build an underground tunnel for crossing the street by 2004 .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,With this appointment Kaupthing Bank aims to further co-ordinate Capital Markets activities within the Group and to improve the overall service to clients .,,positive,neutral,claude-haiku-5-5
+phrasebank,US,"The offer of some 30 million shares aimed to raise more than  x20ac 500 million US$ 640 million , was expected to be completed by Oct. 9 , Outokumpu said .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,Salonen added that data shows producers ' pulp inventories in North America are declining . ',,negative,neutral,claude-haiku-5-5
+phrasebank,US,"9 September 2010 - Finnish stationery and gift retailer Tiimari HEL : TII1V said today its net sales rose by 2 % year-on-year to EUR5 .7 m in August 2010 , driven by growth in Finland , while demand in the Baltics remained weak .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Finnish flexible packaging manufacturer Suominen Corporation reports net sales of EUR 54.5 mn in the first quarter of 2008 , compared with EUR 54.3 mn a year earlier .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Arvo Vuorenmaa , the Loviisa plant 's general manager said the application for the new licence was a `` standard '' procedure and that he was `` quite confident '' about approval being granted .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Finnair PLC carried a record 8.8 million passengers in 2006 , an increase of 3.5 percent on the previous year , the Finnish national carrier reported Tuesday .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Savon koulutuskuntayhtyma , Finland based company has awarded contract for specialist agricultural or forestry machinery .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,The Group also has a strong global position in other fishing categories .,,positive,neutral,claude-haiku-5-5
+phrasebank,US,Cargotec Germany GmbH has been awarded a contract by Stadtverwaltung Mainz for chassis bodies under Open procedure .,,positive,neutral,claude-haiku-5-5
+phrasebank,US,"However , sales volumes in the food industry are expected to remain at relatively good levels in Finland and in Scandinavia , Atria said .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Previously , the company anticipated its operating profit to improve over the same period .",,positive,negative,claude-haiku-5-5
+phrasebank,US,These moderate but significant changes resulted in a significant 24-32 % reduction in the estimated CVD risk .,,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Poyry 's contract includes engineering management , civil and detail engineering services , and time scheduling and procurement services .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"In 2009 , Lee & Man had a combined annual production capacity of close to 4.5 million tonnes of paper and 300,000 tonnes of pulp .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"It is necessary to strengthen the company 's operations , however .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"Lemminkainen Infra Oy 's subsidiary Lemminkainen Sverige AB will perform the construction work , which is expected to start in early 2011 and to be completed in the summer of 2013 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The above mentioned shareholders will suggest that a monthly salary of EUR 1,400 would be paid for the Board members outside the company .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,The Bank is also examining the benefits of transferring the Swedish business to operate as a branch office so that the operations would be governed by Finland 's laws .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The market making in accordance with the agreement will begin on September 24 , 2009 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,`` Directors and shareholders alike should ask why these practices were allowed to continue . '',,neutral,negative,claude-haiku-5-5
+phrasebank,US,`` The issues identified by Stonesoft affect a range of content inspection technology .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,`` They want my credit card info and my personal details .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,"According to Finnair Technical Services , the measure is above all due to the employment situation .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"According to Honka Japan 's Managing Director Marko Saarelainen , Honkarakenne exports about 200 ready made log houses to Japan a year .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,BasWare Order Matching automatically matches purchase invoices with approved purchase orders .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"CapMan , an asset manager , has EUR 3bn worth of assets under management in the Nordic region .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Fortum had previously bought the state-held stake in TGK-10 from RAO UES during its reform .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"In providing managed services , Nokia takes responsibility for building , operating and transferring as well as optimising the Indosat 3G network .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Okmetic Board of Directors has also decided on a new share ownership program directed to the company 's top management .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Previously , the plant was expected to be completed by the end of 2008 .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"Prothious Engineering ( www.prothious.com ) employs more than 1,000 and has a large portfolio of projects and an annual detailing capacity of more than 100,000 tonnes .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"RAPALA TOURNAMENT FISHING : With all the major titles already out for the holidays , bargain-priced games such as Rapala aim for a smaller audience .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"She will succeed Krister Kylas , who has decided to leave TeliaSonera .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,Shuweihat 2 got under way in July 2008 when the project was awarded to desalination and power contractors .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The dividend is payable on February 1 , 2010 to shareholders of record on January 19 , 2010 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The EUR 0.7 million non-recurring expenses have been recorded for the third quarter .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The shares shall be repurchased through public trading , for which reason the shares are repurchased otherwise than in proportion to the holdings of the shareholders .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The subsidiary will be responsible for filter sales , local assembly of filters and after market services in China .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The total value of the project is valued at SEK 30bn ( EUR 2.83 bn USD 3.81 bn ) .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,Uponor maintains its full-year guidance for 2010 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Viking will pay EUR 130 million for the new ship , which will be completed in January 2008 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Aspo has also investigated the sales opportunities of Kaukomarkkinat 's electronics business .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,It also confirmed its earnings guidance for the whole 2009 issued in its report for the whole 2008 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"It is part of the development of the world-class magnetite deposit at Karara , which has the known potential for over 30 million metric tons of annual processing of magnetite over its estimated 30-year life .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Outotec 's scope of delivery covers the engineering , supply of special equipment and services for a calcination plant with two circulating fluid bed calciners .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Outotec 's scope of delivery includes design , basic engineering and supply of proprietary equipment for a sinter plant with a grate area of 496 square meters .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The Annual General Meeting approved that the yearly remuneration for the members of the Board of Directors shall remain at EUR 40.000 for the Chairman of the Board , EUR 30.000 for the Deputy Chairman of the Board and EUR 20.000 for other members of the Board .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The board machine , which will have a wire width of 6.25 m and a design speed of 900 m-min , will produce close to 1,400 tonnes of folding boxboard per day .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The contractor of the shopping center , China State Construction Engineering Corporation , has previously built e.g. airports , hotels and factories for large international customers in different parts of the world .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The order was valued at over EUR15m .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The order was valued at USD12 .2 m.,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The order was worth EUR 8mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The total investment necessary will be EUR40m , the company estimated .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The total scope of the project is about 38,000 square metres and it is valued at a total of around EUR75m .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"This implementation is very important to the operator , since it is about to launch its Fixed-to-Mobile convergence service in Brazil see Brazil : 8 May 2006 : .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Vehvilainen , who is currently the chief operating officer at Nokia Siemens Networks , will join Finnair on 5 January 2010 and take over as CEO effective 1 February 2010 .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,The company will make its marketing and sales investments initiated in 2009 even more efficient in 2010 .,,positive,neutral,claude-haiku-5-5
+phrasebank,US,"This location makes the mall a convenient place to shop for consumers from three large residential areas nearby : Jaroszowka , Wysockiego and Zgody .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Combining the two producers will create a strong EU-based fertilizer industry capable of meeting global competition , they added .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,The policy was also aimed at making the companies more profitable and competitive .,,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Fortum needs a clear signal of commitment from the Government that the permit is available before the company will start the next round , Kuula says .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The add-on order contains , among others , control valves and instrumentation as well as complete mill engineering and electrification with Metso drive controls .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The repurchase of the bonds was executed in the open market in accordance with section 7 f of the terms and conditions of the Convertible Bonds .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"France T+®l+®com spent more time studying TeliaSonera than other potential takeover targets because it has a shareholder that wants to sell , Pellissier said .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The machine will have an annual production capacity of 200,000 tonnes of super-calendered magazine paper and other paper grades based on recovered fiber , Stora Enso said .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The tests , conducted at Nokia Siemens ' LTE center of competence in Espoo , Finland , follow the company 's production start of LTE-ready Flexi Multiradio Base Stations for the 800 MHz band in April 2010 , and complement earlier tests with Nokia on the 2100 MHz and 2600 MHz bands .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Finnish OKO bank has signed a cooperation agreement with Raiffeisen concerning Finnish companies ' investments in Russia .,,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Investors will continue being interested in the company 's share although it is not quite cheap , Affarsvarlden said .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"India 's trade with Russia currently stands at four billion dollars , growing 9.6 per cent in fiscal 2007 .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Lithuanian beer makers sold 256.88 million liters of beer in 2005 , a rise of 4.5 per cent from the year-earlier figure of 245.92 million liters .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"The price of raw material aluminium went up at the end of 2005 , but the company considers its outlook for 2006 favourable .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Last week , the Finnish metals and technology group announced plans to sell more than 80 percent of its technology unit to further the company 's strategic goal of becoming the world 's largest stainless steel maker .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Net interest income totaled EUR 15.9 mn , compared to EUR 15.6 mn a year earlier .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Pre-tax loss totaled EUR 0.3 mn , compared to a loss of EUR 2.2 mn in the first quarter of 2005 .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Re-use back into PET bottles has also steadily increased and the rate of use in strapping tape has picked up again after a dip in 2005 , Petcore said previously .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Mformation and Nokia noted they have established interoperability agreements that cover commercially proven , standards-based management of mobile devices , as well as mobile device security and mobile application management .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"Incap Contract Manufacturing will carry out the manufacturing for these agreements at its factory in Tumkur , near Bangalore .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"According to latest information , Benefon will launch its Twig device on 20 September 2006 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,A total of $ 78 million will be invested in the project .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"According to the Finnish-Russian Chamber of Commerce , all the major construction companies of Finland are operating in Russia .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Almost the entire office building will be occupied by Metso .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,Also the development of online businesses will continue .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"At first , Solteq 's services to companies operating in the St. Petersburg area will include maintenance and material management systems and data collection solutions .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Currently the Terminator lures are produced in a subcontract facility in Mexico but the manufacturing will be transferred to Rapala 's factory in Shenzhen , China .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Digia will also set up two subsidiaries , Digia Norway AS and Digia USA Inc. .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Elcoteq has a global network of After Market Service sites which have a long experience in serving Consumer Electronics and Systems Solutions customers .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Erkki Jarvinen , President of Rautakirja and the head of the Sanoma Trade division , will leave his current tasks in spring 2009 for a similar position outside the Sanoma Group .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,Finnish Bank of +àland will launch its long-term pension savings account at the beginning of June 2010 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,Finnlines will announce in week 17 of 2006 what measures it will take to tackle the situation .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,"Following the issue , the new shares will constitute 10 percent of the firm 's capital .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,GyPSii service supports ten different languages including Korean and Russian .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"However , the offering will probably not be made at the current valuation , which partly derives from the deal in which the company was merged into a stock market shell .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"In future , the plant will focus on the production of flange profiles for wind farm towers .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"ITG 's share in the deal is estimated at some 500,000 euro $ 627,000 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Its customers include local companies Slo Oy , Kiilto Oy , Toptronics Oy , Normark Suomi Oy , Pellonpaja Oy and Mansner Oy .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Kemira 's partner in the project is St. Petersburg Water Works .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"LEED is an internationally recognized green building certification system , developed by the U.S. Green Building Council .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Metsa-Botnia will finance the payment of dividends , the repayment of capital and the repurchase of its own shares with the funds deriving from its divestment of the Uruguay operations , and shares in Pohjolan Voima , and by utilising its existing financing facilities .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Metso 's delivery will include a complete coated board line with related air systems and two winders .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"PCS Digital Guatemala has been using Tecnomen 's prepaid system in Telgua fixed networks as well as code division multiple access , or CDMA , and global system for mobile communication , or GSM , since 2003 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Solteq Plc ANNOUNCEMENT 16.12.2010 SHARE REPURCHASE 16.12.2010 In the Helsinki Stock Exchange Solteq Plc now holds a total of 486.969 shares including the shares repurchased on 16.12.2010 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Some of the most recent technology deliveries include refinery technology to Anrak Aluminium , an iron ore pelletizing plant to Tata Steel and iron ore sintering plants to Bhushan Steel .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Talvivaara is listed on the London Stock Exchange Main Market and NASDAQ OMX Helsinki and is included in the FTSE 250 Index .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Tecnotree 's convergent charging solution includes functionality for prepaid and post-paid billing , charging and rating of voice calls , video calls and raw data traffic for both mobile and fixed networks .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The buildings , with about 40 condominiums each , will be built in 4 or 5 stages .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The company is also seeking possibilities to relocate the Luumaki personnel , some 50 people , to other UPM mills .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,The company 's board of directors has proposed a dividend of EUR0 .12 per share for 2006 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The company 's board of directors will propose a dividend of EUR 0.14 for 2008 at the annual general meeting .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The company will be part of Teleste 's Video and Broadband Solutions business area .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The contract covers turnkey deliveries to all five airports operated by the authority -- John F Kennedy , LaGuardia , Newark , Teterboro and Stewart International .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The contract includes heating plant equipment and associated installation work .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The contract involves refurbishing the bathrooms of 189 units as well as re-plumbing their water and sewer pipes .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The cranes would be installed onboard two freighters ordered by Singaporean ship owner Masterbulk .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The customers will have an access to integrated propeller and gear packages from one source .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The deliveries are scheduled for the summer and autumn of 2008 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The development of the technological park , which will specialize in telecommunications and information technologies , is part of the state program for the formation of technoparks for hi-tech sectors in Russia .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The e-commerce site and flagship will be managed by Marimekko North America Retail LLC , a subsidiary established in the U.S. last year .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The first stage of the contract covers 133 stores and 600 cash registers .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The Line 4 will run fully underground and will comprise 10 stations which will be executed in two implementation stages .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The mall will be financed on a parity basis by Pearl Plaza LLC , the joint venture company established by the Chinese investor Shanghai Industrial Investment Holdings Co Ltd , and SRV Group .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The maximum amount of the capital loan will be EUR30m and the minimum subscription -- EUR10 ,000 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The maximum number of new shares to be offered is 22 million .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,The measures taken will cause one-time costs during the final part of 2006 .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The mill will have capacity to produce 500,000 tonnes of pulp per year .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The order comprises all production lines for a plywood mill , company said in a statement received by Lesprom Network .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The order comprises four ball mills , which will be organized in two different streams for treating ore in the Pilanesberg platinum mine .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The order includes a new Crecent former , headbox , and reel .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The output of the contracts totals 72 MWe .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,Their offering also covers localisation services related to production transfer to the Finnish company 's customers that already have production in Asian market or have made the decision to transfer production there .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Together with Latvia , Cramo will operate 54 rental outlets in the Baltic States .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Upon completion of the sale Proha would get some USD12 .7 m for its stake in Artemis .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,Work on the assignment has already started and is due for completion in spring 2011 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,` Nordic infrastructure construction is one of our strategic growth areas .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"+£lemiste City is the environment for a knowledge-based economy providing work for 3,300 people with the total turnover of its companies amounting to EEK 5.4 bn , '' said +£lo P+ñrnits , chairman of the supervisory board of +£lemiste City and Mainor .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,25 November 2010 - Finnish paints and coatings company Tikkurila Oyj ( HEL : TIK1V ) said today that Finnish state-owned investment company Solidium Oy sold its 14.7 % stake in the company for a total of EUR98m .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,"3 January 2011 - Scandinavian lenders Sampo Bank ( HEL : SAMAS ) , Pohjola Bank ( HEL : POH1S ) and Svenska Handelsbanken ( STO : SHB A ) have provided a EUR160m ( USD213m ) line of credit to Lemminkainen Oyj ( HEL : LEM1S ) , the Finnish construction firm said on Friday .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"A coker crane will be supplied to Tesoro Corporation 's Golden Eagle Refinery in Martinez , California , while a similar crane will be delivered to BP 's Castell refinery in Spain .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,A few employees would remain at the Oulu plant in support functions for other group units .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,A total 30 % of the order value was booked in the fourth quarter of 2009 and the remainder will be booked in the second quarter of 2010 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Local government commissioner of +àm+Ñl , Kurt Svensson , says he will contact the management of Finnish company Componenta to find out if there are any alternatives to the company 's decision to close down its plant in +àm+Ñl .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"According to Finnish FIM Bank , Alpro 's price would be around EUR 100mn-150mn .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Additionally , the company will use the solutions to automate the preparation of financial statements according to IFRS standard .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,After 1 April 2007 Cencorp will not have any own employees in the territory .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,"Altona stated that the private company of Altona chairman Kevin Maloney , Tulla Resources , would take up its entitlement in full .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Apartments of YIT Home may be purchased in 5 regions of Russia , where YIT subsidiaries carry out their activities : Moscow and Moscow region , St. Petersburg , Ekaterinburg , Kazan and Rostov-on-Don .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"As part of the agreement , Aspocomp will also give Meadville a 10 pct slice of a subsidiary operating in Oulu , Finland .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"At some point , it will spread also to Iran and Iraq .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"Byline : Tim Moran Cellular phone giant Nokia Corp. is offering $ 8.1 billion for digital map supplier NAVTEQ Corp. , of Chicago .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Deliveries of Nokia 1112 , Nokia 2310 and Nokia 2610 are expected to start in the second quarter of 2006 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Finland 's Technopolis is planning to bring the first section of a technopark on stream in St. Petersburg at the end of 2008 , Kari Mikkonen , vice president of Technopolis , told reporters in Helsinki .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Founded in 1985 , Quatrocon 's clientele consists of public sector builders , central trading companies and major construction firms .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"In a letter to Economic Affairs Minister , the listed Estonian shipping company Tallink asks for the approval to be entitled to a 15 % cut in port fees in 2010 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"In a recent interview with the Financial Times ( FT ) , Sampo 's board chairman Bjorn Wahlroos said If P&C was certainly for sale and the price had been set at SEK 85 billion , confirming earlier statements .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Indigo and Somoncom serve 377,000 subscribers and had a market share of approximately 27 % as of May 2007 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"It also includes the installation of new equipment , training and start-up services , as well as service work of the shoe press delivered by Vaahto in 2001 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Marathon now has a 4.6 percent stake in PLX , it said , according to Bloomberg .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Mercator will use the software for its logistic , retail and wholesale operations in Slovenia and its other markets in southeastern Europe .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"More than 50,000 tonnes of asphalt mix will be used in the contract .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,New Novator products are supposed to be exported .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,No decision on such sale of the now issued or existing treasury shares to YA Global has been made yet .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,Okmetic has used the furnaces for the contract manufacturing of solar crystals .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,Okmetic revised its 2010 financial outlook based on its order book .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,Sanoma Magazines International will invite other shareholders holding approximately 15 % of the shares to sell their shares .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Subscribers of China Unicom , the nation 's second largest mobile phone operator after China Mobile , are expected to release pictures , videos and blog on the Internet via mobile phones as of March 2008 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Technopolis has approximately 130 customer companies in Jyvaskyla .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Tecnomen 's solution can be used for prepaid and post-paid billing , for charging and rating of voice and video calls , data traffic and any kind of content services in both mobile and fixed networks .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The acquired plant has an annual capacity of some 300,000 tonnes and most of its production is sold to domestic customers .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The approximately 20,000 dwt vessel has been ordered from India .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The building will house , for example , Respecta Oy 's Jyvaskyla premises , as well as other companies to be announced later , says Samuel Koivisto , Director of Technopolis operations in Jyvaskyla .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The businesses to be divested offer dairy , edible fats , ready-meal and ice-cream packaging to multinational and local customers .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,The combined value of the orders is EUR 45mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The combined value of the planned investments is about EUR 30mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The company can not give up palm oil altogether , however .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The company has decided to stop the operations of Ruukki Construction Division in Latvia and Lithuania , and concentrate the production and logistics in Parnu , Estonia in 2009 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The company 's board of directors will propose a dividend of EUR 0.95 per share for 2008 at the annual general meeting , scheduled to be held on March 23 , 2009 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The company 's board of directors would propose a dividend of EUR1 .00 per share for 2005 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The company said that the results of the third quarter do not include non-recurring items .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The company says the measures are no longer needed .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The company was supposed to deliver machinery to a veneer mill in the Tomsk region , in Russia .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,The company will propose a dividend of EUR0 .12 per share for 2008 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The contract also includes installation work in a new multistorey carpark for close on 1,000 vehicles .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The contract covers the supply of temporary heating equipment for LKAB 's new pellet plant in Kiruna , in northern Sweden .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The contract includes design , construction , delivery of equipment , installation and commissioning .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The contract includes software licences , application maintenance and training .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The contract incorporates a Convergent Charging rating solution for voice and data , which includes Internet , GPRS , SMS , MMS and WAP .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The contracts between Raute Corporation and Muling Kemian Wood Products Co. , Ltd. , which were announced on 3 November 2010 , have taken effect .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The divested stake represented about 2.7 m shares in Okmetic 's capital .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,The dividends payable annually shall be deducted from the share subscription price .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,The employee negotiations are to address measures needed to adjust the operations to the present production situation .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The fixed-term contract of Mr. Jarmo Ukonaho , the current General Manager of Incap 's Indian operations , will finish by the end of the year .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The flagship will open this fall in Manhattan 's Flatiron District in the `` Toy Building , '' at 200 Fifth Avenue .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The full-function PC weighs 1.25 kilograms and measures slightly more than two centimeters thin .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The group reiterated its forecast that handset manufacturers will sell around 915 mln units this year globally .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The huge bridge girders will be delivered to the site from our plant in Ylivieska , Finland .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The latest result included per-share charges of 5 cents for stock compensation , 1 cent for research and development and 1 cent for strategic investments .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,The machinery now ordered will be placed in a new mill with an annual production capacity of 40 000 m3 of overlaid birch plywood .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The major part of the deliveries include different AC and CXE amplifier solutions and products by Belgian DINH Telecom , a broadband solutions company acquired by Teleste in the spring of 2007 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The new chain has 700 discount stores and 250 supermarkets .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The order includes a log handling line , peeling line and drying line for the production of parquet base layer veneer for Plyfa 's Hassela mill , central Sweden .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The order is included in Metso 's fourth quarter 2007 order backlog .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The order is related to renewing the network of the telecommunications operator .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The plant is expected to enter commercial operation by mid-2009 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The plant is expected to start production in the first half of 2007 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The Point Village , designed by Scott Tallon Walker , will include a shopping center , office premises , a hotel and a cinema .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The port facilities ' throughput is 250,000 TEUs and 7.5 mln tons of general cargo .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The power generated annually by Loviisa covers about 10 % of Finland 's electricity consumption .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The product advisory does not apply to any other Nokia-branded battery , the company said .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The RME from Telcontar enables the handset to calculate the best route and includes support for user-defined routes , feature navigability and multi-modal routing such as via foot and ferry .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The serial bond is part of the plan to refinance the short-term credit facility .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The start of the negotiations , relating to Glaston 's efficiency program , was announced in October .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The total restructuring costs are expected to be about EUR 30mn , of which EUR 13.5 mn was booked in December 2008 .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,The total value of the deliveries is some EUR65m .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the order is about EUR 30mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the order is around EUR 100 million .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the order is EUR 2.5 mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the order is EUR 4mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The value of the order is EUR 700,000 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the order is nearly EUR400m .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the order is USD 2.2 mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the order is USD 2.3 mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the orders is about EUR 25mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the orders is about EUR 70mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the orders is over EUR 10mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the orders is over EUR 25mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the total investment is about EUR 600mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"These sections will be put into place to form the load-bearing steel structure of the bridge , '' says Sami Eronen , Senior Vice President , Infrastructure and Northern Europe , Ruukki Construction .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,This includes a EUR 39.5 mn change in the fair value of investment properties .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Through the Nordic Exchange , OMX offers access to approximately 80 percent of the Nordic and Baltic securities market .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Tikkurila , a division of Kemira group , controls about 23 % of the Russian market in its field and owns St. Petersburg paint producer TEX. .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Vacon recently announced plans to build its North American headquarters at 5 Business Park in Chambersburg .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,- Cash flow from operating activities before investments was EUR 7.6 million EUR 2.5 million .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,- Profit before taxes was EUR 105.9 82.7 million .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"- The Group -¦ s cumulative sales during the review period were EUR 48.2 million EUR 53.1 million , 1-9/2007 and profit before taxes was EUR 1.2 1.4 million .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"- The Group -¦ s profit before taxes was EUR 0,2 7,8 million .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"- The Group -¦ s sales during the period were EUR 31.6 million EUR 36.6 million , 1-6/2007 and profit before taxes was EUR 0.2 1.3 million .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,The profit after taxes was EUR 57.7 11.1 million .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"8,600 m , and at the time of investment it is fully leased to several tenants .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"After non-recurring items of EUR 177mn , profit amounted to EUR 20mn .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"BAVARIA Industriekapital AG 's 2006 revenues were EUR 333 million , with an EBITDA of EUR 51 million .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Boomerang Boats had net sales of EUR 4.1 mn and it made an operating profit of EUR 0.4 mn in 2006 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"By the end of 2006 , the number of joint branch offices will total 170 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Combined net sales in 2006 were $ 27 million and EBITDA was $ 13.7 million .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Exel 's board of directors will propose a dividend of 0.2 euro $ 0.3 per share for 2006 at the annual general meeting on April 19 , 2007 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"For 2009 , net profit was EUR 3 million and the company paid a dividend of EUR 1.30 apiece .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"For 2009 , net profit was EUR3m and the company paid a dividend of EUR1 .30 apiece .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Group net sales in the third quarter of 2007 totaled EUR 142.3 mn and operating profit EUR 4.3 mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,In 2008 Stockmann earned 3.398 million lats in profit on 48.012 million lats in turnover .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"In April-June 2008 , Scanfil 's net sales totalled EUR 58.7 mn and operating profit EUR 6.6 mn .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,It posted a turnover of 4.5 mln euro $ 6.1 mln and an operating profit of 1.5 mln euro $ 2.0 mln for 2006 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Most of the raw materials come from Europe and the US and are paid in euros or US dollars , while sales take place in rubles .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"Motorola accounted for 11.5 percent of the South Korean handset market as of the end of April , Samsung held 55 percent and LG Electronics 19 percent , according to Korea-based ATLAS Research Group .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"Motorola Inc. of the United States came second with shipments of 217.4 million units for a 21.3 percent market share , followed by South Korea 's Samsung Electronics Co. with shipments of 118.0 million units for an 11.6 percent share .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,Nordstjernan has used its option to buy another 22.4 % stake of Salcomp 's shares and votes .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Outotec 's delivery covers the engineering , supply and construction of a circulating fluid bed calcination plant with a capacity of 1,600 tons of alumina per day .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Previously , the company expected its 2008 financial performance to remain at the same level as in 2008 .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,Rubin says he expects Capman to announce 1-2 additional transactions in 2009 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,Stora Enso will receive a 19.9 pct equity interest in the combined company .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,Tekla Group 's net sales for 2006 were approximately 50 million euros and operating result 13.6 million euros .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The acquired business main asset is a mobile authentication and signing solution , branded as Tectia MobileID , which provides authentication to web e-mail , SSL-VPN , MS SharePoint , Tectia Secure Solutions and other applications and resources .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The agreement includes the entire process of managing Mercator 's supply chain in all regions where the company is currently present .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The bank 's leasing arm Nordea Liising ended the year with a profit of 4.4 million euros .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The combined company had pro-forma net sales of 140 mln euro $ 188.9 mln and an operating profit of 13 mln euro $ 17.5 mln for 2006 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The company did not distribute a dividend in 2005 .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The company expects its net sales for the whole of 2007 to be EUR 950mn-1 ,000 mn .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The company reported net sales of 302 mln euro $ 441.6 mln and an operating margin of 16 pct in 2006 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The company said that 80 % of the shares of the holding company will be sold to Meadville Holdings Limited , a Hong Kong listed parent company of the Meadville Group .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The connectivity unit has more than 100 e-invoice customers , and the number of annual transactions stands at nearly one million .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The contract is worth some EUR 1 million .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The contract value amounts to EUR 2.4 million .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The customer is local company Etera Mutual Pension Insurance Co and the principal tenant of the unit will be media company Alma Media Corp HEL : ALN1V .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The decision reflects the underutilisation of the line , which produces nonwovens used in medical and wipes applications as well as for the automotive industry .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The equipment Ixonos acquires with this deal includes mechanical engineering hardware ; an RF and antenna measurement laboratory ; facilities for the measurement of audio , cameras and displays ; as well as devices and robot units for the testing of mobile devices .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The estimated annual value of the frame agreement is about EUR 50mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The EUR17m contract includes both design and construction works .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The expanded plant is scheduled to be operational by the middle of October 2009 .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The figure includes the change in the fair value of the property portfolio , EUR 26.2 million .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The Filter Tips cover the volume range from 0.1-1200 -Ál including new sizes for 10 , 20 , 100-120 , 200 , 300 , 1000 and 1200 -Ál volume capacities .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The group posted net sales of 35.3 mln euro $ 46.5 mln and an operating profit of 760,000 euro $ 1.0 mln in 2005 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The net sales of Healthcare Trade business in 2009 were EUR 145.1 million EUR 155.2 million and operating profit EUR 8.9 million EUR 7.9 million .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The non-recurring costs caused to Talentum 's Premedia business area by the restructuring will amount to 2.0 mln euro $ 2.7 mln and will be included in the company 's financial results for the second quarter of 2007 .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The order also covers design services , hardware , software licences , as well as maintenance services over six years .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The order consists of outsourced application management , support and planning for Tecnotree and third-party applications .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The order includes 48 ship cranes that will be delivered for 12 container feeders to be built at Wenchong shipyard in China .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The order values at EUR 6.9 mn , and it consists of design services and hardware and software licences .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The orders also include a few high-power drives for the control of seismic compressors .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The orders are for 26 machine-room-less KONE MonoSpace elevators , which would be installed during 2006 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The portfolio comprises of 118,000 m2 of leasable space with a vacancy rate of roughly 5 % , let to around 140 tenants of which two of the largest are the Swedish government and Ericsson .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The proposal of the shareholders to elect Mr. Hannu Krogerus to the Board is based on his long and unrivalled experience and knowledge of all matters related to Elcoteq .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The solution will be installed in the USA to support the North American operations of the customer .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The Stockmann department store will have a total floor space of over 8,000 square metres and Stockmann 's investment in the project will have a price tag of about EUR 12 million .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The tanks will be delivered to a company which is currently building a chemical tank farm in Antwerp , northern Belgium .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The total floor area of the plant expansion is 29,000 square metres .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The total investment of the project will be approximately EUR 36m .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The total value of the contract is some EUR 8 million .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The total value of these two contracts is over EUR 21 million .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the contract is about EUR 27mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The value of the contract is about EUR1 .0 m. Poyry , headquartered in Vantaa , Finland provides consulting and engineering services to the energy , forestry and infrastructure & environment sectors .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the contract is EUR 25mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the contract is in total USD12m .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the contracts is about EUR 3.3 mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the multi-year agreement is over EUR 2mn a year .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,The value of the three-year contract is estimated at EUR40m .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"These new units will be built at Cargotec 's state of the art manufacturing facility in San Antonio , Texas , USA , which started operations in 2009 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,Total value of the contract is about EUR 10mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,Valmet Automotive reports net sales of EUR 85mn and operating profit of EUR 8mn .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"A total of 16.5 mn passenger ship journeys took place in the northern Baltic Sea in 2007 , slightly down from 16.5 mn in 2006 .",,negative,neutral,claude-haiku-5-5
+phrasebank,US,"In Finland , the city of Forssa has said it will not pay compensation to food industry companies HK Ruokatalo and Atria for the lye leak into tap water that occurred in March 2008 .",,negative,neutral,claude-haiku-5-5
+phrasebank,US,"Finnish textiles and clothing group Marimekko Oyj posted a net profit of 7.99 mln euro $ 10.4 mln for 2006 , compared to 8.4 mln euro $ 10.9 mln for 2005 .",,negative,neutral,claude-haiku-5-5
+phrasebank,US,"A total of 1,800,000 stock options were issued in the 2003 stock option scheme .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,Short-term licenses for the games cost as little as $ 3 while purchasing a game outright can cost as much as $ 10 or $ 15 .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,The adjustments concern staff in both the Specialty Papers and the Fiber Composites segments .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The business had gross written premiums of EUR152 .4 m (  91.5 m ) in 2000 , a net combined ratio of 133 % and 175 staff in total with offices in the UK , Germany and Benelux .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The contract also includes cutting and edging wagon parts at Ruukki 's steel service centres in Seinajoki and Raahe , both in southwestern Finland , from where they will be delivered to VR for welding and assembly .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The mill 's raw material need will increase by 100,000 m3 of wood .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The negotiations concern personnel of Cencorp Corporation and Singulase Oy as whole in Finland and in Sweden , the company said .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,The negotiations will concern the plant 's department producing winded roving that employs 10 people .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,"The redesigned crushing circuit has been in operation since the start of September and its overall production rate on a weekly basis is in excess of an average of 40,000 tonnes a day .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The utility will also provide services related to electricity management , such as hedging trades and risk management and reporting .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The deal covers Stockmann Auto Oy Ab 's sales and after-sales services concerning Volkswagen and Audi in Helsinki , Espoo and Vantaa .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,"The equipment is designated to Bollore Africa Logistics terminal Societe d'Exploitation du Terminal de Vridi SETV in Abidjan , Ivory Coast and the delivery is scheduled to start in March 2010 .",,neutral,positive,claude-haiku-5-5
+phrasebank,US,The measures result from the statutory joint negotiations with employees which started in February and concerned all operations in the country .,,neutral,negative,claude-haiku-5-5
+phrasebank,US,"This action follows personnel negotiations concerning Elcoteq SE , Finnish Branch , Elcoteq Finland Oy and Elcoteq Design Center Oy .",,neutral,negative,claude-haiku-5-5
+phrasebank,US,"Frost sold shares for $ 19 million at $ 6.06-7 .12 per share , compared with Friday 's high of $ 11.33 and low of $ 10.14 .",,negative,neutral,claude-haiku-5-5
+phrasebank,US,"YIT lodged counter claims against Neste Oil totaling some EUR25m , primarily based on work carried out under the contract and additional costs incurred due to prolongation of the project .",,negative,positive,claude-haiku-5-5
+phrasebank,US,"These financing arrangements will enable the company to ensure , in line with its treasury policy , that it has sufficient financial instruments at its disposal for its potential capital requirements .",,positive,neutral,claude-haiku-5-5
+phrasebank,US,"`` We 're delighted with the move '' says Morna Cowie , co-owner , above , `` it 's double the size of our current shop and has a lovely feel to it . ''",,positive,neutral,claude-haiku-5-5
+phrasebank,US,BioTie North-American licensing partner Somaxon Pharmaceuticals started a phase II-III clinical study in patients suffering from pathological gambling and a pilot phase II study in nicotine addiction smoking cessation .,,neutral,positive,claude-haiku-5-5
+phrasebank,US,"Cash flow after investments amounted to EUR45m , down from EUR46m .",,negative,neutral,claude-haiku-5-5
+phrasebank,US,Market share decreased on the route between Helsinki in Finland and Tallinn in Estonia by 0.1 percentage points to 24.8 % .,,negative,neutral,claude-haiku-5-5
+phrasebank,US,"The OMX Helsinki index was down 0.34 pct at 8,256.02 on turnover of 813.191 mln eur .",,negative,neutral,claude-haiku-5-5
+own_v1,IN,Reliance could be a cheaper way to own Jio after telecom unit's listing,Reliance Industries,neutral,positive,claude-haiku-5-5
+own_v1,IN,Dalmia Bharat pares losses to trade flat after ₹700-cr buyback announcement,Dalmia Bharat,neutral,positive,claude-haiku-5-5
+own_v1,IN,"Tata Steel announces ₹28,000 cr deal with APL Apollo Tubes for two units",Tata Steel,positive,neutral,claude-haiku-5-5
+own_v1,IN,"Acquisitions now a significant growth lever, says ITC CMD Sanjiv Puri",ITC,neutral,positive,claude-haiku-5-5
+own_v1,IN,Bonfiglioli Transmissions shares list at par to IPO price despite 46x bids,Bonfiglioli Transmissions,negative,neutral,claude-haiku-5-5
+own_v1,IN,"Bank of Maharashtra explores AMC business, overseas bond issue: MD & CEO",Bank of Maharashtra,positive,neutral,claude-haiku-5-5
+own_v1,IN,Harish Bhat resigns as non-executive and non-independent director of Trent,Trent Ltd,neutral,negative,claude-haiku-5-5
+own_v1,IN,"Chalet Hotels plans ₹3,500 crore capex over three years: CEO Shwetank Singh",Chalet Hotels,positive,neutral,claude-haiku-5-5
+own_v1,IN,Nexus Select Trust acquires Kolkata's Diamond Plaza Mall for ₹355 crore,Nexus Select Trust,neutral,positive,claude-haiku-5-5
+own_v1,IN,Adani Total Gas Q2 profit rises 3% to ₹167 cr as revenue jumps 34%,Adani Total Gas,positive,neutral,claude-haiku-5-5
+own_v1,IN,Prosus-backed Ixigo aims to lead India's budget-to-mid hotel OTA market,Ixigo (Le Travenues Technology),positive,neutral,claude-haiku-5-5
+own_v1,US,"Pony.ai partners with inDrive, Nvidia to launch robotaxis in Kazakhstan",Nvidia,positive,neutral,claude-haiku-5-5
+own_v1,US,Was There Any Sign Solstice Stock Would Run?,Solstice Advanced Materials,negative,positive,claude-haiku-5-5
+own_v1,US,NextEra Energy (NEE) Has Bigger Growth Ambitions. Is Duke Energy (DUK) the Better Buy?,NextEra Energy,positive,neutral,claude-haiku-5-5
+own_v1,US,NextEra Energy (NEE) Has Bigger Growth Ambitions. Is Duke Energy (DUK) the Better Buy?,Duke Energy,positive,neutral,claude-haiku-5-5
+own_v1,US,What Marvell Technology Holders Bought Into Before A 170% Run,Marvell Technology,positive,neutral,claude-haiku-5-5
+own_v1,US,Is Johnson Controls Stock Engineered To Make You Money?,Johnson Controls,neutral,positive,claude-haiku-5-5
+own_v1,US,"AMD Stock Dips Overnight After Nvidia-Triggered Rally: AMD Registers 337M Shares For Resale Tied To OpenAI, Meta Warrants",Meta Platforms,neutral,negative,claude-haiku-5-5
+own_v1,US,McDonald's (MCD) Value Lead Meets A Loyalty Gap In New Zappi Research,McDonald's,neutral,negative,claude-haiku-5-5
+own_v1,US,Occidental Petroleum (OXY) Gains As Market Dips: What You Should Know,Occidental Petroleum,positive,neutral,claude-haiku-5-5
+own_v1,US,Morgan Stanley Names Top Aerospace Pick to Replace FTAI,FTAI Aviation,negative,neutral,claude-haiku-5-5
+own_v1,US,Should Earnings Beat Require Action From Wells Fargo (WFC) Investors?,Wells Fargo,positive,neutral,claude-haiku-5-5
+own_v1,US,The 5 Best Stocks in Berkshire Hathaway’s Portfolio,Berkshire Hathaway,positive,neutral,claude-haiku-5-5
+own_v1,US,"Zacks Industry Outlook Highlights Dow, DuPont de Nemours and Methanex",Dow,positive,neutral,claude-haiku-5-5
+own_v1,US,"Zacks Industry Outlook Highlights Dow, DuPont de Nemours and Methanex",DuPont de Nemours,positive,neutral,claude-haiku-5-5
+own_v1,US,"Zacks Industry Outlook Highlights Dow, DuPont de Nemours and Methanex",Methanex,positive,neutral,claude-haiku-5-5
+own_v1,US,I've Covered Tesla for Over a Decade. Here's Whether It's a Stock to Buy More Than 21% Below Its Record.,Tesla,negative,neutral,claude-haiku-5-5
+own_v1,US,"George Soros and 8 Other Big Funds Sold Disney Last Quarter, While 13 Bought. Who’s Right?",Walt Disney,neutral,negative,claude-haiku-5-5
+own_v1,US,"Merck, Moderna Unveil Cancer Vaccine Data — After A Leak Stole Their Thunder",Merck,negative,neutral,claude-haiku-5-5
+own_v1,US,"Merck, Moderna Unveil Cancer Vaccine Data — After A Leak Stole Their Thunder",Moderna,negative,neutral,claude-haiku-5-5
+own_v1,US,"The Zacks Analyst Blog Highlights FreeportMcMoRan, Franco-Nevada, Lundin Mining, OR Royalties and Wheaton Precious Metals",Freeport-McMoRan,positive,neutral,claude-haiku-5-5
+own_v1,US,"The Zacks Analyst Blog Highlights FreeportMcMoRan, Franco-Nevada, Lundin Mining, OR Royalties and Wheaton Precious Metals",Franco-Nevada,positive,neutral,claude-haiku-5-5
+own_v1,US,"The Zacks Analyst Blog Highlights FreeportMcMoRan, Franco-Nevada, Lundin Mining, OR Royalties and Wheaton Precious Metals",OR Royalties,positive,neutral,claude-haiku-5-5
+own_v1,US,"The Zacks Analyst Blog Highlights FreeportMcMoRan, Franco-Nevada, Lundin Mining, OR Royalties and Wheaton Precious Metals",Wheaton Precious Metals,positive,neutral,claude-haiku-5-5
+own_v1,US,"Beat the Market the Zacks Way: Vera Bradley, Herc, Visa in Focus",Vera Bradley,neutral,positive,claude-haiku-5-5
+own_v1,US,"Beat the Market the Zacks Way: Vera Bradley, Herc, Visa in Focus",Herc Holdings,neutral,positive,claude-haiku-5-5
+own_v1,US,"Beat the Market the Zacks Way: Vera Bradley, Herc, Visa in Focus",Visa,neutral,positive,claude-haiku-5-5
+own_v1,US,Bill Ackman Likes Netflix Under $60. Michael Burry Is Waiting for the High $30s. Who’s Right?,Netflix,positive,neutral,claude-haiku-5-5
+own_v1,US,Amkor Technology (AMKR) Stock Gets Fair Value Trim As Analysts Split On AI Demand,Amkor Technology,neutral,negative,claude-haiku-5-5
+own_v1,US,Why You Should Think About Bloom Energy Differently Now,Bloom Energy,positive,neutral,claude-haiku-5-5
+own_v1,US,ETFs Are Net Sellers of SLB (SLB) on Oct. 30,SLB,neutral,negative,claude-haiku-5-5
+own_v1,US,28 ETFs Add to Dominion Energy (D) on Nov. 18,Dominion Energy,neutral,positive,claude-haiku-5-5
+own_v1,US,"Trump, Nvidia and power: could we be nearing the end of tech’s Gilded Age?",Nvidia,neutral,negative,claude-haiku-5-5
+own_v1,US,SLB’s Move Beyond Oil Fields Has Jim Cramer’s Attention,SLB,positive,neutral,claude-haiku-5-5
+own_v1,US,Exelon (EXC) Study Warns Northern Illinois Could Face Nearly Double Severe Rainfall,Exelon,negative,neutral,claude-haiku-5-5
+own_v1,US,"Barite - Global Strategic Business Report: Capitalize on the $2 Billion 2032 Shift as Halliburton, SLB, Ashapura, and SCR-Sibelco Reshape Global Supply and Demand",Halliburton,positive,neutral,claude-haiku-5-5
+own_v1,US,"Barite - Global Strategic Business Report: Capitalize on the $2 Billion 2032 Shift as Halliburton, SLB, Ashapura, and SCR-Sibelco Reshape Global Supply and Demand",SLB,positive,neutral,claude-haiku-5-5
+own_v1,US,State Street Industrial Select Sector SPDR (XLI) Adds GE and RTX on Wednesday,GE Aerospace,neutral,positive,claude-haiku-5-5
+own_v1,US,State Street Industrial Select Sector SPDR (XLI) Adds GE and RTX on Wednesday,RTX,neutral,positive,claude-haiku-5-5
+own_v1,US,McDonalds Stock And 2 Other Great Dividend Stocks,McDonald's,positive,neutral,claude-haiku-5-5
+own_v1,US,Verizon customers face monthly fee for new iPhone feature,Verizon,negative,neutral,claude-haiku-5-5
+own_v1,US,Oracle (ORCL) Stock Looks Cheap As Shares Fell 55%,Oracle,positive,negative,claude-haiku-5-5
+own_v1,US,Amazon Joins Goldman Sachs’ Conviction List Alongside 4 Other Stock Picks,Goldman Sachs,positive,neutral,claude-haiku-5-5
+own_v1,US,Is Steel Dynamics Stock Cheap At 17 Times Earnings?,Steel Dynamics,neutral,positive,claude-haiku-5-5
+own_v1,US,Could PepsiCo Be The Value Stock For Your Portfolio?,PepsiCo,neutral,positive,claude-haiku-5-5
+own_v1,US,"S&P 500, Nasdaq End Best Session Since April Last Year On Optimism Led By Jensen Huang’s Reinstatement — NVDA, NASA, TTWO, AMZN In Focus",Amazon.com,positive,neutral,claude-haiku-5-5
+own_v1,US,Exelon (EXC) Battery Storage Push Puts Fair Value Back In Focus,Exelon,positive,neutral,claude-haiku-5-5
+own_v1,US,Why Mondelez Stock Stands Out As Rates Stay Higher For Longer,Mondelez International,negative,positive,claude-haiku-5-5
+own_v1,US,Is Constellation Energy Stock Increasing Your Market Risk?,Constellation Energy,negative,neutral,claude-haiku-5-5
+own_v1,US,Moderna's Respiratory Portfolio Expands: Can It Reduce COVID Reliance?,Moderna,positive,neutral,claude-haiku-5-5
+own_v1,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",AstraZeneca,positive,neutral,claude-haiku-5-5
+own_v1,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",Linde,positive,neutral,claude-haiku-5-5
+own_v1,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",Eaton,positive,neutral,claude-haiku-5-5
+own_v1,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",Franklin Resources,positive,neutral,claude-haiku-5-5
+own_v1,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",BV Financial,positive,neutral,claude-haiku-5-5
+own_v1,US,BofA stays ahead of the curve on GE Vernova as AI power demand surges,Bank of America,positive,neutral,claude-haiku-5-5
+own_v1,US,"Which Gives You More Of A Profit Rebound, Mondelez Or Hershey?",Mondelez International,negative,neutral,claude-haiku-5-5
+own_v1,US,"Which Gives You More Of A Profit Rebound, Mondelez Or Hershey?",Hershey,positive,neutral,claude-haiku-5-5
+own_v1,US,What Higher Interest Rates Mean for Dividend Stocks Like AbbVie and Pfizer,AbbVie,neutral,negative,claude-haiku-5-5
+own_v1,US,What Higher Interest Rates Mean for Dividend Stocks Like AbbVie and Pfizer,Pfizer,neutral,negative,claude-haiku-5-5
+own_v1,US,Procter & Gamble (PG) Stock Sees Modest Fair Value Lift After Investor Day Updates,Procter & Gamble,neutral,positive,claude-haiku-5-5
+own_v1,US,Baker Hughes (BKR) vs. SLB and HAL: Can IET Growth and LNG Demand Drive a Stronger Earnings Cycle?,Baker Hughes,positive,neutral,claude-haiku-5-5
+own_v1,US,Is Lockheed Martin Stock Ready For A Delayed Jet Contract?,Lockheed Martin,neutral,negative,claude-haiku-5-5

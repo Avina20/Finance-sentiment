@@ -1,0 +1,416 @@
+id,market,published_utc,title,company_no,company,ticker,sector,label,label_source,llm_claude_haiku_5_5
+02c8d227488566a9,IN,2026-10-22T12:35:49+00:00,"Adani Energy Solutions reports 51% rise in Q2 income, profit at ₹1,364 cr",1,Adani Energy Solutions,ADANIENSOL,Utilities,positive,llm_consensus,positive
+0353ced5a0e421e0,IN,2026-10-09T14:57:40+00:00,TCS earnings lift IT stocks as demand recovery hopes boost market mood,1,Tata Consultancy Services,TCS,Information Technology,positive,llm_consensus,positive
+036847c7f4136c2f,IN,2026-11-23T05:31:03+00:00,Maruti Suzuki gains 2% on price hike; stock up 14% in one week,1,Maruti Suzuki India,MARUTI,Consumer Discretionary,positive,llm_consensus,positive
+03ec1ee5154c7a5a,IN,2026-11-23T07:00:53+00:00,"ICICI Bank changes from December: Credit card benefits, fees to be revised",1,ICICI Bank,ICICIBANK,Financials,neutral,llm_consensus,neutral
+05e366de9f7dea81,IN,2026-10-22T15:11:19+00:00,"Sunil Kumar appointed ONGC chairman for three years from December 7, 2026",1,Oil and Natural Gas Corporation,ONGC,Energy,neutral,llm_consensus,neutral
+08c6e45a95c37c4b,IN,2026-10-23T04:08:16+00:00,"Swiggy slumps 15% to new low as Q2 below expectations, analysts cut targets",1,Swiggy,SWIGGY,Consumer Discretionary,negative,llm_consensus,negative
+0c17cca0bbb472c0,IN,2026-10-23T04:34:03+00:00,"Welspun Corp bags ₹5,500 crore US pipeline order, order book hits record",1,Welspun Corp,WELCORP,Materials,positive,llm_consensus,positive
+0dcbf8bffa6f54b6,IN,2026-11-23T06:23:25+00:00,"Motilal Oswal launches ₹3,000 cr fund to invest in Grade A office spaces",1,Motilal Oswal Financial Services,MOTILALOFS,Financials,neutral,llm_consensus,neutral
+10873081d84fd658,IN,2026-10-22T12:14:28+00:00,"Colgate-Palmolive India Q2 net profit rises 4.3%, revenue up 12.3%",1,Colgate-Palmolive India,COLPAL,Consumer Staples,positive,llm_consensus,positive
+13c56a7999d88f05,IN,2022-07-14T10:40:00+00:00,Marico sees better margin in H2FY23 on likely cooling of commodity prices,1,Marico,MARICO,Consumer Staples,positive,llm_consensus,positive
+140393cc0e8843cb,IN,2026-10-20T11:55:40+00:00,Prestige Estates to launch ₹40K cr worth homes for sale in H2 of FY27,1,Prestige Estates Projects,PRESTIGE,Real Estate,positive,llm_consensus,positive
+1409d595a21edb42,IN,2026-11-22T08:53:51+00:00,"ITC extends Braille-enabled packaging to Fiama, takes total to 16 SKUs",1,ITC,ITC,Consumer Staples,neutral,llm_consensus,neutral
+1db2a32d9afb30d4,IN,2026-11-20T16:03:27+00:00,Irdai fines Star Health ₹2 crore over unjustified health claim rejections,1,Star Health and Allied Insurance,STARHEALTH,Financials,negative,llm_consensus,negative
+1e16b951b5eb48b5,IN,2026-10-21T08:31:42+00:00,HDFC Bank probe finds senior executives leaked secrets to outsiders,1,HDFC Bank Ltd,HDFCBANK,Financials,negative,llm_consensus,negative
+1e3ca43f1e96b9d9,IN,2026-10-21T13:06:04+00:00,Eternal plans global launch of privacy-focused AI platform Dark.AI in 2026,1,Eternal,ETERNAL,Consumer Discretionary,neutral,llm_consensus,neutral
+1e93f357d080e0b6,IN,2026-11-23T15:32:37+00:00,SC rejects I-T Department's appeal over tax assessments on Reliance firms,1,Reliance Industries,RELIANCE,Energy,positive,llm_consensus,positive
+24b53db259883204,IN,2026-11-23T07:47:08+00:00,"Sterlite Tech, HFCL extend fall; slip up to 41% from October highs",1,Sterlite Technologies,STLTECH,Information Technology,negative,llm_consensus,negative
+24b53db259883204,IN,2026-11-23T07:47:08+00:00,"Sterlite Tech, HFCL extend fall; slip up to 41% from October highs",2,HFCL,HFCL,Information Technology,negative,llm_consensus,negative
+24edfc5cf586e846,IN,2026-10-23T02:25:57+00:00,Stock Market Crash LIVE: Sensex falls 600 pts; Shree Cement off highs post Q2 result,1,Shree Cement,SHREECEM,Materials,negative,llm_consensus,negative
+25217e9dd417897b,IN,2026-10-22T11:11:45+00:00,Nippon Life India AMC gets Sebi nod to settle Yes Bank AT-1 bond case,1,Nippon Life India Asset Management,NAM-INDIA,Financials,positive,llm_consensus,positive
+25217e9dd417897b,IN,2026-10-22T11:11:45+00:00,Nippon Life India AMC gets Sebi nod to settle Yes Bank AT-1 bond case,2,Yes Bank,YESBANK,Financials,positive,llm_consensus,positive
+25c8bf7979f17437,IN,2026-10-22T06:59:48+00:00,"Swiggy slips 26% in 1 month, hits record low; stock down 46% from IPO price",1,Swiggy Ltd,SWIGGY,Consumer Discretionary,negative,llm_consensus,negative
+286bf60a187cfe60,IN,2026-10-23T04:33:32+00:00,"Sahajanand Medical shares make positive debut, list at 8% premium",1,Sahajanand Medical Technologies,SMTL,Health Care,positive,llm_consensus,positive
+2ff924481a6363d1,IN,2026-10-23T05:50:16+00:00,Small-caps likely to do well over the next year: 360 ONE's Mayur Patel,1,360 ONE WAM,360ONE,Financials,positive,llm_consensus,positive
+304c650ba2487fd1,IN,2026-10-23T05:29:46+00:00,"Cyient shares snap 3-day losing streak, jump 10% post Q2, ₹12 dividend",1,Cyient,CYIENT,Information Technology,positive,llm_consensus,positive
+32581198eb327a11,IN,2026-10-21T08:57:29+00:00,Indian Oil to trim West Asian oil imports under annual deals amid Iran war,1,Indian Oil,IOC,Energy,negative,llm_consensus,negative
+3609be65d3eec288,IN,2026-11-23T06:57:38+00:00,"Chalet Hotels gains 3% on ₹3,500-cr expansion plan; analysts stay bullish",1,Chalet Hotels,CHALET,Consumer Discretionary,positive,llm_consensus,positive
+38af4e00ae0b3320,IN,2026-10-20T09:07:10+00:00,"Axis Bank, Visa offer up to 20% off on festive purchases across 100+ brands",1,Axis Bank,AXISBANK,Financials,neutral,llm_consensus,neutral
+39111fb03e508c09,IN,2026-11-23T09:36:05+00:00,"Milky Mist gains 5% on JM Financial's bullish call, up 140% from IPO price",1,Milky Mist Dairy,MILKYMIST,Consumer Staples,positive,llm_consensus,positive
+39111fb03e508c09,IN,2026-11-23T09:36:05+00:00,"Milky Mist gains 5% on JM Financial's bullish call, up 140% from IPO price",2,JM Financial,JMFINANCIL,Financials,positive,llm_consensus,positive
+39c3ec3d39d2a2bd,IN,2026-11-23T05:32:11+00:00,Tata Chemicals jumps 4.5% as Tata Sons listing debate puts stake in focus,1,Tata Chemicals,TATACHEM,Materials,positive,llm_consensus,positive
+3c9b56eb65f0069e,IN,2026-11-24T03:44:18+00:00,TAKE shares rally 24% in three weeks as company returns to profitability,1,Take Solutions Ltd,TAKE,Industrials,positive,llm_consensus,positive
+3d58365177b6e602,IN,2026-10-23T06:45:23+00:00,IDBI stake sale to push disinvestment receipts past BE for second year,1,IDBI Bank,IDBI,Financials,neutral,llm_consensus,neutral
+3e0bcb3c4265b48c,IN,2026-11-23T15:43:14+00:00,"Jupiter Wagons forms JV with South Korea's Woojin for metro, propulsion biz",1,Jupiter Wagons,JWL,Industrials,positive,llm_consensus,positive
+3e6e6c7adda31d91,IN,2026-11-23T18:10:12+00:00,"₹30,707 cr mcap erased as deal rattles Tata Steel, APL Apollo shareholders",1,Tata Steel,TATASTEEL,Materials,negative,llm_consensus,negative
+3e6e6c7adda31d91,IN,2026-11-23T18:10:12+00:00,"₹30,707 cr mcap erased as deal rattles Tata Steel, APL Apollo shareholders",2,APL Apollo Tubes,APLAPOLLO,Materials,negative,llm_consensus,negative
+40b9ca3fbeab051b,IN,2026-10-08T05:14:43+00:00,Reliance could be a cheaper way to own Jio after telecom unit's listing,1,Reliance Industries,RELIANCE,Energy,neutral,llm_consensus,neutral
+422dc7436cd14ba6,IN,2026-11-23T03:56:52+00:00,"IndusInd Bank down 1% after terminating ex-CEO Kathpalia, invoking clawback",1,IndusInd Bank,INDUSINDBK,Financials,negative,llm_consensus,negative
+426a81a38161ffd6,IN,2022-08-22T09:12:00+00:00,Credit Suisse dispute: How SpiceJet came close to getting wound up,1,SpiceJet,SPICEJET,Industrials,negative,llm_consensus,negative
+46b616139780add1,IN,2026-11-23T12:07:20+00:00,"RBI retains SBI, HDFC Bank, ICICI Bank as systemically important banks",1,State Bank of India,SBIN,Financials,neutral,llm_consensus,neutral
+46b616139780add1,IN,2026-11-23T12:07:20+00:00,"RBI retains SBI, HDFC Bank, ICICI Bank as systemically important banks",2,HDFC Bank,HDFCBANK,Financials,neutral,llm_consensus,neutral
+46b616139780add1,IN,2026-11-23T12:07:20+00:00,"RBI retains SBI, HDFC Bank, ICICI Bank as systemically important banks",3,ICICI Bank,ICICIBANK,Financials,neutral,llm_consensus,neutral
+51a03f9e49d5004b,IN,2026-10-21T09:24:16+00:00,Schaeffler India CEO taken into custody over fatal June factory accident,1,Schaeffler India,SCHAEFFLER,Consumer Discretionary,negative,llm_consensus,negative
+527cdc27adf7aaea,IN,2026-11-23T09:01:19+00:00,Dalmia Bharat pares losses to trade flat after ₹700-cr buyback announcement,1,Dalmia Bharat,DALBHARAT,Materials,neutral,llm_consensus,neutral
+54c9643f9df315a2,IN,2026-10-22T14:32:29+00:00,Mahindra Lifespaces' Q2 profit falls 66% despite strong sales growth,1,Mahindra Lifespaces,MAHLIFE,Real Estate,negative,llm_consensus,negative
+560a62ded4914f01,IN,2026-11-23T14:28:06+00:00,"Hindalco reappoints Satish Pai as MD, names Hemant Sikka as deputy",1,Hindalco Industries,HINDALCO,Materials,neutral,llm_consensus,neutral
+563f9d440b648879,IN,2026-10-22T10:40:56+00:00,"Swiggy Q2FY27 results: Net loss narrows to ₹922 cr, revenue rises 36%",1,Swiggy,SWIGGY,Consumer Discretionary,positive,llm_consensus,positive
+569fc5331e827a5f,IN,2026-11-23T07:49:49+00:00,SC refuses I-T Dept's bid to reopen decades-old Reliance merger tax case,1,Reliance Industries,RELIANCE,Energy,positive,llm_consensus,positive
+56d1f0a5b65002ab,IN,2026-10-22T12:08:51+00:00,"Jindal Stainless Q2FY27 net profit rises 11% to ₹898 cr, revenue up 18%",1,Jindal Stainless,JSL,Materials,positive,llm_consensus,positive
+57e2d47b5ba6efe6,IN,2026-10-23T04:30:17+00:00,"Tonbo Imaging shares make strong debut, list at 66% premium over IPO price",1,Tonbo Imaging,TONBO,Industrials,positive,llm_consensus,positive
+5ed003c38e3678e5,IN,2026-10-23T03:53:09+00:00,Havells India gains nearly 2% after Q2 results; brokerages split on outlook,1,Havells India,HAVELLS,Industrials,positive,llm_consensus,positive
+64dac7a96de6862a,IN,2026-10-22T10:25:07+00:00,"Sony India FY26 net profit rises 19% to ₹187 crore, revenue grows 0.85%",1,Sony Pictures Networks India,SPNI,Communication Services,positive,llm_consensus,positive
+6550c74d0bf88be2,IN,2026-11-22T15:43:02+00:00,"Tata Steel announces ₹28,000 cr deal with APL Apollo Tubes for two units",1,Tata Steel,TATASTEEL,Materials,neutral,llm_consensus,neutral
+6550c74d0bf88be2,IN,2026-11-22T15:43:02+00:00,"Tata Steel announces ₹28,000 cr deal with APL Apollo Tubes for two units",2,APL Apollo Tubes,APLAPOLLO,Materials,positive,llm_consensus,positive
+68bb7124270cbb13,IN,2026-10-22T09:19:15+00:00,"JSW Steel Q2 results preview: Adj. PAT could grow 60-110% YoY, say analysts",1,JSW Steel,JSWSTEEL,Materials,positive,llm_consensus,positive
+698c457677608329,IN,2026-11-23T05:23:06+00:00,"L&T bags large order worth ₹5,000 crore to deploy AI cluster in Chennai",1,Larsen & Toubro,LT,Industrials,positive,llm_consensus,positive
+6a792bb2a3bb6105,IN,2026-10-23T07:05:27+00:00,"TCS share price surges 28% in October, hits over 7-month high; here's why",1,Tata Consultancy Services,TCS,Information Technology,positive,llm_consensus,positive
+6b13b5e41c722b20,IN,2026-11-23T04:08:12+00:00,"Now, Tata Steel to buy 26.6% in APL Apollo Tubes for ₹15,511 crore",1,Tata Steel,TATASTEEL,Materials,neutral,llm_consensus,neutral
+6b13b5e41c722b20,IN,2026-11-23T04:08:12+00:00,"Now, Tata Steel to buy 26.6% in APL Apollo Tubes for ₹15,511 crore",2,APL Apollo Tubes,APLAPOLLO,Materials,positive,llm_consensus,positive
+6c197185c6857470,IN,2026-10-23T05:54:56+00:00,"BSE Capital Goods index tanks nearly 4%; Hitachi Energy, ABB India slip 6%",1,Hitachi Energy India,POWERINDIA,Industrials,negative,llm_consensus,negative
+6c197185c6857470,IN,2026-10-23T05:54:56+00:00,"BSE Capital Goods index tanks nearly 4%; Hitachi Energy, ABB India slip 6%",2,ABB India,ABB,Industrials,negative,llm_consensus,negative
+6c2d4cbd30f89c4e,IN,2026-10-06T15:53:59+00:00,"Kotak, IndusInd, Axis Bank shares jump on strong Q2 business updates",1,Kotak Mahindra Bank,KOTAKBANK,Financials,positive,llm_consensus,positive
+6c2d4cbd30f89c4e,IN,2026-10-06T15:53:59+00:00,"Kotak, IndusInd, Axis Bank shares jump on strong Q2 business updates",2,IndusInd Bank,INDUSINDBK,Financials,positive,llm_consensus,positive
+6c2d4cbd30f89c4e,IN,2026-10-06T15:53:59+00:00,"Kotak, IndusInd, Axis Bank shares jump on strong Q2 business updates",3,Axis Bank,AXISBANK,Financials,positive,llm_consensus,positive
+6d42cbdcaadea4a1,IN,2026-10-22T07:13:25+00:00,"Q2 results today: Adani Energy, Havells, HPCL, Swiggy, 57 more on Oct 22",1,Adani Energy Solutions Ltd,ADANIENSOL,Utilities,neutral,llm_consensus,neutral
+6d42cbdcaadea4a1,IN,2026-10-22T07:13:25+00:00,"Q2 results today: Adani Energy, Havells, HPCL, Swiggy, 57 more on Oct 22",2,Havells India Ltd,HAVELLS,Consumer Discretionary,neutral,llm_consensus,neutral
+6d42cbdcaadea4a1,IN,2026-10-22T07:13:25+00:00,"Q2 results today: Adani Energy, Havells, HPCL, Swiggy, 57 more on Oct 22",3,Hindustan Petroleum Corporation Ltd,HINDPETRO,Energy,neutral,llm_consensus,neutral
+6d42cbdcaadea4a1,IN,2026-10-22T07:13:25+00:00,"Q2 results today: Adani Energy, Havells, HPCL, Swiggy, 57 more on Oct 22",4,Swiggy Ltd,SWIGGY,Consumer Discretionary,neutral,llm_consensus,neutral
+6e1e52b44ffec935,IN,2026-10-22T09:52:12+00:00,eMudhra share price hits second straight 20% lower circuit; at 52-week low,1,eMudhra,EMUDHRA,Information Technology,negative,llm_consensus,negative
+742778013bb3b0a3,IN,2026-10-21T08:41:40+00:00,"Bajaj Finance, Piramal Finance flag early signs of stress in gold loans",1,Bajaj Finance,BAJFINANCE,Financials,negative,llm_consensus,negative
+750eb3b99f4b4110,IN,2026-10-21T15:44:11+00:00,Mahindra Finance Q2 net profit rises 55% to ₹882 crore on loan growth,1,Mahindra & Mahindra Financial Services,M&MFIN,Financials,positive,llm_consensus,positive
+7922c8c5d7e17e0c,IN,2026-10-23T05:01:54+00:00,"Microcap 250 index slips 2%; Aeroflex, Rallis, Bluestone slide up to 8%",1,Aeroflex Industries,AEROFLEX,Industrials,negative,llm_consensus,negative
+7922c8c5d7e17e0c,IN,2026-10-23T05:01:54+00:00,"Microcap 250 index slips 2%; Aeroflex, Rallis, Bluestone slide up to 8%",2,Rallis India,RALLIS,Materials,negative,llm_consensus,negative
+7922c8c5d7e17e0c,IN,2026-10-23T05:01:54+00:00,"Microcap 250 index slips 2%; Aeroflex, Rallis, Bluestone slide up to 8%",3,Bluestone Jewellery and Lifestyle,BLUESTONE,Consumer Discretionary,negative,llm_consensus,negative
+7d16de31aeddeedd,IN,2026-11-23T08:38:41+00:00,"PTC Industries rebounds, up 3% from day's low on major defence order win",1,PTC Industries,PTCIL,Industrials,positive,llm_consensus,positive
+8361b7b2f708d836,IN,2026-11-23T13:00:20+00:00,"Adani Airport Holdings raises nearly ₹2,790 crore from 360 ONE Asset",1,360 ONE Asset Management,360ONE,Financials,neutral,llm_consensus,neutral
+8478b4715677225e,IN,2026-10-21T13:21:32+00:00,"Eternal Q2FY27 net profit jumps 92% to ₹125 crore, revenue rises 78%",1,Eternal,ETERNAL,Consumer Discretionary,positive,llm_consensus,positive
+8640ebcc95f6de86,IN,2026-09-11T14:27:04+00:00,"Distribution expansion, new products to drive HDFC AMC's growth",1,HDFC Asset Management Company,HDFCAMC,Financials,positive,llm_consensus,positive
+8921d6cb3eb00362,IN,2022-08-03T18:25:00+00:00,"Weak Q1 cash flows, debt increase a worry for Godrej Properties",1,Godrej Properties,GODREJPROP,Real Estate,negative,llm_consensus,negative
+899255f0eb75e5d0,IN,2026-10-19T06:51:23+00:00,"DLF's growth plan: ₹58,000 crore launches, luxury homes and rental income",1,DLF Limited,DLF,Real Estate,positive,llm_consensus,positive
+8ba967a267acd968,IN,2026-10-22T17:26:11+00:00,"Acquisitions now a significant growth lever, says ITC CMD Sanjiv Puri",1,ITC,ITC,Consumer Staples,neutral,llm_consensus,neutral
+91ca8190c3ee0431,IN,2022-07-28T05:22:00+00:00,"Sales, debt reduction shape strong outlook for Macrotech Developers",1,Macrotech Developers,LODHA,Real Estate,positive,llm_consensus,positive
+9431f6f9eb789c27,IN,2026-11-23T09:07:54+00:00,"Stocks at 52-week low: Tata Power, Cochin Shipyard, APL Apollo, Aadhar Hsg",1,Tata Power,TATAPOWER,Utilities,negative,llm_consensus,negative
+9431f6f9eb789c27,IN,2026-11-23T09:07:54+00:00,"Stocks at 52-week low: Tata Power, Cochin Shipyard, APL Apollo, Aadhar Hsg",2,Cochin Shipyard,COCHINSHIP,Industrials,negative,llm_consensus,negative
+9431f6f9eb789c27,IN,2026-11-23T09:07:54+00:00,"Stocks at 52-week low: Tata Power, Cochin Shipyard, APL Apollo, Aadhar Hsg",3,APL Apollo Tubes,APLAPOLLO,Materials,negative,llm_consensus,negative
+9431f6f9eb789c27,IN,2026-11-23T09:07:54+00:00,"Stocks at 52-week low: Tata Power, Cochin Shipyard, APL Apollo, Aadhar Hsg",4,Aadhar Housing Finance,AADHARHFC,Financials,negative,llm_consensus,negative
+958c2b347f132992,IN,2026-10-23T04:35:24+00:00,Bonfiglioli Transmissions shares list at par to IPO price despite 46x bids,1,Bonfiglioli Transmissions,BONFIGLIOLI,Industrials,negative,llm_consensus,negative
+95b4bfb4187450b6,IN,2026-10-06T10:24:34+00:00,"FirstCry-backed Swara Baby Products gets Sebi nod for ₹1,000 crore IPO",1,FirstCry (Brainbees Solutions),FIRSTCRY,Consumer Discretionary,neutral,llm_consensus,neutral
+96d67f99ea40e2ff,IN,2026-10-22T03:56:52+00:00,Can AI keep your secrets safe? Eternal's dark.ai to offer encrypted chats,1,Eternal Ltd,ETERNAL,Consumer Discretionary,neutral,llm_consensus,neutral
+997215308e1f06ce,IN,2026-10-22T11:32:59+00:00,"Sun Pharma accepts bids worth ₹7,816 crore for two five-year bonds",1,Sun Pharmaceutical Industries,SUNPHARMA,Health Care,neutral,llm_consensus,neutral
+9a4d9cc6299762d5,IN,2026-11-23T08:47:16+00:00,PTC Industries bags major defence order for 400 tonnes of titanium,1,PTC Industries,PTCIL,Industrials,positive,llm_consensus,positive
+9bb72d284832f5af,IN,2026-11-23T04:30:11+00:00,Tata Steel vs JSW Steel vs Hind Zinc: Which stock looks stronger on charts?,1,Tata Steel,TATASTEEL,Materials,neutral,llm_consensus,neutral
+9bb72d284832f5af,IN,2026-11-23T04:30:11+00:00,Tata Steel vs JSW Steel vs Hind Zinc: Which stock looks stronger on charts?,2,JSW Steel,JSWSTEEL,Materials,neutral,llm_consensus,neutral
+9bb72d284832f5af,IN,2026-11-23T04:30:11+00:00,Tata Steel vs JSW Steel vs Hind Zinc: Which stock looks stronger on charts?,3,Hindustan Zinc,HINDZINC,Materials,neutral,llm_consensus,neutral
+9d5288c8dbe8564b,IN,2026-11-23T06:18:05+00:00,Vishal Mega Mart gains 3%; here's why analysts are bullish on stock,1,Vishal Mega Mart,VMART,Consumer Discretionary,positive,llm_consensus,positive
+9df0376eaedc4a72,IN,2026-10-22T06:54:15+00:00,"Adani Green shares extend fall to 5th day, down 4% as Q2 PAT dips 24% QoQ",1,Adani Green Energy Ltd,ADANIGREEN,Utilities,negative,llm_consensus,negative
+9ee9a6de23d78c6e,IN,2026-10-21T13:43:33+00:00,Zomato parent Eternal to swap Adonmo stake for ₹156 crore Mygate shares,1,Eternal,ETERNAL,Consumer Discretionary,neutral,llm_consensus,neutral
+a0ac9abe27727c70,IN,2026-11-23T10:48:29+00:00,Tata Steel-APL Apollo deal: How the two-part transaction is structured,1,Tata Steel,TATASTEEL,Materials,neutral,llm_consensus,neutral
+a0ac9abe27727c70,IN,2026-11-23T10:48:29+00:00,Tata Steel-APL Apollo deal: How the two-part transaction is structured,2,APL Apollo Tubes,APLAPOLLO,Industrials,neutral,llm_consensus,neutral
+a0e6fb3731e4d244,IN,2026-10-23T02:43:18+00:00,"Stocks to watch: eMudhra, Infosys, Swiggy, HPCL, Havells, Sun Pharma, JSL",1,eMudhra,EMUDHRA,Information Technology,neutral,llm_consensus,neutral
+a0e6fb3731e4d244,IN,2026-10-23T02:43:18+00:00,"Stocks to watch: eMudhra, Infosys, Swiggy, HPCL, Havells, Sun Pharma, JSL",2,Infosys,INFY,Information Technology,neutral,llm_consensus,neutral
+a0e6fb3731e4d244,IN,2026-10-23T02:43:18+00:00,"Stocks to watch: eMudhra, Infosys, Swiggy, HPCL, Havells, Sun Pharma, JSL",3,Swiggy,SWIGGY,Consumer Discretionary,neutral,llm_consensus,neutral
+a0e6fb3731e4d244,IN,2026-10-23T02:43:18+00:00,"Stocks to watch: eMudhra, Infosys, Swiggy, HPCL, Havells, Sun Pharma, JSL",4,Hindustan Petroleum Corporation,HINDPETRO,Energy,neutral,llm_consensus,neutral
+a0e6fb3731e4d244,IN,2026-10-23T02:43:18+00:00,"Stocks to watch: eMudhra, Infosys, Swiggy, HPCL, Havells, Sun Pharma, JSL",5,Havells India,HAVELLS,Consumer Discretionary,neutral,llm_consensus,neutral
+a0e6fb3731e4d244,IN,2026-10-23T02:43:18+00:00,"Stocks to watch: eMudhra, Infosys, Swiggy, HPCL, Havells, Sun Pharma, JSL",6,Sun Pharmaceutical Industries,SUNPHARMA,Health Care,neutral,llm_consensus,neutral
+a0e6fb3731e4d244,IN,2026-10-23T02:43:18+00:00,"Stocks to watch: eMudhra, Infosys, Swiggy, HPCL, Havells, Sun Pharma, JSL",7,Jindal Stainless,JSL,Materials,neutral,llm_consensus,neutral
+a38947039da72905,IN,2026-10-22T09:14:01+00:00,Infosys Q2 results preview: Analysts see PAT rising 10%; guidance in focus,1,Infosys,INFY,Information Technology,positive,llm_consensus,positive
+a3ba9fc6cdda6d42,IN,2026-10-23T06:04:45+00:00,"Q2 results: Infosys, Tata Motors, Adani Power among 75 firms on Oct 23",1,Infosys,INFY,Information Technology,neutral,llm_consensus,neutral
+a3ba9fc6cdda6d42,IN,2026-10-23T06:04:45+00:00,"Q2 results: Infosys, Tata Motors, Adani Power among 75 firms on Oct 23",2,Tata Motors,TATAMOTORS,Consumer Discretionary,neutral,llm_consensus,neutral
+a3ba9fc6cdda6d42,IN,2026-10-23T06:04:45+00:00,"Q2 results: Infosys, Tata Motors, Adani Power among 75 firms on Oct 23",3,Adani Power,ADANIPOWER,Utilities,neutral,llm_consensus,neutral
+ae011e5de577498f,IN,2026-09-11T18:18:56+00:00,"Paytm stock soars to post-listing record, yet below IPO price",1,One 97 Communications (Paytm),PAYTM,Financials,positive,llm_consensus,positive
+ae24aef7ba963697,IN,2026-09-10T12:26:38+00:00,"NSE IPO shrinks as SBI, Bank of Baroda, MS Strategic trim their OFS size",1,State Bank of India,SBIN,Financials,negative,llm_consensus,negative
+ae24aef7ba963697,IN,2026-09-10T12:26:38+00:00,"NSE IPO shrinks as SBI, Bank of Baroda, MS Strategic trim their OFS size",2,Bank of Baroda,BANKBARODA,Financials,negative,llm_consensus,negative
+ae5a2caaec54af26,IN,2026-11-23T08:11:59+00:00,"Sterling and Wilson shares gain 7% on winning orders worth ₹2,050 crore",1,Sterling and Wilson Renewable Energy,SWSOLAR,Industrials,positive,llm_consensus,positive
+b035546e3607b84c,IN,2026-11-22T08:42:54+00:00,"Shree Cement to cross 100 MT capacity in 3-4 yrs, targets 9-10% growth",1,Shree Cement,SHREECEM,Materials,positive,llm_consensus,positive
+b0cb1d97806d6a70,IN,2026-10-22T10:05:26+00:00,"J&K Bank Q2 result: Profit climbs 10.6% to ₹546 cr, asset quality improves",1,Jammu & Kashmir Bank,J&KBANK,Financials,positive,llm_consensus,positive
+b7e28cde39c94dd9,IN,2026-11-20T14:46:11+00:00,"Bank of Maharashtra explores AMC business, overseas bond issue: MD & CEO",1,Bank of Maharashtra,MAHABANK,Financials,positive,llm_consensus,positive
+bebbc6ab02aea561,IN,2026-10-20T12:04:08+00:00,Harish Bhat resigns as non-executive and non-independent director of Trent,1,Trent Ltd,TRENT,Consumer Discretionary,neutral,llm_consensus,neutral
+c28f4e9fbbe0c630,IN,2026-10-23T04:31:56+00:00,"Zetwerk shares debut at 5% premium over IPO price, beat expectations",1,Zetwerk,ZETWERK,Industrials,positive,llm_consensus,positive
+c3327f434a8e406d,IN,2026-11-23T04:49:16+00:00,Multibagger stock: SG Mart surges 13% to record high on fundraise buzz,1,SG Mart,SGMART,Consumer Discretionary,positive,llm_consensus,positive
+c6a0ae588a1424bc,IN,2026-11-22T06:32:52+00:00,"Chalet Hotels plans ₹3,500 crore capex over three years: CEO Shwetank Singh",1,Chalet Hotels,CHALET,Consumer Discretionary,positive,llm_consensus,positive
+c77512261baffe8b,IN,2026-11-06T13:59:01+00:00,Angel One overtakes Zerodha to become 2nd-largest broker by active clients,1,Angel One,ANGELONE,Financials,positive,llm_consensus,positive
+ccab57a5283d2ff9,IN,2026-10-21T09:14:15+00:00,"Rubio meets Adani, Tata Sons chiefs ahead of Reliance Jamnagar visit",1,Reliance Industries,RELIANCE,Energy,neutral,llm_consensus,neutral
+cddcb8506b3c8b7d,IN,2022-04-14T03:42:00+00:00,"Infosys Q4 result analysis: Buy, sell or hold? What brokerages suggest",1,Infosys,INFY,Information Technology,neutral,llm_consensus,neutral
+cec7834fdff009f6,IN,2026-10-22T12:02:33+00:00,"Sapphire Foods India Q2FY27 net loss narrows to ₹1.5 cr, revenue up 20%",1,Sapphire Foods India,SAPPHIRE,Consumer Discretionary,positive,llm_consensus,positive
+d3a9548c1a58d289,IN,2026-11-23T08:24:49+00:00,Dalmia Bharat approves ₹700 crore share buyback via open market route,1,Dalmia Bharat,DALBHARAT,Materials,positive,llm_consensus,positive
+d4725bde03a18fef,IN,2026-11-24T07:41:16+00:00,Nexus Select Trust acquires Kolkata's Diamond Plaza Mall for ₹355 crore,1,Nexus Select Trust,NEXUS,Real Estate,neutral,llm_consensus,neutral
+d4c4bb003c2df382,IN,2026-10-22T14:20:34+00:00,Indian Bank raises special term deposit rates by 15 bps from October 23,1,Indian Bank,INDIANB,Financials,neutral,llm_consensus,neutral
+d90becd7cc01859a,IN,2026-10-22T12:43:02+00:00,"HPCL Q2 profit falls 9% to ₹3,483 cr on higher costs, tax expenses",1,Hindustan Petroleum Corporation,HINDPETRO,Energy,negative,llm_consensus,negative
+d9c07dc447634796,IN,2026-10-21T10:10:58+00:00,How eMudhra's compromised certificates put web's system of trust at risk,1,eMudhra,EMUDHRA,Information Technology,negative,llm_consensus,negative
+d9fd3a987ac17cdb,IN,2026-10-20T13:50:50+00:00,YES Bank sees no immediate need to raise capital after SC's AT1 verdict,1,YES Bank,YESBANK,Financials,neutral,llm_consensus,neutral
+db5b93d94384d07d,IN,2026-10-22T12:41:49+00:00,Adani Total Gas Q2 profit rises 3% to ₹167 cr as revenue jumps 34%,1,Adani Total Gas,ATGL,Utilities,positive,llm_consensus,positive
+dfce1749bb3b2aed,IN,2026-10-22T13:49:30+00:00,"Swiggy Q2 net loss narrows 15.6% to ₹922 crore, revenue rises 36%",1,Swiggy,SWIGGY,Consumer Discretionary,positive,llm_consensus,positive
+e3182abbf766db9b,IN,2026-10-21T06:27:32+00:00,Dr Reddy's receives DCGI approval for esophageal cancer drug Zytorvi,1,Dr. Reddy's Laboratories Ltd,DRREDDY,Health Care,positive,llm_consensus,positive
+e377440f102ba499,IN,2026-10-21T09:27:21+00:00,Dr Reddy's gets DCGI nod for cancer drug's second indication in India,1,Dr Reddy's Laboratories,DRREDDY,Health Care,positive,llm_consensus,positive
+e39b045aee546bd3,IN,2026-10-21T04:13:22+00:00,"Kalpataru bags orders worth ₹2,349 crore, FY27 inflows cross ₹22,000 crore",1,Kalpataru Projects International Ltd,KPIL,Industrials,positive,llm_consensus,positive
+e3e8b1c2b570a479,IN,2026-11-23T04:42:42+00:00,Eicher Motors hits all-time high; here's why stock rallied 17% in one month,1,Eicher Motors,EICHERMOT,Consumer Discretionary,positive,llm_consensus,positive
+e711ceb019286307,IN,2026-10-16T09:18:53+00:00,"Ambani taps Reliance's 420,000 employees to boost Jio IPO participation",1,Reliance Industries,RELIANCE,Energy,neutral,llm_consensus,neutral
+e8642e91fcc9aded,IN,2026-10-21T14:08:31+00:00,Prosus-backed Ixigo aims to lead India's budget-to-mid hotel OTA market,1,Ixigo (Le Travenues Technology),IXIGO,Consumer Discretionary,positive,llm_consensus,positive
+eb5984181b980941,IN,2026-10-21T05:49:11+00:00,"L&T wins large orders for Central Secretariat, Amaravati office towers",1,Larsen & Toubro Ltd,LT,Industrials,positive,llm_consensus,positive
+ec132244cbb95036,IN,2026-10-22T08:28:47+00:00,India Cements surges 22% in two days on heavy volume in weak market,1,India Cements,INDIACEM,Materials,positive,llm_consensus,positive
+f2e09512574c2584,IN,2026-10-22T09:42:40+00:00,HDFC Bank stock dips 2% on huge volume; trades lower for third straight day,1,HDFC Bank,HDFCBANK,Financials,negative,llm_consensus,negative
+f315dbd886dc2488,IN,2026-10-22T10:34:36+00:00,What keeps some phones off Airtel Fast Lane despite 5G Standalone support,1,Bharti Airtel,BHARTIARTL,Communication Services,neutral,llm_consensus,neutral
+f41f879a282e09aa,IN,2026-11-23T04:10:30+00:00,Rupee could rise to 91.50/$ on equity inflows: HDFC Bank's treasury head,1,HDFC Bank,HDFCBANK,Financials,neutral,llm_consensus,neutral
+f4c6311e524077eb,IN,2026-10-22T11:49:39+00:00,Havells Q2 net profit rises 9.7% to ₹349 cr as revenue grows 34.6%,1,Havells India,HAVELLS,Industrials,positive,llm_consensus,positive
+f4cb1556d839e258,IN,2026-10-21T12:09:05+00:00,Mahindra Holidays & Resorts Q2 profit rises 16.4% to ₹19.71 crore,1,Mahindra Holidays & Resorts,MHRIL,Consumer Discretionary,positive,llm_consensus,positive
+f5e4ddc1b798cc5d,IN,2026-11-23T09:51:57+00:00,Ratnaveer Precision surges 10% on huge volume; zooms 215% thus far in FY27,1,Ratnaveer Precision Engineering,RATNAVEER,Industrials,positive,llm_consensus,positive
+f83e4c18b77e8a15,IN,2026-10-22T07:10:04+00:00,Balkrishna Industries jumps 4% on inking deal with Italy-based Pirelli,1,Balkrishna Industries Ltd,BALKRISIND,Consumer Discretionary,positive,llm_consensus,positive
+faf1baacfb931548,IN,2026-10-21T16:56:53+00:00,"IHCL to have 700 hotels within FY27, says MD & CEO Puneet Chhatwal",1,Indian Hotels Company,INDHOTEL,Consumer Discretionary,positive,llm_consensus,positive
+fe34d51a2f9a6cca,IN,2026-11-23T04:08:52+00:00,APL Apollo tanks 22% on Tata Steel deal: Why analysts see near-term pain,1,APL Apollo Tubes,APLAPOLLO,Materials,negative,llm_consensus,negative
+fe34d51a2f9a6cca,IN,2026-11-23T04:08:52+00:00,APL Apollo tanks 22% on Tata Steel deal: Why analysts see near-term pain,2,Tata Steel,TATASTEEL,Materials,neutral,llm_consensus,neutral
+ffef048b057ce218,IN,2026-11-23T04:57:31+00:00,Tata Steel divests tubes biz: Will it unlock value? What analysts say,1,Tata Steel,TATASTEEL,Materials,neutral,llm_consensus,neutral
+02acd73c78d86d7c,US,2026-11-16T07:47:54+00:00,SLB Stock: Analyst Estimates & Ratings,1,SLB,SLB,Energy,neutral,llm_consensus,neutral
+02c35b81df5133df,US,2026-11-22T15:37:00+00:00,Walmart's Sam's Club adds a deal Costco can't copy,1,Walmart,WMT,Consumer Staples,positive,llm_consensus,positive
+02c35b81df5133df,US,2026-11-22T15:37:00+00:00,Walmart's Sam's Club adds a deal Costco can't copy,2,Costco,COST,Consumer Staples,negative,llm_consensus,negative
+030b0ae7d9b393df,US,2026-10-17T18:10:07+00:00,Newmont And 2 Gold Stocks To Improve Your Portfolio,1,Newmont,NEM,Materials,positive,llm_consensus,positive
+03edcde4274b7203,US,2026-11-06T14:19:21+00:00,Why Is Baker Hughes Stock Falling?,1,Baker Hughes,BKR,Energy,negative,llm_consensus,negative
+048a066e35a25b48,US,2026-11-24T00:17:43+00:00,What Microsoft (MSFT)'s Enterprise AI Partnerships Mean For Shareholders,1,Microsoft,MSFT,Information Technology,positive,llm_consensus,positive
+059c508959a73393,US,2026-10-17T02:13:50+00:00,Should Tyson Foods Stock Holders Look At JM Smucker Instead?,1,Tyson Foods,TSN,Consumer Staples,negative,llm_consensus,negative
+059c508959a73393,US,2026-10-17T02:13:50+00:00,Should Tyson Foods Stock Holders Look At JM Smucker Instead?,2,J.M. Smucker,SJM,Consumer Staples,positive,llm_consensus,positive
+06421b94e4ce30c1,US,2026-10-22T10:44:16+00:00,Honeywell raises annual outlook as Q3 profit tops expectations,1,Honeywell,HON,Industrials,positive,llm_consensus,positive
+068edc2391f1e3d6,US,2026-11-03T11:05:39+00:00,What Vanguard U.S. Momentum Factor ETF (VFMO) Sold: Vertiv Leads on Oct. 30,1,Vertiv,VRT,Industrials,neutral,llm_consensus,neutral
+0dbce0a01256fb63,US,2026-10-23T05:05:36+00:00,"Pony.ai partners with inDrive, Nvidia to launch robotaxis in Kazakhstan",1,Pony AI,PONY,Industrials,positive,llm_consensus,positive
+0dbce0a01256fb63,US,2026-10-23T05:05:36+00:00,"Pony.ai partners with inDrive, Nvidia to launch robotaxis in Kazakhstan",2,Nvidia,NVDA,Information Technology,positive,llm_consensus,positive
+0e55d4d0e8f07c0b,US,2026-11-22T17:20:02+00:00,What's Going On With Netflix's Stock?,1,Netflix,NFLX,Communication Services,neutral,llm_consensus,neutral
+0f8994794a939fa6,US,2026-11-19T22:28:20+00:00,Was There Any Sign Solstice Stock Would Run?,1,Solstice Advanced Materials,SOLS,Materials,negative,llm_consensus,negative
+111da390f8c79004,US,2026-11-21T10:14:29+00:00,"Nike Is Down 46% in a Year and Calls Fiscal 2028 a “Challenging Year Financially.” Time to Sell, or Load Up?",1,Nike,NKE,Consumer Discretionary,negative,llm_consensus,negative
+119c078c075215bc,US,2026-11-24T00:23:19+00:00,AST SpaceMobile Stock Gets FCC Approval for Direct to Device Service,1,AST SpaceMobile,ASTS,Communication Services,positive,llm_consensus,positive
+121d9a393101d98c,US,2026-11-13T19:26:20+00:00,Can Bloom Energy Stock Jump 50%?,1,Bloom Energy,BE,Industrials,positive,llm_consensus,positive
+12b44e4f2bea034b,US,2026-11-06T13:30:03+00:00,Wall Street Bulls Look Optimistic About SLB (SLB): Should You Buy?,1,SLB,SLB,Energy,positive,llm_consensus,positive
+1339f81248969359,US,2026-11-21T20:37:00+00:00,"Boeing's 2,500 job cuts come with a troubling unanswered question",1,Boeing,BA,Industrials,negative,llm_consensus,negative
+150cc218eb3650e9,US,2026-10-23T06:01:51+00:00,"Stocktwits AI Roundup: Meta’s Capex, Lam’s Supply Warning Hit Tech Stocks As Netflix Disappoints",1,Meta Platforms,META,Communication Services,negative,llm_consensus,negative
+150cc218eb3650e9,US,2026-10-23T06:01:51+00:00,"Stocktwits AI Roundup: Meta’s Capex, Lam’s Supply Warning Hit Tech Stocks As Netflix Disappoints",2,Lam Research,LRCX,Information Technology,negative,llm_consensus,negative
+150cc218eb3650e9,US,2026-10-23T06:01:51+00:00,"Stocktwits AI Roundup: Meta’s Capex, Lam’s Supply Warning Hit Tech Stocks As Netflix Disappoints",3,Netflix,NFLX,Communication Services,negative,llm_consensus,negative
+162c9fe5c06ea36a,US,2026-10-18T14:51:58+00:00,NextEra Energy (NEE) Has Bigger Growth Ambitions. Is Duke Energy (DUK) the Better Buy?,1,NextEra Energy,NEE,Utilities,positive,llm_consensus,positive
+162c9fe5c06ea36a,US,2026-10-18T14:51:58+00:00,NextEra Energy (NEE) Has Bigger Growth Ambitions. Is Duke Energy (DUK) the Better Buy?,2,Duke Energy,DUK,Utilities,negative,llm_consensus,negative
+1a44759df621bd4b,US,2026-10-23T05:12:14+00:00,What Marvell Technology Holders Bought Into Before A 170% Run,1,Marvell Technology,MRVL,Information Technology,positive,llm_consensus,positive
+1a89e93286f4a16e,US,2026-11-19T22:41:52+00:00,Is Johnson Controls Stock Engineered To Make You Money?,1,Johnson Controls,JCI,Industrials,neutral,llm_consensus,neutral
+1cd9f6edd5f11052,US,2026-10-16T16:17:07+00:00,What Is Going On With PepsiCo Stock?,1,PepsiCo,PEP,Consumer Staples,neutral,llm_consensus,neutral
+211f5b1c378cd147,US,2026-11-12T00:44:31+00:00,What Could Send Constellation Energy Stock Higher?,1,Constellation Energy,CEG,Utilities,positive,llm_consensus,positive
+22c530f8b9a2461b,US,2026-11-23T15:19:29+00:00,"Record Volume, Thinner Margins: The Tension at Caris Life Sciences (CAI)",1,Caris Life Sciences,CAI,Health Care,negative,llm_consensus,negative
+25557cd975d53dc0,US,2026-10-23T03:30:08+00:00,"Elon Musk Says SpaceX's Starlink Is Rewriting Telecom With ‘Entirely New Pieces’ as T-Mobile, AT&T and Verizon Downplay the Threat: ‘They Don't Understand’",1,T-Mobile US,TMUS,Communication Services,negative,llm_consensus,negative
+25557cd975d53dc0,US,2026-10-23T03:30:08+00:00,"Elon Musk Says SpaceX's Starlink Is Rewriting Telecom With ‘Entirely New Pieces’ as T-Mobile, AT&T and Verizon Downplay the Threat: ‘They Don't Understand’",2,AT&T,T,Communication Services,negative,llm_consensus,negative
+25557cd975d53dc0,US,2026-10-23T03:30:08+00:00,"Elon Musk Says SpaceX's Starlink Is Rewriting Telecom With ‘Entirely New Pieces’ as T-Mobile, AT&T and Verizon Downplay the Threat: ‘They Don't Understand’",3,Verizon,VZ,Communication Services,negative,llm_consensus,negative
+25d7b308f7f782e8,US,2026-11-21T14:07:23+00:00,DICK'S Sporting Goods (DKS) Stock Looks Below Fair Value As Cash Flow Holds Up,1,DICK'S Sporting Goods,DKS,Consumer Discretionary,positive,llm_consensus,positive
+260fe526ac0960b7,US,2026-11-11T21:59:13+00:00,Should Sherwin-Williams Stock Holders Look At Albemarle Instead?,1,Sherwin-Williams,SHW,Materials,negative,llm_consensus,negative
+260fe526ac0960b7,US,2026-11-11T21:59:13+00:00,Should Sherwin-Williams Stock Holders Look At Albemarle Instead?,2,Albemarle,ALB,Materials,positive,llm_consensus,positive
+2671bf856c2d66e8,US,2026-11-24T05:06:42+00:00,Why Did Palo Alto Networks Stock Fall?,1,Palo Alto Networks,PANW,Information Technology,negative,llm_consensus,negative
+267f4911aec592c9,US,2026-11-24T03:47:48+00:00,"AMD Stock Dips Overnight After Nvidia-Triggered Rally: AMD Registers 337M Shares For Resale Tied To OpenAI, Meta Warrants",1,Advanced Micro Devices,AMD,Information Technology,negative,llm_consensus,negative
+267f4911aec592c9,US,2026-11-24T03:47:48+00:00,"AMD Stock Dips Overnight After Nvidia-Triggered Rally: AMD Registers 337M Shares For Resale Tied To OpenAI, Meta Warrants",2,Nvidia,NVDA,Information Technology,positive,llm_consensus,positive
+267f4911aec592c9,US,2026-11-24T03:47:48+00:00,"AMD Stock Dips Overnight After Nvidia-Triggered Rally: AMD Registers 337M Shares For Resale Tied To OpenAI, Meta Warrants",3,Meta Platforms,META,Communication Services,neutral,llm_consensus,neutral
+271cb4dd49bee434,US,2026-11-24T06:58:16+00:00,Nvidia shares soar more than 30% after Huang reinstated as CEO,1,Nvidia,NVDA,Information Technology,positive,llm_consensus,positive
+290e16f8b62c6a18,US,2026-11-22T05:33:33+00:00,The $15M founder who went to work at McDonald’s,1,McDonald's,MCD,Consumer Discretionary,neutral,llm_consensus,neutral
+29a1111dbce0c379,US,2026-11-02T17:18:58+00:00,"CubeSmart, Other Self-Storage REITs Signal Continued Recovery Following Q3 Results, BofA Says",1,CubeSmart,CUBE,Real Estate,positive,llm_consensus,positive
+29a1111dbce0c379,US,2026-11-02T17:18:58+00:00,"CubeSmart, Other Self-Storage REITs Signal Continued Recovery Following Q3 Results, BofA Says",2,Bank of America,BAC,Financials,neutral,llm_consensus,neutral
+2bdb2c890dc22634,US,2026-11-17T01:00:27+00:00,What's Going To Happen With Constellation Energy Stock Soon?,1,Constellation Energy,CEG,Utilities,neutral,llm_consensus,neutral
+2d9c1661a21e5799,US,2026-11-21T18:06:17+00:00,McDonald's (MCD) Value Lead Meets A Loyalty Gap In New Zappi Research,1,McDonald's,MCD,Consumer Discretionary,neutral,llm_consensus,neutral
+2f73b912ab3b1b70,US,2026-11-22T22:54:42+00:00,Goldman Sachs’ economic outlook for 2027,1,Goldman Sachs,GS,Financials,neutral,llm_consensus,neutral
+30978e2e17dc7024,US,2026-10-12T20:50:03+00:00,Occidental Petroleum (OXY) Gains As Market Dips: What You Should Know,1,Occidental Petroleum,OXY,Energy,positive,llm_consensus,positive
+31fbd94e88333cd1,US,2026-11-19T18:52:29+00:00,"Copper’s Recent Selloff Could Present Long-Term Buying Opportunity, UBS Says: Report",1,UBS Group,UBS,Financials,positive,llm_consensus,positive
+321d0a5a94587748,US,2026-11-11T17:54:14+00:00,Albertsons names new CFO,1,Albertsons,ACI,Consumer Staples,neutral,llm_consensus,neutral
+32f01f643d94cc59,US,2026-10-21T14:52:13+00:00,Morgan Stanley Names Top Aerospace Pick to Replace FTAI,1,Morgan Stanley,MS,Financials,neutral,llm_consensus,neutral
+32f01f643d94cc59,US,2026-10-21T14:52:13+00:00,Morgan Stanley Names Top Aerospace Pick to Replace FTAI,2,FTAI Aviation,FTAI,Industrials,negative,llm_consensus,negative
+3725158ada9ab8ac,US,2026-11-23T12:18:00+00:00,Teva's Mixed SMA Signals: Should You Stay Invested or Exit the Stock?,1,Teva Pharmaceutical Industries,TEVA,Health Care,neutral,llm_consensus,neutral
+3936ae8e97f9b360,US,2026-10-20T19:10:12+00:00,Should Earnings Beat Require Action From Wells Fargo (WFC) Investors?,1,Wells Fargo,WFC,Financials,positive,llm_consensus,positive
+39e3b30b82db2e8f,US,2026-10-13T11:53:53+00:00,"Here Are Tuesday’s Top Wall Street Analyst Research Calls: AT&T, Adobe, Albemarle, American Electric Power, Pershing Square, RTX, SoFi Technologies, Technip FMC, YETI Holdings, and More",1,AT&T,T,Communication Services,neutral,llm_consensus,neutral
+39e3b30b82db2e8f,US,2026-10-13T11:53:53+00:00,"Here Are Tuesday’s Top Wall Street Analyst Research Calls: AT&T, Adobe, Albemarle, American Electric Power, Pershing Square, RTX, SoFi Technologies, Technip FMC, YETI Holdings, and More",2,Adobe,ADBE,Information Technology,neutral,llm_consensus,neutral
+39e3b30b82db2e8f,US,2026-10-13T11:53:53+00:00,"Here Are Tuesday’s Top Wall Street Analyst Research Calls: AT&T, Adobe, Albemarle, American Electric Power, Pershing Square, RTX, SoFi Technologies, Technip FMC, YETI Holdings, and More",3,Albemarle,ALB,Materials,neutral,llm_consensus,neutral
+39e3b30b82db2e8f,US,2026-10-13T11:53:53+00:00,"Here Are Tuesday’s Top Wall Street Analyst Research Calls: AT&T, Adobe, Albemarle, American Electric Power, Pershing Square, RTX, SoFi Technologies, Technip FMC, YETI Holdings, and More",4,American Electric Power,AEP,Utilities,neutral,llm_consensus,neutral
+39e3b30b82db2e8f,US,2026-10-13T11:53:53+00:00,"Here Are Tuesday’s Top Wall Street Analyst Research Calls: AT&T, Adobe, Albemarle, American Electric Power, Pershing Square, RTX, SoFi Technologies, Technip FMC, YETI Holdings, and More",5,RTX,RTX,Industrials,neutral,llm_consensus,neutral
+39e3b30b82db2e8f,US,2026-10-13T11:53:53+00:00,"Here Are Tuesday’s Top Wall Street Analyst Research Calls: AT&T, Adobe, Albemarle, American Electric Power, Pershing Square, RTX, SoFi Technologies, Technip FMC, YETI Holdings, and More",6,SoFi Technologies,SOFI,Financials,neutral,llm_consensus,neutral
+39e3b30b82db2e8f,US,2026-10-13T11:53:53+00:00,"Here Are Tuesday’s Top Wall Street Analyst Research Calls: AT&T, Adobe, Albemarle, American Electric Power, Pershing Square, RTX, SoFi Technologies, Technip FMC, YETI Holdings, and More",7,TechnipFMC,FTI,Energy,neutral,llm_consensus,neutral
+39e3b30b82db2e8f,US,2026-10-13T11:53:53+00:00,"Here Are Tuesday’s Top Wall Street Analyst Research Calls: AT&T, Adobe, Albemarle, American Electric Power, Pershing Square, RTX, SoFi Technologies, Technip FMC, YETI Holdings, and More",8,YETI Holdings,YETI,Consumer Discretionary,neutral,llm_consensus,neutral
+3a86493c874103f3,US,2026-10-19T21:00:05+00:00,Southern Co. (SO) Stock Slides as Market Rises: Facts to Know Before You Trade,1,Southern Co.,SO,Utilities,negative,llm_consensus,negative
+3c7bbc2fe5e136d6,US,2026-11-12T19:09:56+00:00,Is Linde (LIN) Reasonably Priced Given Its Earnings Strength?,1,Linde,LIN,Materials,neutral,llm_consensus,neutral
+3e663a88bf86b42b,US,2026-10-20T15:43:00+00:00,Southern Company announces quarterly dividend,1,Southern Company,SO,Utilities,positive,llm_consensus,positive
+3ee35933e9dc229e,US,2026-11-18T15:34:37+00:00,The 5 Best Stocks in Berkshire Hathaway’s Portfolio,1,Berkshire Hathaway,BRK.B,Financials,positive,llm_consensus,positive
+3f1a0e5e5d223c5d,US,2026-10-14T19:15:06+00:00,Air Products And Chemicals (APD) Could Be 16% Below Fair Value On LNG Terminal Deal,1,Air Products and Chemicals,APD,Materials,positive,llm_consensus,positive
+46e1a782c7154698,US,2026-11-23T20:16:30+00:00,Apple vs. Broadcom: Comparing Revenue Trends Amid the Artificial Intelligence Boom,1,Apple,AAPL,Information Technology,neutral,llm_consensus,neutral
+46e1a782c7154698,US,2026-11-23T20:16:30+00:00,Apple vs. Broadcom: Comparing Revenue Trends Amid the Artificial Intelligence Boom,2,Broadcom,AVGO,Information Technology,positive,llm_consensus,positive
+475b9d62b7c07061,US,2026-10-22T11:46:39+00:00,Verizon Slides as SpaceX’s $8 Billion Spectrum Deal Clouds Wireless Pricing,1,Verizon,VZ,Communication Services,negative,llm_consensus,negative
+4a1b7222ad7a8bdc,US,2026-11-19T20:17:53+00:00,Starbucks Has Raised Its Dividend 16 Straight Years. These 3 Restaurant Stocks Keep Paying,1,Starbucks,SBUX,Consumer Discretionary,positive,llm_consensus,positive
+4a3a415fc1185c7b,US,2026-10-01T12:00:04+00:00,Here is What to Know Beyond Why SLB Limited (SLB) is a Trending Stock,1,SLB Limited,SLB,Energy,neutral,llm_consensus,neutral
+4a8d968b19fbb936,US,2026-11-12T13:15:00+00:00,"Zacks Industry Outlook Highlights Dow, DuPont de Nemours and Methanex",1,Dow,DOW,Materials,positive,llm_consensus,positive
+4a8d968b19fbb936,US,2026-11-12T13:15:00+00:00,"Zacks Industry Outlook Highlights Dow, DuPont de Nemours and Methanex",2,DuPont de Nemours,DD,Materials,positive,llm_consensus,positive
+4a8d968b19fbb936,US,2026-11-12T13:15:00+00:00,"Zacks Industry Outlook Highlights Dow, DuPont de Nemours and Methanex",3,Methanex,MEOH,Materials,positive,llm_consensus,positive
+4ad142eb3b1a882a,US,2026-10-17T01:26:45+00:00,"What Changed For Cipher Digital Stock, And What Did Not?",1,Cipher Digital,CIFR,Information Technology,neutral,llm_consensus,neutral
+4b3b82a44cdb7f3e,US,2026-10-23T03:34:02+00:00,I've Covered Tesla for Over a Decade. Here's Whether It's a Stock to Buy More Than 21% Below Its Record.,1,Tesla,TSLA,Consumer Discretionary,negative,llm_consensus,negative
+4b7af58f56f6bbe7,US,2026-10-07T22:05:51+00:00,Jim Cramer Makes His Position Clear on Simon Property Group (SPG),1,Simon Property Group,SPG,Real Estate,neutral,llm_consensus,neutral
+4d02303034cf89b2,US,2026-10-22T11:45:00+00:00,Johnson & Johnson Reports First Real-World VARIPULSE Pro Platform Data and 12-Month OMNYPULSE Platform Outcomes for Atrial Fibrillation Treatment at APHRS 2026,1,Johnson & Johnson,JNJ,Health Care,positive,llm_consensus,positive
+4d33105015fd1c56,US,2026-11-06T21:54:31+00:00,Better Dividend Stock: Public Storage vs. Extra Space Storage,1,Public Storage,PSA,Real Estate,neutral,llm_consensus,neutral
+4d33105015fd1c56,US,2026-11-06T21:54:31+00:00,Better Dividend Stock: Public Storage vs. Extra Space Storage,2,Extra Space Storage,EXR,Real Estate,neutral,llm_consensus,neutral
+4dfa10b5fa5063d2,US,2026-10-23T01:30:00+00:00,Visa Partners Singapore Tourism Board to Strengthen Singapore's Global Destination Appeal,1,Visa,V,Financials,neutral,llm_consensus,neutral
+52df0049e2ecb364,US,2026-11-09T22:08:47+00:00,How Investors May Respond To Simon Property Group (SPG) Dividend Hike,1,Simon Property Group,SPG,Real Estate,positive,llm_consensus,positive
+53a8037c70987a70,US,2026-11-22T16:06:03+00:00,Johnson & Johnson (JNJ) Posts Phase 4 STAR Win In Psoriatic Arthritis,1,Johnson & Johnson,JNJ,Health Care,positive,llm_consensus,positive
+562595e1e46ba140,US,2026-11-22T12:35:35+00:00,"George Soros and 8 Other Big Funds Sold Disney Last Quarter, While 13 Bought. Who’s Right?",1,Walt Disney,DIS,Communication Services,neutral,llm_consensus,neutral
+5789f33fd17864d4,US,2026-10-13T21:49:24+00:00,What Needs To Be True To Buy Plug Power Stock?,1,Plug Power,PLUG,Industrials,neutral,llm_consensus,neutral
+57f68cfc8cd415b1,US,2026-09-23T15:00:00+00:00,"Sandisk Joins the S&P 100—Is the Index Flow, or the AI Story, Driving the Stock?",1,Sandisk,SNDK,Information Technology,positive,llm_consensus,positive
+596c513d32b78ba4,US,2026-10-06T14:45:00+00:00,AI Chip Demand Gives Linde a New Growth Catalyst,1,Linde,LIN,Materials,positive,llm_consensus,positive
+596f12b8c29f4234,US,2026-10-22T20:13:49+00:00,"Merck, Moderna Unveil Cancer Vaccine Data — After A Leak Stole Their Thunder",1,Merck,MRK,Health Care,negative,llm_consensus,negative
+596f12b8c29f4234,US,2026-10-22T20:13:49+00:00,"Merck, Moderna Unveil Cancer Vaccine Data — After A Leak Stole Their Thunder",2,Moderna,MRNA,Health Care,negative,llm_consensus,negative
+599e53ae57570de9,US,2026-10-21T21:15:03+00:00,American Tower (AMT) Stock Sinks As Market Gains: Here's Why,1,American Tower,AMT,Real Estate,negative,llm_consensus,negative
+5c7eb61a23299673,US,2026-10-15T15:49:30+00:00,"Equinix outlook upgraded to positive at Fitch on capital discipline, scale",1,Equinix,EQIX,Real Estate,positive,llm_consensus,positive
+5d03ecc3b25f1714,US,2026-11-14T05:11:33+00:00,Profit Return Might Change The Case For Investing In Air Products And Chemicals Stock (APD),1,Air Products and Chemicals,APD,Materials,positive,llm_consensus,positive
+5f2d8a4ccb9582de,US,2026-11-23T11:02:19+00:00,Eli Lilly (LLY) Sees $329.4 Million in Net ETF Selling on Thursday,1,Eli Lilly,LLY,Health Care,negative,llm_consensus,negative
+5f4eb6d01648c1da,US,2026-10-06T20:05:00+00:00,Simon® Announces Date For Its Third Quarter 2026 Earnings Release And Conference Call,1,Simon Property Group,SPG,Real Estate,neutral,llm_consensus,neutral
+60478b4f97a39700,US,2026-10-16T11:50:00+00:00,"The Zacks Analyst Blog Highlights FreeportMcMoRan, Franco-Nevada, Lundin Mining, OR Royalties and Wheaton Precious Metals",1,Freeport-McMoRan,FCX,Materials,positive,llm_consensus,positive
+60478b4f97a39700,US,2026-10-16T11:50:00+00:00,"The Zacks Analyst Blog Highlights FreeportMcMoRan, Franco-Nevada, Lundin Mining, OR Royalties and Wheaton Precious Metals",2,Franco-Nevada,FNV,Materials,positive,llm_consensus,positive
+60478b4f97a39700,US,2026-10-16T11:50:00+00:00,"The Zacks Analyst Blog Highlights FreeportMcMoRan, Franco-Nevada, Lundin Mining, OR Royalties and Wheaton Precious Metals",3,OR Royalties,OR,Materials,positive,llm_consensus,positive
+60478b4f97a39700,US,2026-10-16T11:50:00+00:00,"The Zacks Analyst Blog Highlights FreeportMcMoRan, Franco-Nevada, Lundin Mining, OR Royalties and Wheaton Precious Metals",4,Wheaton Precious Metals,WPM,Materials,positive,llm_consensus,positive
+60a6a68c3ca3a712,US,2026-11-23T21:25:00+00:00,ASML Stock’s Sell-Off Looks Excessive Against Its Growth Outlook,1,ASML Holding,ASML,Information Technology,positive,llm_consensus,positive
+6284bb976b45da55,US,2026-11-21T17:58:39+00:00,UnitedHealth Is Suing the Government Over Medicare Advantage Star Ratings,1,UnitedHealth Group,UNH,Health Care,neutral,llm_consensus,neutral
+63328079018bcb02,US,2026-11-10T12:18:00+00:00,Here's Why You Should Hold DOW Stock in Your Portfolio for Now,1,Dow Inc,DOW,Materials,positive,llm_consensus,positive
+64765c5abebfdc5d,US,2026-11-17T15:23:20+00:00,Mondelez’s Dividend Has Grown 10.1% a Year Since 2020. Social Security’s 2027 COLA Is 3.6%,1,Mondelez International,MDLZ,Consumer Staples,positive,llm_consensus,positive
+65197ec0f4de8bc3,US,2026-11-22T12:07:04+00:00,"JPMorgan, American Express and Travelers Are Raising Dividends for Retirees",1,JPMorgan Chase,JPM,Financials,positive,llm_consensus,positive
+65197ec0f4de8bc3,US,2026-11-22T12:07:04+00:00,"JPMorgan, American Express and Travelers Are Raising Dividends for Retirees",2,American Express,AXP,Financials,positive,llm_consensus,positive
+65197ec0f4de8bc3,US,2026-11-22T12:07:04+00:00,"JPMorgan, American Express and Travelers Are Raising Dividends for Retirees",3,Travelers,TRV,Financials,positive,llm_consensus,positive
+6590f13c66ad8623,US,2026-11-16T13:38:00+00:00,"Beat the Market the Zacks Way: Vera Bradley, Herc, Visa in Focus",1,Vera Bradley,VRA,Consumer Discretionary,neutral,llm_consensus,neutral
+6590f13c66ad8623,US,2026-11-16T13:38:00+00:00,"Beat the Market the Zacks Way: Vera Bradley, Herc, Visa in Focus",2,Herc Holdings,HRI,Industrials,neutral,llm_consensus,neutral
+6590f13c66ad8623,US,2026-11-16T13:38:00+00:00,"Beat the Market the Zacks Way: Vera Bradley, Herc, Visa in Focus",3,Visa,V,Financials,neutral,llm_consensus,neutral
+65f7ba97deb1050d,US,2026-11-23T19:28:58+00:00,Bill Ackman Likes Netflix Under $60. Michael Burry Is Waiting for the High $30s. Who’s Right?,1,Netflix,NFLX,Communication Services,positive,llm_consensus,positive
+68cb823414431de6,US,2026-11-23T21:33:15+00:00,Meta’s AI Chief Warns “Superintelligence Is Arriving.” Lawmakers Are Now Quoting Him to Push a Ban,1,Meta Platforms,META,Communication Services,negative,llm_consensus,negative
+6b4eb52e6caff0a6,US,2026-11-03T21:05:00+00:00,Public Storage Declares Fourth Quarter 2026 Dividends,1,Public Storage,PSA,Real Estate,positive,llm_consensus,positive
+6d8cae1d077d044e,US,2026-10-13T12:40:05+00:00,Is American Financial Group (AFG) Outperforming Other Finance Stocks This Year?,1,American Financial Group,AFG,Financials,neutral,llm_consensus,neutral
+70c2e817e18b9bf1,US,2026-10-23T03:12:31+00:00,"Dow Jones Futures: Moderna Crashes, Meta Fuels AI Meltdown, But Warren Buffett Market Thriving",1,Moderna,MRNA,Health Care,negative,llm_consensus,negative
+70c2e817e18b9bf1,US,2026-10-23T03:12:31+00:00,"Dow Jones Futures: Moderna Crashes, Meta Fuels AI Meltdown, But Warren Buffett Market Thriving",2,Meta Platforms,META,Communication Services,negative,llm_consensus,negative
+70d442d9b17b104e,US,2026-10-12T23:03:09+00:00,How Much Could You Lose In Plug Power Stock?,1,Plug Power,PLUG,Industrials,negative,llm_consensus,negative
+71f27cd7b0e7faf8,US,2026-11-24T02:35:41+00:00,"Jensen Huang’s Return As Nvidia CEO Sparks AI Stock Rally, But Congressional Probes Loom – And Analysts See Risks Ahead",1,NVIDIA,NVDA,Information Technology,positive,llm_consensus,positive
+73036b8fff978dfd,US,2026-10-22T04:30:30+00:00,Amkor Technology (AMKR) Stock Gets Fair Value Trim As Analysts Split On AI Demand,1,Amkor Technology,AMKR,Information Technology,neutral,llm_consensus,neutral
+73399231ffa74ae9,US,2026-11-11T13:28:22+00:00,Why You Should Think About Bloom Energy Differently Now,1,Bloom Energy,BE,Industrials,positive,llm_consensus,positive
+74015d1cb33dbed1,US,2026-10-14T15:01:00+00:00,General Mills Q1 Beat Masks Earnings Pressure While Guidance Holds,1,General Mills,GIS,Consumer Staples,negative,llm_consensus,negative
+7669f29a5e381300,US,2026-11-05T17:20:02+00:00,SLB: 3 Key Takeaways for Long-Term Investors,1,SLB,SLB,Energy,neutral,llm_consensus,neutral
+784660ab857bcb64,US,2026-10-12T17:21:00+00:00,"ComEd, Richardson Electronics, Ltd. Announce Expansion and Plans to Install Illinois’ Largest Commercial Battery Energy Storage System",1,Richardson Electronics,RELL,Information Technology,positive,llm_consensus,positive
+7863eee01c285f11,US,2026-11-20T20:01:37+00:00,Greg Abel Nearly Doubled Berkshire’s Lennar Stake and Added a $689 Million IPO Position,1,Berkshire Hathaway,BRK.B,Financials,positive,llm_consensus,positive
+7863eee01c285f11,US,2026-11-20T20:01:37+00:00,Greg Abel Nearly Doubled Berkshire’s Lennar Stake and Added a $689 Million IPO Position,2,Lennar,LEN,Consumer Discretionary,positive,llm_consensus,positive
+78e081fee6818e1b,US,2026-11-09T21:15:00+00:00,"Dow, X-energy Proposed SMR Project Receives Historic Construction Permit for Nuclear-Powered Industrial Site",1,Dow Inc,DOW,Materials,positive,llm_consensus,positive
+7953bc38eebfd1fa,US,2026-11-22T21:20:02+00:00,Procter & Gamble Has Raised Its Dividend 70 Straight Years. Here's Why I'd Buy Before 2027.,1,Procter & Gamble,PG,Consumer Staples,positive,llm_consensus,positive
+7a3848a2e6d95ab2,US,2026-10-12T13:15:02+00:00,This Options Strategy Could Extract a 100% Payout from Exelon (EXC) Stock,1,Exelon,EXC,Utilities,neutral,llm_consensus,neutral
+7a8213e38b8dce2f,US,2026-10-29T12:40:02+00:00,Is American Tower (AMT) Stock Outpacing Its Finance Peers This Year?,1,American Tower,AMT,Real Estate,neutral,llm_consensus,neutral
+7c44062f84e3ec7f,US,2026-10-15T21:17:10+00:00,Is Bloom Energy Stock Priced Right Against Its Peers?,1,Bloom Energy,BE,Industrials,neutral,llm_consensus,neutral
+7c5d19a3ad52ef42,US,2026-10-22T18:19:21+00:00,What Does The Market Want From Lowe's Stock?,1,Lowe's,LOW,Consumer Discretionary,neutral,llm_consensus,neutral
+7d1c179fd50c5900,US,2026-10-22T14:33:00+00:00,"Global Aircraft Wheels Market Size, Share, Trends, and Strategic Forecast, 2026-2031 Featuring Analysis of Key Players Safran, Collins Aerospace, Honeywell, and Parker Hannifin",1,Honeywell,HON,Industrials,neutral,llm_consensus,neutral
+7d1c179fd50c5900,US,2026-10-22T14:33:00+00:00,"Global Aircraft Wheels Market Size, Share, Trends, and Strategic Forecast, 2026-2031 Featuring Analysis of Key Players Safran, Collins Aerospace, Honeywell, and Parker Hannifin",2,Parker Hannifin,PH,Industrials,neutral,llm_consensus,neutral
+7d20457f431a1237,US,2026-11-03T11:03:22+00:00,ETFs Are Net Sellers of SLB (SLB) on Oct. 30,1,SLB,SLB,Energy,neutral,llm_consensus,neutral
+7dd9b600be863714,US,2026-10-19T15:57:43+00:00,Kraft Heinz vs. Mondelez: Which Dividend Stock Pays You More in 10 Years?,1,Kraft Heinz,KHC,Consumer Staples,neutral,llm_consensus,neutral
+7dd9b600be863714,US,2026-10-19T15:57:43+00:00,Kraft Heinz vs. Mondelez: Which Dividend Stock Pays You More in 10 Years?,2,Mondelez International,MDLZ,Consumer Staples,neutral,llm_consensus,neutral
+7e55228f25ab2769,US,2026-11-20T11:00:36+00:00,28 ETFs Add to Dominion Energy (D) on Nov. 18,1,Dominion Energy,D,Utilities,neutral,llm_consensus,neutral
+7f0cb79bbad65b1a,US,2026-10-21T20:45:04+00:00,AbbVie (ABBV) Stock Declines While Market Improves: Some Information for Investors,1,AbbVie,ABBV,Health Care,negative,llm_consensus,negative
+8220f8ab7a6178ed,US,2026-11-24T08:00:11+00:00,"Trump, Nvidia and power: could we be nearing the end of tech’s Gilded Age?",1,Nvidia,NVDA,Information Technology,neutral,llm_consensus,neutral
+83f121b0931b59c6,US,2026-10-21T17:31:25+00:00,"Johnson & Johnson (JNJ) Drugs Lift Guidance, but Is 23 Times Earnings Fair?",1,Johnson & Johnson,JNJ,Health Care,positive,llm_consensus,positive
+8541d5b7ba938b68,US,2026-11-24T07:24:04+00:00,"BA, NOC, LMT, KTOS Stocks Draw Bullish Call From Mizuho: Analyst Calls The Group ‘Underappreciated’ Defense Plays",1,Boeing,BA,Industrials,positive,llm_consensus,positive
+8541d5b7ba938b68,US,2026-11-24T07:24:04+00:00,"BA, NOC, LMT, KTOS Stocks Draw Bullish Call From Mizuho: Analyst Calls The Group ‘Underappreciated’ Defense Plays",2,Northrop Grumman,NOC,Industrials,positive,llm_consensus,positive
+8541d5b7ba938b68,US,2026-11-24T07:24:04+00:00,"BA, NOC, LMT, KTOS Stocks Draw Bullish Call From Mizuho: Analyst Calls The Group ‘Underappreciated’ Defense Plays",3,Lockheed Martin,LMT,Industrials,positive,llm_consensus,positive
+8541d5b7ba938b68,US,2026-11-24T07:24:04+00:00,"BA, NOC, LMT, KTOS Stocks Draw Bullish Call From Mizuho: Analyst Calls The Group ‘Underappreciated’ Defense Plays",4,Kratos Defense & Security Solutions,KTOS,Industrials,positive,llm_consensus,positive
+8541d5b7ba938b68,US,2026-11-24T07:24:04+00:00,"BA, NOC, LMT, KTOS Stocks Draw Bullish Call From Mizuho: Analyst Calls The Group ‘Underappreciated’ Defense Plays",5,Mizuho Financial Group,MFG,Financials,neutral,llm_consensus,neutral
+8562b9c208f2eebf,US,2026-11-20T17:12:28+00:00,"American Electric Power Company (AEP) Seeks PJM Role, Is The Stock Fully Valued?",1,American Electric Power Company,AEP,Utilities,neutral,llm_consensus,neutral
+89641f51f7d53916,US,2026-11-03T16:50:41+00:00,Self-Storage REITs Post Q3 Gains as Extra Space NOI Rises 4.6%,1,Extra Space Storage,EXR,Real Estate,positive,llm_consensus,positive
+89e617aee7673859,US,2026-10-22T12:16:08+00:00,Is Johnson & Johnson Stock Ready For A MedTech Stall?,1,Johnson & Johnson,JNJ,Health Care,negative,llm_consensus,negative
+8cad927a1392f671,US,2026-10-07T22:05:48+00:00,SLB’s Move Beyond Oil Fields Has Jim Cramer’s Attention,1,SLB,SLB,Energy,positive,llm_consensus,positive
+8d2344e4fd9ac9da,US,2026-11-13T12:16:54+00:00,Exelon (EXC) Study Warns Northern Illinois Could Face Nearly Double Severe Rainfall,1,Exelon,EXC,Utilities,negative,llm_consensus,negative
+9015e8c7991209ef,US,2026-11-21T10:15:40+00:00,Merck Sinks 9.5% in a Week as It Scraps a Blood Cancer Drug and Healthcare Sells Off. Time to Buy?,1,Merck,MRK,Health Care,negative,llm_consensus,negative
+90379a89f1dbc2a7,US,2026-10-08T12:04:00+00:00,SLB Awarded Digital Drilling Contract by TotalEnergies,1,SLB,SLB,Energy,positive,llm_consensus,positive
+90379a89f1dbc2a7,US,2026-10-08T12:04:00+00:00,SLB Awarded Digital Drilling Contract by TotalEnergies,2,TotalEnergies,TTE,Energy,neutral,llm_consensus,neutral
+90c1789bcaabc259,US,2026-10-23T00:20:50+00:00,Molson Coors (TAP) Stock Gets Fair Value Trim As Analysts Cut Targets,1,Molson Coors,TAP,Consumer Staples,negative,llm_consensus,negative
+91a5c87b466f3f8e,US,2026-11-23T11:00:35+00:00,J&J’s Tremfya meets endpoints in Phase IV axial PsA trial,1,Johnson & Johnson,JNJ,Health Care,positive,llm_consensus,positive
+9513e9ff6cd470f5,US,2026-11-24T01:30:07+00:00,"'He's Not Quite a God': Palmer Luckey Opens Up About Facebook Firing, Explains Why He'd Still Make a Deal With Mark Zuckerberg",1,Meta Platforms,META,Communication Services,neutral,llm_consensus,neutral
+96c7ebef577e776c,US,2026-11-20T21:45:02+00:00,Wells Fargo (WFC) Stock Moves -2.88%: What You Should Know,1,Wells Fargo,WFC,Financials,negative,llm_consensus,negative
+9734936ea1714ecf,US,2026-11-23T17:30:59+00:00,DigitalOcean (DOCN) Stock Is Up 17.8% Today Without Company News,1,DigitalOcean,DOCN,Information Technology,positive,llm_consensus,positive
+97b90a25e2afe345,US,2026-11-13T14:11:41+00:00,Is Dow (DOW) Still Below Fair Value Or Is Its Recovery Already Priced In?,1,Dow,DOW,Materials,neutral,llm_consensus,neutral
+98be6643c5d06f11,US,2026-11-04T12:17:38+00:00,Wireless Data Demand Is Surging. Why Did Crown Castle Cut Its Dividend 32%?,1,Crown Castle,CCI,Real Estate,negative,llm_consensus,negative
+98dbbc13f8e217eb,US,2026-10-16T16:35:00+00:00,AST SpaceMobile Is Down 67%—Could SpaceX's Mobile Push Deepen the Selloff?,1,AST SpaceMobile,ASTS,Communication Services,negative,llm_consensus,negative
+994f6ab794fb02c9,US,2026-10-20T21:19:28+00:00,Is Current Price Of Robinhood Stock A Strong Support?,1,Robinhood,HOOD,Financials,neutral,llm_consensus,neutral
+9cf957e673bb706e,US,2026-11-09T14:20:32+00:00,Simon Property: 3 Key Takeaways for Long-Term Investors,1,Simon Property Group,SPG,Real Estate,neutral,llm_consensus,neutral
+9e7b81555e1eba66,US,2026-10-08T04:02:24+00:00,Public Storage (PSA) vs. Extra Space (EXR): Which Self-Storage REIT Is the Better Buy?,1,Public Storage,PSA,Real Estate,neutral,llm_consensus,neutral
+9e7b81555e1eba66,US,2026-10-08T04:02:24+00:00,Public Storage (PSA) vs. Extra Space (EXR): Which Self-Storage REIT Is the Better Buy?,2,Extra Space Storage,EXR,Real Estate,neutral,llm_consensus,neutral
+9ec8e476f71263b8,US,2026-11-05T12:49:00+00:00,SLB OneSubsea Awarded Contract for Lyra Field Development Offshore Norway,1,SLB,SLB,Energy,positive,llm_consensus,positive
+9f7d2b96946b1783,US,2026-11-17T11:16:48+00:00,Mondelez's Multi-Million Portfolio Shift: Unloads French Bakery and Cereal Bars Business,1,Mondelez,MDLZ,Consumer Staples,neutral,llm_consensus,neutral
+9f7f0ca14fa31eb8,US,2026-11-10T15:04:00+00:00,"Barite - Global Strategic Business Report: Capitalize on the $2 Billion 2032 Shift as Halliburton, SLB, Ashapura, and SCR-Sibelco Reshape Global Supply and Demand",1,Halliburton,HAL,Energy,positive,llm_consensus,positive
+9f7f0ca14fa31eb8,US,2026-11-10T15:04:00+00:00,"Barite - Global Strategic Business Report: Capitalize on the $2 Billion 2032 Shift as Halliburton, SLB, Ashapura, and SCR-Sibelco Reshape Global Supply and Demand",2,SLB,SLB,Energy,positive,llm_consensus,positive
+9fb0c6b33e01c7fd,US,2026-11-20T17:15:00+00:00,Is Boeing Stock Priced Right Against Its Peers?,1,Boeing,BA,Industrials,neutral,llm_consensus,neutral
+a15035d41792ee8e,US,2026-11-20T11:05:01+00:00,State Street Industrial Select Sector SPDR (XLI) Adds GE and RTX on Wednesday,1,GE Aerospace,GE,Industrials,neutral,llm_consensus,neutral
+a15035d41792ee8e,US,2026-11-20T11:05:01+00:00,State Street Industrial Select Sector SPDR (XLI) Adds GE and RTX on Wednesday,2,RTX,RTX,Industrials,neutral,llm_consensus,neutral
+a15d971bc59f708d,US,2026-10-09T16:15:21+00:00,McDonalds Stock And 2 Other Great Dividend Stocks,1,McDonald's,MCD,Consumer Discretionary,positive,llm_consensus,positive
+a26652e24fce448c,US,2026-11-21T13:00:00+00:00,The CEO of Telefónica Knows He’s on the Front Lines of Europe’s Scramble for Autonomy,1,Telefónica,TEF,Communication Services,neutral,llm_consensus,neutral
+a39a5096ca1068d3,US,2026-11-23T12:43:20+00:00,What could tighter financial conditions mean for the Fed? Goldman weighs in.,1,Goldman Sachs,GS,Financials,neutral,llm_consensus,neutral
+a74eb12f41b45acf,US,2026-10-22T11:35:00+00:00,Own Starbucks by Nov. 13 to Qualify for Its Nov. 27 Dividend. Here's How Many Shares You'd Need for $500 in Yearly Dividends.,1,Starbucks,SBUX,Consumer Discretionary,neutral,llm_consensus,neutral
+a89282e06a1dae65,US,2026-10-23T00:18:35+00:00,"Moderna stock’s 17% slump was a ‘sell the news’ event, analyst says",1,Moderna,MRNA,Health Care,negative,llm_consensus,negative
+a8de44251cdf7611,US,2026-11-21T23:53:02+00:00,"Realty Income Pays Dividends Every Month. Here's What You Can Expect $10,000 Invested to Pay Monthly in 2027.",1,Realty Income,O,Real Estate,neutral,llm_consensus,neutral
+abcee407be43cf37,US,2026-11-18T15:16:56+00:00,AEP vs. Ameren: Which Dividend Stock Pays You More in 10 Years?,1,American Electric Power,AEP,Utilities,neutral,llm_consensus,neutral
+abcee407be43cf37,US,2026-11-18T15:16:56+00:00,AEP vs. Ameren: Which Dividend Stock Pays You More in 10 Years?,2,Ameren,AEE,Utilities,neutral,llm_consensus,neutral
+ac029ab389c5ac35,US,2026-11-24T03:03:00+00:00,"He correctly said the S&P 500 would fall to 7100; Now, Morgan Stanley's Mike Wilson has another gutsy forecast",1,Morgan Stanley,MS,Financials,neutral,llm_consensus,neutral
+ac1bfc822f20e1f3,US,2026-11-16T14:19:00+00:00,Gerdau's Q3 Profitability Jumps as North American Pricing Strengthens,1,Gerdau,GGB,Materials,positive,llm_consensus,positive
+ac846300bdf37517,US,2026-11-24T00:25:13+00:00,Is Amazon's Profit Riskier Than It Looks?,1,Amazon.com,AMZN,Consumer Discretionary,negative,llm_consensus,negative
+addc9ee650df549a,US,2026-10-22T17:07:00+00:00,Verizon customers face monthly fee for new iPhone feature,1,Verizon,VZ,Communication Services,negative,llm_consensus,negative
+ae11bb8515e4dac5,US,2026-11-20T10:10:59+00:00,Starbucks Is Up 16% Since September as Holiday Merch Becomes “a Cultural Phenomenon”,1,Starbucks,SBUX,Consumer Discretionary,positive,llm_consensus,positive
+af56f504aa555044,US,2026-11-22T12:35:02+00:00,Is Netflix a Buy in November? The Bull and Bear Cases.,1,Netflix,NFLX,Communication Services,neutral,llm_consensus,neutral
+af7d837b2cb531cb,US,2026-11-14T08:10:13+00:00,Air Products (APD) Stock May Be 13% Undervalued Despite Raised 2027 Outlook,1,Air Products and Chemicals,APD,Materials,positive,llm_consensus,positive
+afbdb2aaaddadd95,US,2026-10-21T15:22:54+00:00,"SpaceX Q3 Results, Compute Buildout Strengthen AI Growth Case, Morgan Stanley Says",1,Morgan Stanley,MS,Financials,neutral,llm_consensus,neutral
+b21306f4a93752b8,US,2026-10-22T22:11:49+00:00,Oracle (ORCL) Stock Looks Cheap As Shares Fell 55%,1,Oracle,ORCL,Information Technology,positive,llm_consensus,positive
+b3c2fcbcf540d585,US,2026-11-19T12:08:04+00:00,Will Buyers Defend Constellation Energy Stock At $263?,1,Constellation Energy,CEG,Utilities,negative,llm_consensus,negative
+b3fb70a0f74d1302,US,2026-11-16T20:55:05+00:00,Could Occidental Petroleum Be The Value Stock For Your Portfolio?,1,Occidental Petroleum,OXY,Energy,neutral,llm_consensus,neutral
+b3fdcaa6c89fab19,US,2026-11-22T15:21:02+00:00,"DoorDash Just Dropped 11% in a Week. Is It Time to Sell, or Load Up?",1,DoorDash,DASH,Consumer Discretionary,negative,llm_consensus,negative
+b75b64a3f0b74cce,US,2026-11-20T19:14:27+00:00,Why Is Wells Fargo (WFC) Losing A $1.3 Billion Team While Bitcoin ETF Holdings Grow?,1,Wells Fargo,WFC,Financials,negative,llm_consensus,negative
+b7995873aeb4c584,US,2026-11-17T06:33:33+00:00,Amazon Sold $5 Billion of Data Centers at a “7% Cap Rate.” That’s a Big Problem for Digital Realty and Equinix,1,Amazon,AMZN,Consumer Discretionary,neutral,llm_consensus,neutral
+b7995873aeb4c584,US,2026-11-17T06:33:33+00:00,Amazon Sold $5 Billion of Data Centers at a “7% Cap Rate.” That’s a Big Problem for Digital Realty and Equinix,2,Digital Realty,DLR,Real Estate,negative,llm_consensus,negative
+b7995873aeb4c584,US,2026-11-17T06:33:33+00:00,Amazon Sold $5 Billion of Data Centers at a “7% Cap Rate.” That’s a Big Problem for Digital Realty and Equinix,3,Equinix,EQIX,Real Estate,negative,llm_consensus,negative
+bbaac74f4affb592,US,2026-11-13T15:42:19+00:00,Amazon Joins Goldman Sachs’ Conviction List Alongside 4 Other Stock Picks,1,Amazon,AMZN,Consumer Discretionary,positive,llm_consensus,positive
+bbaac74f4affb592,US,2026-11-13T15:42:19+00:00,Amazon Joins Goldman Sachs’ Conviction List Alongside 4 Other Stock Picks,2,Goldman Sachs,GS,Financials,positive,llm_consensus,positive
+bc7359159748fac8,US,2026-11-17T14:13:41+00:00,Is Steel Dynamics Stock Cheap At 17 Times Earnings?,1,Steel Dynamics,STLD,Materials,neutral,llm_consensus,neutral
+bcff90d32f0906c0,US,2026-11-22T13:05:02+00:00,Disney Just Hit a 52-Week High. 3 Reasons It Still Has Room to Run.,1,Walt Disney,DIS,Communication Services,positive,llm_consensus,positive
+bd414e944906875d,US,2026-10-15T15:46:00+00:00,Rio Tinto Reports 2% Y/Y Increase in Q3 Iron Ore Shipments,1,Rio Tinto,RIO,Materials,positive,llm_consensus,positive
+c00346fe66eefc6b,US,2026-10-22T12:15:40+00:00,McDonald’s vs. Yum! Brands: Which Fast Food Dividend Has More Room to Grow?,1,McDonald's,MCD,Consumer Discretionary,neutral,llm_consensus,neutral
+c00346fe66eefc6b,US,2026-10-22T12:15:40+00:00,McDonald’s vs. Yum! Brands: Which Fast Food Dividend Has More Room to Grow?,2,Yum! Brands,YUM,Consumer Discretionary,neutral,llm_consensus,neutral
+c06328fed9f5aef6,US,2026-10-23T03:07:00+00:00,Google’s AI chip could become a $75 billion business,1,Alphabet (Google),GOOGL,Communication Services,positive,llm_consensus,positive
+c08517bbc041855f,US,2026-11-13T22:16:32+00:00,"When It Comes To Oreos, Santa's Not Messing Around",1,Mondelez International,MDLZ,Consumer Staples,neutral,llm_consensus,neutral
+c0c7afe0ed2adabf,US,2026-10-23T03:14:23+00:00,Is Walmart (WMT) Getting Too Expensive on Earnings?,1,Walmart,WMT,Consumer Staples,negative,llm_consensus,negative
+c142b8000c5755d6,US,2026-11-17T14:13:41+00:00,Could PepsiCo Be The Value Stock For Your Portfolio?,1,PepsiCo,PEP,Consumer Staples,neutral,llm_consensus,neutral
+c5942510a2c7b177,US,2026-11-02T02:58:00+00:00,American Tower: 3 Key Takeaways for Long-Term Investors,1,American Tower,AMT,Real Estate,neutral,llm_consensus,neutral
+c76289c74b920823,US,2026-11-24T01:13:25+00:00,Bloom Energy Stock What Changed in AI Data Center Demand,1,Bloom Energy,BE,Industrials,positive,llm_consensus,positive
+c771c76295058988,US,2026-11-23T23:33:25+00:00,"S&P 500, Nasdaq End Best Session Since April Last Year On Optimism Led By Jensen Huang’s Reinstatement — NVDA, NASA, TTWO, AMZN In Focus",1,NVIDIA,NVDA,Information Technology,positive,llm_consensus,positive
+c771c76295058988,US,2026-11-23T23:33:25+00:00,"S&P 500, Nasdaq End Best Session Since April Last Year On Optimism Led By Jensen Huang’s Reinstatement — NVDA, NASA, TTWO, AMZN In Focus",2,Take-Two Interactive,TTWO,Communication Services,neutral,llm_consensus,neutral
+c771c76295058988,US,2026-11-23T23:33:25+00:00,"S&P 500, Nasdaq End Best Session Since April Last Year On Optimism Led By Jensen Huang’s Reinstatement — NVDA, NASA, TTWO, AMZN In Focus",3,Amazon.com,AMZN,Consumer Discretionary,positive,llm_consensus,positive
+ca2a4e7c7544bc88,US,2026-11-21T13:30:02+00:00,"AbbVie (ABBV) Stock Just Got a 5.2% Dividend Increase. Here's How Many Shares You Need to Generate $1,000 a Year.",1,AbbVie,ABBV,Health Care,positive,llm_consensus,positive
+cad0f19592014fca,US,2026-10-14T22:10:40+00:00,Exelon (EXC) Battery Storage Push Puts Fair Value Back In Focus,1,Exelon,EXC,Utilities,positive,llm_consensus,positive
+cec01efc222d6531,US,2026-11-21T06:32:47+00:00,Has Buying The Dips In Vistra Stock Paid Off?,1,Vistra,VST,Utilities,neutral,llm_consensus,neutral
+cff56aa95d556c88,US,2026-10-22T17:15:57+00:00,PepsiCo (PEP) Extends Its Global Beverage Partnership Through 2036,1,PepsiCo,PEP,Consumer Staples,positive,llm_consensus,positive
+d0a2bee7426bcfdf,US,2026-11-22T21:33:00+00:00,Michael Burry's Netflix warning puts investors in a $39 dilemma,1,Netflix,NFLX,Communication Services,negative,llm_consensus,negative
+d0bf8c7ad3b438f9,US,2026-10-16T21:00:07+00:00,Dominion Energy (D) Ascends While Market Falls: Some Facts to Note,1,Dominion Energy,D,Utilities,positive,llm_consensus,positive
+d3a64127ab3e358e,US,2026-11-24T06:23:39+00:00,"SpaceX, Tesla directors negotiate potential $3.5 trillion merger, FT reports",1,Tesla,TSLA,Consumer Discretionary,neutral,llm_consensus,neutral
+d4a37becd9ed381a,US,2026-10-08T15:23:27+00:00,What Did Bloom Energy Stock Investors Miss Before The Run?,1,Bloom Energy,BE,Industrials,positive,llm_consensus,positive
+d5544fba7234e86c,US,2026-11-14T04:23:07+00:00,Why Mondelez Stock Stands Out As Rates Stay Higher For Longer,1,Mondelez International,MDLZ,Consumer Staples,negative,llm_consensus,negative
+d5e51c6e0a99dd64,US,2026-10-15T16:52:37+00:00,Mondelez International’s 3.4% Yield: How Safe is the Payout?,1,Mondelez International,MDLZ,Consumer Staples,neutral,llm_consensus,neutral
+d6b06414ef91b16d,US,2026-11-16T22:56:37+00:00,Here Is What Most Retail Investors Miss About Bloom Energy Stock,1,Bloom Energy,BE,Industrials,neutral,llm_consensus,neutral
+d7900b3d62733e16,US,2026-10-09T20:16:00+00:00,AST SpaceMobile Stock Is Down on SpaceX News—and It Shouldn’t Be,1,AST SpaceMobile,ASTS,Communication Services,negative,llm_consensus,negative
+d9304b14a43693ac,US,2026-11-18T18:47:00+00:00,Wells Fargo resets its S&P 500 price target for 2027,1,Wells Fargo,WFC,Financials,neutral,llm_consensus,neutral
+dba28b71d0167859,US,2026-11-07T14:10:06+00:00,SLB (SLB) Could Be 20% Below Fair Value After New Contract Wins,1,SLB,SLB,Energy,positive,llm_consensus,positive
+dd878fc12ff06f4c,US,2026-10-20T17:15:46+00:00,How Bad Would Shrinking Store Sales Be For Lowe's Stock?,1,Lowe's,LOW,Consumer Discretionary,negative,llm_consensus,negative
+e035d2497fedff7d,US,2026-11-16T14:04:27+00:00,Better Dividend Stock for Retirees: AT&T vs. Air Products and Chemicals,1,AT&T,T,Communication Services,neutral,llm_consensus,neutral
+e035d2497fedff7d,US,2026-11-16T14:04:27+00:00,Better Dividend Stock for Retirees: AT&T vs. Air Products and Chemicals,2,Air Products and Chemicals,APD,Materials,neutral,llm_consensus,neutral
+e1419e78e29db76c,US,2026-11-23T17:13:27+00:00,What Do Pfizer (PFE) Investors Need To Know About The New Patent Lawsuits?,1,Pfizer,PFE,Health Care,negative,llm_consensus,negative
+e2cf33e562b2b457,US,2026-11-12T15:59:51+00:00,Is Constellation Energy Stock Increasing Your Market Risk?,1,Constellation Energy,CEG,Utilities,negative,llm_consensus,negative
+e33706e0988f1372,US,2026-11-18T03:13:25+00:00,Here Are the Current Berkshire Hathaway Stock Holdings,1,Berkshire Hathaway,BRK.B,Financials,neutral,llm_consensus,neutral
+e444422c0750660d,US,2026-10-15T15:10:01+00:00,Will Occidental (OXY) Beat Estimates Again in Its Next Earnings Report?,1,Occidental,OXY,Energy,neutral,llm_consensus,neutral
+e7005b88fcde118f,US,2026-10-21T12:25:00+00:00,Moderna's Respiratory Portfolio Expands: Can It Reduce COVID Reliance?,1,Moderna,MRNA,Health Care,positive,llm_consensus,positive
+e918feafeb960423,US,2026-11-03T11:05:02+00:00,"First Trust WCM Intl Equity ETF (WCMI) Adds Transocean, Viking on Oct. 30",1,Transocean,RIG,Energy,neutral,llm_consensus,neutral
+e918feafeb960423,US,2026-11-03T11:05:02+00:00,"First Trust WCM Intl Equity ETF (WCMI) Adds Transocean, Viking on Oct. 30",2,Viking Holdings,VIK,Consumer Discretionary,neutral,llm_consensus,neutral
+e992130f8377f7ba,US,2026-10-15T21:11:17+00:00,What Does Edison International Offer That Eversource Does Not?,1,Edison International,EIX,Utilities,neutral,llm_consensus,neutral
+e992130f8377f7ba,US,2026-10-15T21:11:17+00:00,What Does Edison International Offer That Eversource Does Not?,2,Eversource Energy,ES,Utilities,neutral,llm_consensus,neutral
+e9bf431e0d9a07d1,US,2026-10-27T22:04:35+00:00,Public Storage Q3 Earnings Call Highlights,1,Public Storage,PSA,Real Estate,neutral,llm_consensus,neutral
+ec3f35947824f399,US,2026-11-07T05:19:09+00:00,American Tower Stock And 2 AI Power Plays Worth Watching,1,American Tower,AMT,Real Estate,positive,llm_consensus,positive
+ef985d1596ebeb5d,US,2026-11-18T10:43:00+00:00,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",1,AstraZeneca,AZN,Health Care,positive,llm_consensus,positive
+ef985d1596ebeb5d,US,2026-11-18T10:43:00+00:00,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",2,Linde,LIN,Materials,positive,llm_consensus,positive
+ef985d1596ebeb5d,US,2026-11-18T10:43:00+00:00,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",3,Eaton,ETN,Industrials,positive,llm_consensus,positive
+ef985d1596ebeb5d,US,2026-11-18T10:43:00+00:00,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",4,Franklin Resources,BEN,Financials,positive,llm_consensus,positive
+ef985d1596ebeb5d,US,2026-11-18T10:43:00+00:00,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",5,BV Financial,BVFL,Financials,positive,llm_consensus,positive
+f050b4b60bed22b5,US,2026-10-01T12:07:00+00:00,SLB OneSubsea Secures Rovuma Basin Subsea Production Systems Deal,1,SLB,SLB,Energy,positive,llm_consensus,positive
+f3b33aa2547d502f,US,2026-10-14T23:21:11+00:00,Exelon (EXC) Stock May Be Below Fair Value Despite Battery Storage Plans,1,Exelon,EXC,Utilities,positive,llm_consensus,positive
+f3d344394459ec31,US,2026-10-22T21:17:00+00:00,BofA stays ahead of the curve on GE Vernova as AI power demand surges,1,Bank of America,BAC,Financials,positive,llm_consensus,positive
+f3d344394459ec31,US,2026-10-22T21:17:00+00:00,BofA stays ahead of the curve on GE Vernova as AI power demand surges,2,GE Vernova,GEV,Industrials,positive,llm_consensus,positive
+f5924b2f6e490900,US,2026-10-22T14:17:27+00:00,Home Depot (HD) Earnings Revisions Bring Its Valuation Story Back Into Focus,1,Home Depot,HD,Consumer Discretionary,neutral,llm_consensus,neutral
+f5d1df567c090102,US,2026-11-12T18:06:08+00:00,"Which Gives You More Of A Profit Rebound, Mondelez Or Hershey?",1,Mondelez International,MDLZ,Consumer Staples,negative,llm_consensus,negative
+f5d1df567c090102,US,2026-11-12T18:06:08+00:00,"Which Gives You More Of A Profit Rebound, Mondelez Or Hershey?",2,Hershey,HSY,Consumer Staples,positive,llm_consensus,positive
+f610e7dc2c38a7d4,US,2026-10-22T20:45:04+00:00,Walmart (WMT) Advances While Market Declines: Some Information for Investors,1,Walmart,WMT,Consumer Staples,neutral,llm_consensus,neutral
+f741a0d395a3df4c,US,2026-10-23T04:27:14+00:00,Earnings Report Might Change The Case For Investing In SLB Stock (SLB),1,SLB,SLB,Energy,neutral,llm_consensus,neutral
+f8c0e5500c6326fe,US,2026-11-22T19:05:02+00:00,Goldman Traders See Entry Point in US Stocks But Warn of Risks,1,Goldman Sachs,GS,Financials,neutral,llm_consensus,neutral
+fa624239481cb09c,US,2026-10-23T00:20:00+00:00,What Higher Interest Rates Mean for Dividend Stocks Like AbbVie and Pfizer,1,AbbVie,ABBV,Health Care,neutral,llm_consensus,neutral
+fa624239481cb09c,US,2026-10-23T00:20:00+00:00,What Higher Interest Rates Mean for Dividend Stocks Like AbbVie and Pfizer,2,Pfizer,PFE,Health Care,neutral,llm_consensus,neutral
+fad04f872277255b,US,2026-11-24T07:58:31+00:00,Jim Cramer Calls Nvidia’s Quarter “Fabulous” but Says Buy Anthropic Instead. I’ll Take the Other Side,1,Nvidia,NVDA,Information Technology,positive,llm_consensus,positive
+fb6893be981532e1,US,2026-11-22T09:09:09+00:00,Procter & Gamble (PG) Stock Sees Modest Fair Value Lift After Investor Day Updates,1,Procter & Gamble,PG,Consumer Staples,neutral,llm_consensus,neutral
+fd0cc838da8f0f40,US,2026-10-14T16:42:47+00:00,Baker Hughes (BKR) vs. SLB and HAL: Can IET Growth and LNG Demand Drive a Stronger Earnings Cycle?,1,Baker Hughes,BKR,Energy,positive,llm_consensus,positive
+fd0cc838da8f0f40,US,2026-10-14T16:42:47+00:00,Baker Hughes (BKR) vs. SLB and HAL: Can IET Growth and LNG Demand Drive a Stronger Earnings Cycle?,2,SLB,SLB,Energy,neutral,llm_consensus,neutral
+fd0cc838da8f0f40,US,2026-10-14T16:42:47+00:00,Baker Hughes (BKR) vs. SLB and HAL: Can IET Growth and LNG Demand Drive a Stronger Earnings Cycle?,3,Halliburton,HAL,Energy,neutral,llm_consensus,neutral
+feafa32d730bef87,US,2026-11-24T00:29:38+00:00,Is Lockheed Martin Stock Ready For A Delayed Jet Contract?,1,Lockheed Martin,LMT,Industrials,neutral,llm_consensus,neutral
+ff5614cd29041795,US,2026-10-19T11:35:00+00:00,Can SLB Stock Extend Its Winning Streak With Strong Q3 Earnings?,1,SLB,SLB,Energy,positive,llm_consensus,positive
+ffbdc526da7f7c3e,US,2026-10-19T12:15:03+00:00,Gear Up for Dow Inc. (DOW) Q3 Earnings: Wall Street Estimates for Key Metrics,1,Dow Inc.,DOW,Materials,neutral,llm_consensus,neutral

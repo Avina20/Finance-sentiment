@@ -1,0 +1,437 @@
+dataset,market,text,company,true_label,pred,model
+sentfin,IN,Pre-market: Nifty seen opening flat; Economic Survey eyed,Nifty,neutral,negative,finbert
+sentfin,IN,Bond yields little changed; buyback news to support,Bond,neutral,positive,finbert
+sentfin,IN,Nifty to test 6900 levels; top five trading strategies,Nifty,neutral,positive,finbert
+sentfin,IN,Pre-market: Nifty seen opening flat; mat retest 8100 levels,Nifty,neutral,negative,finbert
+sentfin,IN,"Pre-market: Nifty seen opening flat; may reclaim 7,800 levels",Nifty,neutral,negative,finbert
+sentfin,IN,Ketan Mehta eyes $10 mn from PE players for Maya,Maya,neutral,positive,finbert
+sentfin,IN,"Sensex likely to hit 31,000 by December 2015, says Citigroup",Sensex,neutral,positive,finbert
+sentfin,IN,"Sensex likely to hit 31,000 by December 2015, says Citigroup",Citigroup,neutral,positive,finbert
+sentfin,IN,"War clouds over Crimea: Sensex ends below 21K, gold glitters",gold,positive,neutral,finbert
+sentfin,IN,"War clouds over Crimea: Sensex ends below 21K, gold glitters",Sensex,negative,neutral,finbert
+sentfin,IN,"Asia shares steady, investors look to next phase of Greek deal",Asia shares,neutral,positive,finbert
+sentfin,IN,Markets will move sideways before next upside starts:  Ashwani Gujral,Markets,negative,neutral,finbert
+sentfin,IN,"Relief temporary for DLF, analysts advise investors to avoid long bets",DLF,neutral,positive,finbert
+sentfin,IN,SC dismisses Sebi's plea for insider trading charges against Samir Arora,Sebi,neutral,negative,finbert
+sentfin,IN,ZEE Entertainment Q2 PAT at Rs 243 crore; in-line with estimates,ZEE Entertainment,neutral,positive,finbert
+sentfin,IN,Sun Pharmas stocks surge after merger with Taro,Taro,neutral,positive,finbert
+sentfin,IN,Subex rises on order win from Idea Cellular,Idea Cellular,neutral,positive,finbert
+sentfin,IN,Rice procurement crosses 20o lakh tonne,Rice,positive,neutral,finbert
+sentfin,IN,Macquarie puts 'outperform' on Mahindra & Mahindra,Macquarie,neutral,positive,finbert
+sentfin,IN,Heidelberg is an interesting stock: Deepak Mohoni,Heidelberg,positive,neutral,finbert
+sentfin,IN,Dalmia Bharat up on deal talks,Dalmia Bharat,positive,neutral,finbert
+sentfin,IN,Ambuja Cements a good bet: Deepak Mohoni,Ambuja Cements,positive,neutral,finbert
+sentfin,IN,Deutsche Bank and Diageo outperform weaker European stock markets,Deutsche Bank,positive,negative,finbert
+sentfin,IN,Deutsche Bank and Diageo outperform weaker European stock markets,Diageo,positive,negative,finbert
+sentfin,IN,Gold firm near 3-week high on China rate cut,Gold,neutral,positive,finbert
+sentfin,IN,Insurance companies raise holdings in equities as markets correct,Insurance companies,neutral,positive,finbert
+sentfin,IN,Sensex@record high: How to play the market from here,Sensex,positive,neutral,finbert
+sentfin,IN,"Uco Bank still has the momentum: Deepak Mohoni, trendwatchindia.com",Uco Bank,positive,neutral,finbert
+sentfin,IN,APL Apollo Tubes hits record high; HDFC MF buys shares,HDFC,neutral,positive,finbert
+sentfin,IN,Strides Arcolab shares gain 9% on merger with Shasun Pharma,Shasun Pharma,neutral,positive,finbert
+sentfin,IN,"Uptrend still on in Indiabulls Finance: Kunal Saraogi, Technical Analyst",Indiabulls Finance,positive,neutral,finbert
+sentfin,IN,Ashwani Gujral's top picks: Good time to look at beaten-down mid-caps,mid-caps,neutral,positive,finbert
+sentfin,IN,"Bhushan Steel could be a bigger reward giver: Deepak Mohoni, trendwatchindia.com",Bhushan Steel,positive,neutral,finbert
+sentfin,IN,"Gold snaps 4-day falling trend on low level buying, global cues",Gold,neutral,negative,finbert
+sentfin,IN,"Pick M&M at a target price of Rs 1,470: Pankaj Pandey",M&M,positive,neutral,finbert
+sentfin,IN,7370 mark could be the next support level for Nifty: Mitesh Thacker,Nifty,positive,neutral,finbert
+sentfin,IN,"Construction players to get impetus from Budget 2015: Vinay Khattar, Edelweiss Financial",Construction players,positive,neutral,finbert
+sentfin,IN,"Have strong overweight position on auto ancillaries: BP Singh, Pramerica Mutual Fund",auto ancillaries,positive,neutral,finbert
+sentfin,IN,Premium valuation for TCS justified among large cap IT stocks: Dipan Mehta,TCS,positive,neutral,finbert
+sentfin,IN,UB Group to hike stake in MCFL; to buy shares from Zuari,MCFL,positive,neutral,finbert
+sentfin,IN,"Jet, SpiceJet shares Soars on Etihad Deal as brokers turned bullish on aviation",Etihad,neutral,positive,finbert
+sentfin,IN,"Rajan pulls off a surprise, cuts repo rate by 50 basis points, stocks rally",stocks,positive,neutral,finbert
+sentfin,IN,"Citi maintains Sensex December-end target of 32,200, expects 24% upside for index by June '16",Citi,neutral,positive,finbert
+sentfin,IN,"TD Power to bag strong profits in the next 3 years: Girish Pai, Nirmal Bang Institutional Equities",Nirmal Bang Institutional Equities,neutral,positive,finbert
+sentfin,IN,Sell Kingfisher Airlines and United Spirits: Ashwani Gujral,Kingfisher Airlines,negative,neutral,finbert
+sentfin,IN,Sell Kingfisher Airlines and United Spirits: Ashwani Gujral,United Spirits,negative,neutral,finbert
+sentfin,IN,Bearish on Infosys: Gaurav Mehta,Infosys,negative,neutral,finbert
+sentfin,IN,Deutsche Bank downgrades Indian equities to neutral,Deutsche Bank,neutral,negative,finbert
+sentfin,IN,Gold demand halves despite fall in prices,Gold,negative,positive,finbert
+sentfin,IN,Marico looks bullish but don't buy it: Sandeep Wagle,Marico,negative,neutral,finbert
+sentfin,IN,OMC stocks are not very fundamental call: UTI AMC,OMC stocks,negative,neutral,finbert
+sentfin,IN,Panacea Biotec Q2 net loss at Rs 56 crore,Panacea Biotec,neutral,negative,finbert
+sentfin,IN,Tecpro Systems ties up with Pneuplan Oy; stock down,Pneuplan Oy,neutral,negative,finbert
+sentfin,IN,Delta Corp can get down to 40 levels: Ashwani Gujral,Delta Corp,negative,neutral,finbert
+sentfin,IN,Do not prefer United Spirits at current levels: Avinnash Gorakssakar,United Spirits,negative,neutral,finbert
+sentfin,IN,"Easy ride over for shipping companies, global slowdown a drag",shipping companies,negative,positive,finbert
+sentfin,IN,Gontermann-Peipers (India) posts Rs 5.65 crore net loss in Q1,Gontermann-Peipers,neutral,negative,finbert
+sentfin,IN,IT stocks fall as much as 5% on strong rupee,rupee,positive,negative,finbert
+sentfin,IN,JP Associates' Q2 profit nearly halved at Rs 68 crore,JP Associates,negative,positive,finbert
+sentfin,IN,Private banks rally may stall as FII stake nears limit,Private banks,positive,negative,finbert
+sentfin,IN,SAIL to speed up coal acquisition plan abroad; stock down,SAIL,negative,neutral,finbert
+sentfin,IN,SPARC net loss widens to Rs 9.40 crore in Q4,SPARC,negative,positive,finbert
+sentfin,IN,"Worried about Infosys' stability of margins: Saurabh Mukherjea, Ambit Capital",Infosys,negative,neutral,finbert
+sentfin,IN,Go short in metal stocks that are in green: Ashwani Gujral,metal stocks,negative,neutral,finbert
+sentfin,IN,Sell Bharti Airtel with a target of Rs 315: Prakash Gaba,Bharti Airtel,negative,neutral,finbert
+sentfin,IN,"Target for Indiabulls is 225, stop loss around 145-150: Kunal Bothra",Indiabulls,negative,neutral,finbert
+sentfin,IN,"Eicher Motors a case of over-expectation, stock doesn't look cheap: Kunj Bansal",Eicher Motors,negative,neutral,finbert
+sentfin,IN,"Macro headwinds are against the auto stocks: Vikas Khemani, Edelweiss Securities Ltd",auto stocks,negative,neutral,finbert
+sentfin,IN,Short sell Reliance Capital in case of a sell off: Deepak Mohoni,Reliance Capital,negative,neutral,finbert
+sentfin,IN,"If global markets fall, 5300 on Nifty would be difficult: Deepak Mohoni, trendwatchindia.com",Nifty,negative,neutral,finbert
+sentfin,IN,Sahara chief Subrata Roy should be punished for contempt: SEBI to Supreme Court,SEBI,neutral,negative,finbert
+sentfin,IN,"Sinking Chinese stock market: How exposed are you, how did the bubble begin",Chinese stock market,negative,neutral,finbert
+sentfin,IN,Strict import curbs drop gold demand by 13.5% in 2014: World Gold Council,World Gold Council,neutral,negative,finbert
+sentfin,IN,"Swiss franc hits three week low versus euro, talk of SNB intervention swirls",euro,neutral,negative,finbert
+sentfin,IN,"Real Estate Bill just a temporary sentiment booster, says Mehraboon Irani on realty stocks",realty stocks,negative,positive,finbert
+sentfin,IN,Blue-chips lead from front on board rejigs,Blue-chips,positive,neutral,finbert
+sentfin,IN,"Corporation Bank, Bank of Maharashtra, Karnataka Bank great options in mid-sized banking stocks: Avinnash Gorakssakar",Corporation Bank,positive,neutral,finbert
+sentfin,IN,"Corporation Bank, Bank of Maharashtra, Karnataka Bank great options in mid-sized banking stocks: Avinnash Gorakssakar",Bank of Maharashtra,positive,neutral,finbert
+sentfin,IN,"Corporation Bank, Bank of Maharashtra, Karnataka Bank great options in mid-sized banking stocks: Avinnash Gorakssakar",Karnataka Bank,positive,neutral,finbert
+sentfin,IN,"Betting on South Indian Bank, MMTC, Oberoi Realty and Bombay Burmah: G Chokkalingam",South Indian Bank,positive,neutral,finbert
+sentfin,IN,"Betting on South Indian Bank, MMTC, Oberoi Realty and Bombay Burmah: G Chokkalingam",MMTC,positive,neutral,finbert
+sentfin,IN,"Betting on South Indian Bank, MMTC, Oberoi Realty and Bombay Burmah: G Chokkalingam",Oberoi Realty,positive,neutral,finbert
+sentfin,IN,"Betting on South Indian Bank, MMTC, Oberoi Realty and Bombay Burmah: G Chokkalingam",Bombay Burmah,positive,neutral,finbert
+sentfin,IN,"Positive on oil and gas stocks: Sadanand Shetty, Taurus Asset Management Company",oil and gas stocks,positive,neutral,finbert
+sentfin,IN,"Spicejet, Jet Airways rally over 7% each as OMCs slash ATF prices",Spicejet,positive,negative,finbert
+sentfin,IN,"Spicejet, Jet Airways rally over 7% each as OMCs slash ATF prices",Jet Airways,positive,negative,finbert
+sentfin,IN,UBS initiates coverage on Bharat Forge and Motherson Sumi with a 'buy',UBS,neutral,positive,finbert
+sentfin,IN,"Unitech, DLF, HDIL bottomed out, 5-7% upside from is visible: Sandeep Wagle",Unitech,positive,neutral,finbert
+sentfin,IN,"Unitech, DLF, HDIL bottomed out, 5-7% upside from is visible: Sandeep Wagle",DLF,positive,neutral,finbert
+sentfin,IN,"Unitech, DLF, HDIL bottomed out, 5-7% upside from is visible: Sandeep Wagle",HDIL,positive,neutral,finbert
+sentfin,IN,"Two-wheeler stocks available at compelling valuations, prefer Hero MotoCorp: Harendra Kumar",Hero MotoCorp,positive,neutral,finbert
+sentfin,IN,"Two-wheeler stocks available at compelling valuations, prefer Hero MotoCorp: Harendra Kumar",Two-wheeler stocks,negative,neutral,finbert
+sentfin,IN,CERC order slightly negative for NTPC and Power Grid: CLSA,CLSA,neutral,negative,finbert
+sentfin,IN,"Seoul shares poised to gain for 3rd day, won eases",won,negative,positive,finbert
+sentfin,IN,"Sensex in red, Nifty below 7,850; top 20 trading ideas",Sensex,negative,neutral,finbert
+sentfin,IN,"Sensex in red, Nifty below 7,850; top 20 trading ideas",Nifty,negative,neutral,finbert
+sentfin,IN,"Sensex in red; technology, auto and realty lead the fall",Sensex,negative,neutral,finbert
+sentfin,IN,"Sensex in red; technology, auto and realty lead the fall",technology,negative,neutral,finbert
+sentfin,IN,"Sensex in red; technology, auto and realty lead the fall",auto,negative,neutral,finbert
+sentfin,IN,"Sensex in red; technology, auto and realty lead the fall",realty,negative,neutral,finbert
+sentfin,IN,"Tech leads Nasdaq, S&P 500; Disney sparks media selloff",Tech,positive,neutral,finbert
+sentfin,IN,"HCC, Nagarjuna Constructions look robust: Anand Tandon, Brics Securities",HCC,positive,neutral,finbert
+sentfin,IN,"HCC, Nagarjuna Constructions look robust: Anand Tandon, Brics Securities",Nagarjuna Constructions,positive,neutral,finbert
+sentfin,IN,"Asian shares sag, dollar steadies",Asian shares,negative,positive,finbert
+sentfin,IN,"Asian shares sag, dollar steadies",dollar,neutral,positive,finbert
+sentfin,IN,Rupee-dollar may move within 44.70-45.20 band,Rupee,neutral,positive,finbert
+sentfin,IN,Rupee-dollar may move within 44.70-45.20 band,dollar,neutral,positive,finbert
+sentfin,IN,Downside risk to NIIT looks limited,NIIT,neutral,negative,finbert
+sentfin,IN,JSW Steel promoter hikes stake in company,JSW Steel,neutral,negative,finbert
+sentfin,IN,TCS shares end flat after Mitsubishi deal,TCS,neutral,negative,finbert
+sentfin,IN,TCS shares end flat after Mitsubishi deal,Mitsubishi,neutral,negative,finbert
+sentfin,IN,Pre-market: Nifty seen opening flat; may retest 8350,Nifty,neutral,negative,finbert
+sentfin,IN,Race hots up for U K Sinha's successor,Race,neutral,positive,finbert
+sentfin,IN,Achhe Din' ahead as quarterly results reflect market optimism,market,positive,neutral,finbert
+sentfin,IN,Nikkei steady as China data arrives in-line with expectations,Nikkei,neutral,positive,finbert
+sentfin,IN,The fundamental road ahead: Markets seen rangebound in December,Markets,neutral,negative,finbert
+sentfin,IN,Adani Group to hit global bond mkt with $1.5-bn issue,Adani Group,neutral,positive,finbert
+sentfin,IN,2014: A year for midcaps - Do you have a strategy?,midcaps,positive,neutral,finbert
+sentfin,IN,"Markets overbought, hence there could be momentum loss: Mitesh Thacker, miteshthacker.com",miteshthacker.com,neutral,negative,finbert
+sentfin,IN,"Markets overbought, hence there could be momentum loss: Mitesh Thacker, miteshthacker.com",Markets,neutral,negative,finbert
+sentfin,IN,Grey IPO market shows signs of revival with Sensex scaling new peaks,Sensex,neutral,positive,finbert
+sentfin,IN,Multiple positives already priced in: Moderate your expectations from markets in 2015,markets,neutral,positive,finbert
+sentfin,IN,Castorseed futures recover on short covering,Castorseed,positive,negative,finbert
+sentfin,IN,Defence stocks: Investors go on the offensive,Defence stocks,positive,neutral,finbert
+sentfin,IN,Dish TV's prospects looking bright: Sandip Sabharwal,Dish TV,positive,neutral,finbert
+sentfin,IN,Recommend Lupin in pharmaceutical space: G Chokkalingam,Lupin,positive,neutral,finbert
+sentfin,IN,Select edible oils up on retailers demand,Select edible oils,positive,neutral,finbert
+sentfin,IN,Very bullish on NBFC space: Sudip Bandyopadhyay,NBFC,positive,neutral,finbert
+sentfin,IN,"Auto, pharma top wealth creators in 4 years",Auto,positive,neutral,finbert
+sentfin,IN,"Auto, pharma top wealth creators in 4 years",pharma,positive,neutral,finbert
+sentfin,IN,Bharat Forge seems a safe bet: Deepak Mohoni,Bharat Forge,positive,neutral,finbert
+sentfin,IN,Emkay raises TCS target price to Rs 1075,Emkay,neutral,positive,finbert
+sentfin,IN,Petronet LNG is a good pick: Rajesh Jain,Petronet LNG,positive,neutral,finbert
+sentfin,IN,Raghuram Rajan's 'rate-cut' talk cheer markets; Sensex rallies,Sensex,positive,neutral,finbert
+sentfin,IN,Raghuram Rajan's 'rate-cut' talk cheer markets; Sensex rallies,markets,positive,neutral,finbert
+sentfin,IN,SKS Microfinance seen struggling short-term; stock up 9%,SKS Microfinance,positive,negative,finbert
+sentfin,IN,Very bullish about current market scenario: Taher Badshah,market,positive,neutral,finbert
+sentfin,IN,Gold's safe-haven gains from Greece fizzle on robust dollar,Gold,positive,negative,finbert
+sentfin,IN,Gold's safe-haven gains from Greece fizzle on robust dollar,dollar,positive,negative,finbert
+sentfin,IN,Kitex Garments surges as Motilal Oswal sees 50% upside,Motilal Oswal,neutral,positive,finbert
+sentfin,IN,Patni Computers zooms 8 pc on stake sale buzz,Patni Computers,positive,neutral,finbert
+sentfin,IN,SCI to operate GAILs nine LNG ships; stock rallies,SCI,positive,neutral,finbert
+sentfin,IN,Shalimar paints has good headroom for growth: Prakash Diwan,Shalimar paints,positive,neutral,finbert
+sentfin,IN,Aurobindo Pharma can be bought for long term: Ashwani Gujral,Aurobindo Pharma,positive,neutral,finbert
+sentfin,IN,"MTNL raises Rs 3,768.97 crore through bonds this fiscal: Government",MTNL,positive,neutral,finbert
+sentfin,IN,Shoppers Stop may raise upto Rs 350-cr through QIP route,Shoppers Stop,positive,neutral,finbert
+sentfin,IN,USFDA reports no observations in Granules India plant; stock surges,Granules India,positive,negative,finbert
+sentfin,IN,Bharti Infratel hits 52-week high on tower deal with Reliance Jio,Reliance Jio,neutral,positive,finbert
+sentfin,IN,Kalindee Rail promoters plan to hike stake to avoid take over,Kalindee Rail,positive,neutral,finbert
+sentfin,IN,"Nomura Holdings Inc: Sensex to touch 30,310 points by August 2015",Sensex,positive,neutral,finbert
+sentfin,IN,"Q1 numbers, crude oulook, midcap rally lifting tyre stocks: Harendra Kumar",tyre stocks,positive,neutral,finbert
+sentfin,IN,Samsung shares could gain as much as 50 per cent: Barron's,Barron's,neutral,positive,finbert
+sentfin,IN,SAT upholds Sebi order on 9 entities in Rich Universe case,Rich Universe,negative,neutral,finbert
+sentfin,IN,Talbros Auto top bet from auto componenet space: P Phani Sekhar,Talbros Auto,positive,neutral,finbert
+sentfin,IN,Beaten-down brokers revive business as stock markets rally on new government optimism,stock markets,positive,negative,finbert
+sentfin,IN,CMC is a good mid-cap IT stock for the portfolio: Deepak Mohoni,CMC,positive,neutral,finbert
+sentfin,IN,Expect Maruti stocks to hold up with upcoming product launches: Pramod Gubbi,Maruti,positive,neutral,finbert
+sentfin,IN,Goldman Sachs: The S&P 500 will hit another all-time high before year-end,Goldman Sachs,neutral,positive,finbert
+sentfin,IN,"Have high expectations from the real estate sector: Rajesh Jain, Market Strategist",real estate sector,positive,neutral,finbert
+sentfin,IN,Money is flowing to early cyclical plays like capital good: Prashasta Seth,capital good,positive,neutral,finbert
+sentfin,IN,"TTK Prestige has been a big performing stock: CK Narayan, Sharyans Resources",TTK Prestige,positive,neutral,finbert
+sentfin,IN,"Some upside still left in Vijaya Bank: Devang Mehta, Anand Rathi Financial Services",Vijaya Bank,positive,neutral,finbert
+sentfin,IN,Deccan Gold Mines gets Sebi's nod to raise Rs 44 crore through rights issue,Sebi,neutral,positive,finbert
+sentfin,IN,"There is a lot of positivity in the Nifty: Sandeep Wagle, APTART Technical Advisory Services",Nifty,positive,neutral,finbert
+sentfin,IN,Metals and mining companies will now have to operate more efficiently to generate profits: Pramod Gubbi,Metals,positive,neutral,finbert
+sentfin,IN,Metals and mining companies will now have to operate more efficiently to generate profits: Pramod Gubbi,mining companies,positive,neutral,finbert
+sentfin,IN,"Month on month sales numbers of auto sector have improved: Gaurang Shah, Geojit BNP Paribas Financial Services",Geojit BNP Paribas Financial Services,neutral,positive,finbert
+sentfin,IN,Trade steel stocks today: Deepak Mohoni,steel stocks,negative,neutral,finbert
+sentfin,IN,NTPC shares slip as Barclays downgrades,Barclays,neutral,negative,finbert
+sentfin,IN,"Underweight on commodities: Vijai Mantri, Pramerica MF",commodities,negative,neutral,finbert
+sentfin,IN,"Brent steady under $109, set for second weekly loss",B,negative,positive,finbert
+sentfin,IN,Stay away from Infosys at current levels: Pramod Gubbi,Infosys,negative,neutral,finbert
+sentfin,IN,Citigroup downgrades Maruti Suzuki to 'neutral' from 'buy' citing valuations,Citigroup,neutral,negative,finbert
+sentfin,IN,Fortis Healthcare to transfer land assets to REIT; stock down,REIT,neutral,negative,finbert
+sentfin,IN,Mahindra & Mahindra Financial's prospects don't look promising: Mayuresh Joshi,Mahindra & Mahindra Financial,negative,neutral,finbert
+sentfin,IN,SSTL net loss widens to Rs 391 cr in Q1,SSTL,negative,positive,finbert
+sentfin,IN,Stay out of Hindustan Copper at the moment: Ashit Suri,Hindustan Copper,negative,neutral,finbert
+sentfin,IN,Sterling edges down on dovish BoE comments; eyes on Fed,BoE,neutral,negative,finbert
+sentfin,IN,U.S. billionaire Wilbur Ross cashes out Bank of Ireland stake,Bank of Ireland,negative,neutral,finbert
+sentfin,IN,Sell Adani Power with a target of Rs 44: Prakash Gaba,Adani Power,negative,neutral,finbert
+sentfin,IN,Sell DLF Ltd with target price of Rs 158: Sandeep Wagle,DLF Ltd,negative,neutral,finbert
+sentfin,IN,Sell ICICI Bank with a target of Rs 1390: Sandeep Wagle,ICICI Bank,negative,neutral,finbert
+sentfin,IN,Wipro can slide down to levels closer to 555: Prakash Gaba,Wipro,negative,neutral,finbert
+sentfin,IN,Volatility of earnings stream is lower in large cap IT: Prateek Agarwal,large cap IT,negative,neutral,finbert
+sentfin,IN,"Cement consumption unlikely to increase in near term: Prateek Agarwal, ASK Investment Managers",Cement,negative,neutral,finbert
+sentfin,IN,Organic growth for TechM unlikely to pick up in next 2-3 quarters: Sabharwal,TechM,negative,positive,finbert
+sentfin,IN,"Outlook for most defence stocks not sunny: G Chokkalingam, Equinomics Research & Advisory",defence stocks,negative,neutral,finbert
+sentfin,IN,Paper stocks like BILT do not make very exciting tradable bets: Vijay Bhambwani,BILT,negative,neutral,finbert
+sentfin,IN,Sell Motherson Sumi Systems Ltd with a target of Rs 400: Prakash Gaba,Motherson Sumi Systems,negative,neutral,finbert
+sentfin,IN,"Lack of substantial increase in the rural income is impacting M&M: Sandeep J Shah, Sampriti Capital",M&M,negative,neutral,finbert
+sentfin,IN,South Korean shares slide to 3-week low on China growth worries; won up,won,positive,negative,finbert
+sentfin,IN,"GMR Infra, GVK Power & Infra and IVRCL expected to report losses",GMR Infra,negative,neutral,finbert
+sentfin,IN,"GMR Infra, GVK Power & Infra and IVRCL expected to report losses",GVK Power & Infra,negative,neutral,finbert
+sentfin,IN,"GMR Infra, GVK Power & Infra and IVRCL expected to report losses",IVRCL,negative,neutral,finbert
+sentfin,IN,"ONGC, GAIL our top bets in OMCs: Tirthankar Patnaik, Religare Capital Markets",ONGC,positive,neutral,finbert
+sentfin,IN,"ONGC, GAIL our top bets in OMCs: Tirthankar Patnaik, Religare Capital Markets",GAIL,positive,neutral,finbert
+sentfin,IN,"Not positive on metal pack including Hindalco: Pankaj Pandey, HoR, ICICIdirect.com",metal pack,negative,neutral,finbert
+sentfin,IN,"Not positive on metal pack including Hindalco: Pankaj Pandey, HoR, ICICIdirect.com",Hindalco,negative,neutral,finbert
+sentfin,IN,"Auto, realty, bank stocks trading mixed ahead of RBI policy meet",Auto,neutral,negative,finbert
+sentfin,IN,"Auto, realty, bank stocks trading mixed ahead of RBI policy meet",realty,neutral,negative,finbert
+sentfin,IN,"Auto, realty, bank stocks trading mixed ahead of RBI policy meet",bank stocks,neutral,negative,finbert
+sentfin,IN,"Nifty, Sensex end at record closing high; metals, capital goods lead",Nifty,positive,neutral,finbert
+sentfin,IN,"Nifty, Sensex end at record closing high; metals, capital goods lead",Sensex,positive,neutral,finbert
+sentfin,IN,"Nifty, Sensex end at record closing high; metals, capital goods lead",metals,positive,neutral,finbert
+sentfin,IN,"Nifty, Sensex end at record closing high; metals, capital goods lead",capital goods,positive,neutral,finbert
+sentfin,IN,Sensex shines brighter than gold; returns over 600% in 14 years,gold,neutral,positive,finbert
+sentfin,IN,Wall Street ends near flat; Dow hits record for fourth day,Dow,positive,negative,finbert
+sentfin,IN,Wall Street ends near flat; Dow hits record for fourth day,Wall Street,neutral,negative,finbert
+sentfin,IN,"ABB, BHEL better than L&T at the moment: Deepak Mohoni",L&T,neutral,positive,finbert
+sentfin,IN,"Asia stocks muted as jobs data awaited, Greece risk rises",Asia stocks,neutral,negative,finbert
+sentfin,IN,"S&P, Markit finalists for $1 billion-plus Barclays index unit: Sources",S&P,positive,neutral,finbert
+sentfin,IN,"S&P, Markit finalists for $1 billion-plus Barclays index unit: Sources",Markit,positive,neutral,finbert
+sentfin,IN,European stock slip at open; London FTSE down 0.21%,European stock,positive,negative,finbert
+sentfin,IN,European stock slip at open; London FTSE down 0.21%,London FTSE,positive,negative,finbert
+sentfin,IN,Reduce overdependence on IT and pharma stocks: Dhiraj Sachdev,IT,negative,neutral,finbert
+sentfin,IN,Reduce overdependence on IT and pharma stocks: Dhiraj Sachdev,pharma stocks,negative,neutral,finbert
+sentfin,IN,"SEB reforms positive for PNB, Canara Bank: Deutsche Bank",SEB,neutral,positive,finbert
+sentfin,IN,"SEB reforms positive for PNB, Canara Bank: Deutsche Bank",Deutsche Bank,neutral,positive,finbert
+sentfin,IN,Russian rouble down over 1 per cent versus dollar,dollar,neutral,negative,finbert
+sentfin,IN,"Vedanta, Hindalco to exit Sensex on December 21",Vedanta,negative,neutral,finbert
+sentfin,IN,"Vedanta, Hindalco to exit Sensex on December 21",Hindalco,negative,neutral,finbert
+sentfin,IN,Prefer auto and pharmaceutical stocks: Taher Badshah,auto,positive,neutral,finbert
+sentfin,IN,Prefer auto and pharmaceutical stocks: Taher Badshah,pharmaceutical stocks,positive,neutral,finbert
+phrasebank,US,STOCK EXCHANGE ANNOUNCEMENT 20 July 2006 1 ( 1 ) BASWARE SHARE SUBSCRIPTIONS WITH WARRANTS AND INCREASE IN SHARE CAPITAL A total of 119 850 shares have been subscribed with BasWare Warrant Program .,,neutral,positive,finbert
+phrasebank,US,Finnish Talvivaara Mining Co HEL : TLV1V said Thursday it had picked BofA Merrill Lynch and JPMorgan NYSE : JPM as joint bookrunners of its planned issue of convertible notes worth up to EUR250m USD332m .,,neutral,positive,finbert
+phrasebank,US,"The broad-based WIG index ended Thursday 's session 0.1 pct up at 65,003.34 pts , while the blue-chip WIG20 was 1.13 down at 3,687.15 pts .",,neutral,negative,finbert
+phrasebank,US,Unit costs for flight operations fell by 6.4 percent .,,positive,negative,finbert
+phrasebank,US,The loss for the third quarter of 2007 was EUR 0.3 mn smaller than the loss of the second quarter of 2007 .,,positive,negative,finbert
+phrasebank,US,11 August 2010 - Finnish measuring equipment maker Vaisala Oyj HEL : VAIAS said today that its net loss widened to EUR4 .8 m in the first half of 2010 from EUR2 .3 m in the corresponding period a year earlier .,,negative,positive,finbert
+phrasebank,US,"Finnish power supply solutions and systems provider Efore Oyj said its net loss widened to 3.2 mln euro $ 4.2 mln for the first quarter of fiscal 2006-2007 ending October 31 , 2007 from 900,000 euro $ 1.2 mln for the same period of fiscal 2005-06 .",,negative,positive,finbert
+phrasebank,US,"ADP News - Apr 22 , 2009 - Finnish business information systems developer Solteq Oyj HEL : STQ1V said today its net loss widened to EUR 189,000 USD 245,000 for the first quarter of 2009 from EUR 10,000 for the same peri",,negative,positive,finbert
+phrasebank,US,"However , the broker gave an `` outperform '' recommendation on the stock .",,positive,negative,finbert
+phrasebank,US,"It is necessary to strengthen the company 's operations , however .",,neutral,positive,finbert
+phrasebank,US,"According to Finnair Technical Services , the measure is above all due to the employment situation .",,neutral,positive,finbert
+phrasebank,US,The EUR 0.7 million non-recurring expenses have been recorded for the third quarter .,,neutral,negative,finbert
+phrasebank,US,"`` The industry is coming to an interesting fork in the road as both handset manufacturers and wireless carriers attempt to serve as the portal for Web-based service to your wireless handset , '' he wrote .",,neutral,positive,finbert
+phrasebank,US,"F-Secure , a developer of security solutions as a service through Internet Service Providers and mobile operators , announced results from its annual Online Wellbeing Survey .",,neutral,positive,finbert
+phrasebank,US,"Fortum needs a clear signal of commitment from the Government that the permit is available before the company will start the next round , Kuula says .",,neutral,positive,finbert
+phrasebank,US,"At the end of the review period , Nordic Aluminium 's order book stood at EUR 8.77 mn compared to EUR 7.04 in 2005 .",,positive,negative,finbert
+phrasebank,US,Return on investment was 16.6 % compared to 15.8 % in 2004 .,,positive,negative,finbert
+phrasebank,US,"Operating loss was EUR 179mn , compared to a loss of EUR 188mn in the second quarter of 2009 .",,positive,negative,finbert
+phrasebank,US,"Pre-tax loss totaled EUR 0.3 mn , compared to a loss of EUR 2.2 mn in the first quarter of 2005 .",,positive,negative,finbert
+phrasebank,US,"Previously , EB delivered a custom solution for LG Electronics and now is making it commercially available for other mobile terminal vendors as well as to wireless operators .",,positive,neutral,finbert
+phrasebank,US,The company reports a loss for the period of EUR 0.4 mn compared to a loss of EUR 1.9 mn in the corresponding period in 2005 .,,positive,negative,finbert
+phrasebank,US,Operating profit totaled EUR 17.7 mn compared to EUR 17.6 mn in the corresponding period in 2007 .,,positive,negative,finbert
+phrasebank,US,Profit for the period was EUR 15.6 mn compared to EUR 14.1 mn in 2007 .,,positive,negative,finbert
+phrasebank,US,Return on equity stood at 18.3 % compared to 15.4 % in the third quarter of 2005 .,,positive,negative,finbert
+phrasebank,US,Neste Shipping is the most likely to remain Finnish as the oil sector and its transports are significant for emergency supply .,,neutral,negative,finbert
+phrasebank,US,"The contract covers turnkey deliveries to all five airports operated by the authority -- John F Kennedy , LaGuardia , Newark , Teterboro and Stewart International .",,neutral,positive,finbert
+phrasebank,US,The measures taken will cause one-time costs during the final part of 2006 .,,neutral,negative,finbert
+phrasebank,US,"The sale of Savcor FACE to Cencorp will result in a profit or loss which can not yet be determined , owing to factors including the valuation of the consideration shares to be received and prevailing exchange rates .",,neutral,negative,finbert
+phrasebank,US,` Nordic infrastructure construction is one of our strategic growth areas .,,neutral,positive,finbert
+phrasebank,US,"3 January 2011 - Scandinavian lenders Sampo Bank ( HEL : SAMAS ) , Pohjola Bank ( HEL : POH1S ) and Svenska Handelsbanken ( STO : SHB A ) have provided a EUR160m ( USD213m ) line of credit to Lemminkainen Oyj ( HEL : LEM1S ) , the Finnish construction firm said on Friday .",,neutral,positive,finbert
+phrasebank,US,Another firm Air Liquide was exempted because it left the market in 1998 .,,neutral,negative,finbert
+phrasebank,US,"Fortum expects its annual capital expenditure in the next four to five years to be within a range of EUR 0.8-1 .2 billion , as earlier announced .",,neutral,positive,finbert
+phrasebank,US,"In a letter to Economic Affairs Minister , the listed Estonian shipping company Tallink asks for the approval to be entitled to a 15 % cut in port fees in 2010 .",,neutral,positive,finbert
+phrasebank,US,"In the fourth quarter of 2006 , OKO Banks expects the operating environment for Banking and Investment Services to remain similar to that in January-September 2006 .",,neutral,positive,finbert
+phrasebank,US,Negotiations with representatives of the personnel regarding the restructuring process have now been ended .,,neutral,negative,finbert
+phrasebank,US,No changes in media activity were seen in October compared with September .,,neutral,negative,finbert
+phrasebank,US,"Sampo Housing Loan Bank , a unit of Finland 's Sampo Bank , has priced its EUR1bn ( USD1 .3 bn ) bond at 99.889 % , Reuters reported .",,neutral,positive,finbert
+phrasebank,US,"The company has decided to stop the operations of Ruukki Construction Division in Latvia and Lithuania , and concentrate the production and logistics in Parnu , Estonia in 2009 .",,neutral,negative,finbert
+phrasebank,US,"The contract also includes installation work in a new multistorey carpark for close on 1,000 vehicles .",,neutral,positive,finbert
+phrasebank,US,"The facility will be used to refinance Citycon 's existing credit facility , the company said .",,neutral,positive,finbert
+phrasebank,US,The group reiterated its forecast that handset manufacturers will sell around 915 mln units this year globally .,,neutral,positive,finbert
+phrasebank,US,The new location is n't the only change Wellmont has in store for its air transport service .,,neutral,positive,finbert
+phrasebank,US,"The repo rate will gradually reach 2 % at the end of 2010 , according to Nordea 's Economic Outlook .",,neutral,positive,finbert
+phrasebank,US,Union and company officials did not return calls yesterday .,,neutral,negative,finbert
+phrasebank,US,`` These developments partly reflect the government 's higher activity in the field of dividend policy . '',,neutral,positive,finbert
+phrasebank,US,"`` We have come out with a decision which is based on our preliminary economic , operational and environmental findings , '' Karvinen said .",,neutral,positive,finbert
+phrasebank,US,Elcoteq expects its net sales for the last quarter of 2010 to be on the level of the third quarter .,,neutral,positive,finbert
+phrasebank,US,"Mr. McDonald started the evening with his own set , featuring hits from his solo career and his Doobie Brothers years and a selection of R&B cover songs that met with mixed results .",,neutral,negative,finbert
+phrasebank,US,"Operating profit of operations in Finland in the period under review totaled EUR 11.3 mn , remaining at the 2005 level .",,neutral,negative,finbert
+phrasebank,US,"Previously , the company expected its 2008 financial performance to remain at the same level as in 2008 .",,neutral,positive,finbert
+phrasebank,US,The solution will be installed in the USA to support the North American operations of the customer .,,neutral,positive,finbert
+phrasebank,US,"Tyrv+ñinen is of the opinion that the airline has been repeating this for some time already , however .",,neutral,negative,finbert
+phrasebank,US,"Return on investment was 5.0 % , compared to a negative 4.1 % in 2009 .",,positive,negative,finbert
+phrasebank,US,"The company reported a profit of 800,000 euro ($ 1.2 mln)on the sale of its Varesvuo Partners sub-group and a loss of 400,000 euro $ 623,000 caused by the sale of its program production subsidiary Oy Filmiteollisuus Fine Ab .",,neutral,negative,finbert
+phrasebank,US,Finnish publishing and printing group Ilkka-Yhtym+ñ will introduced a staff smoking ban as of the beginning of 2007 at the company 's three newspapers .,,neutral,negative,finbert
+phrasebank,US,Finnish Stockmann Group 's mail order unit Hobby Hall has launched a trial marketing campaign in Russia .,,neutral,positive,finbert
+phrasebank,US,Less than ten people will face pension agreements .,,neutral,negative,finbert
+phrasebank,US,The adjustments concern staff in both the Specialty Papers and the Fiber Composites segments .,,neutral,negative,finbert
+phrasebank,US,"The E7 smartphone will be available for Rs35 ,000 per handset across India , '' Nokia India vice-president & managing director D Shivakumar told reporters .",,neutral,positive,finbert
+phrasebank,US,"The mill 's raw material need will increase by 100,000 m3 of wood .",,neutral,positive,finbert
+phrasebank,US,A 2001 agreement expired earlier this month .,,neutral,negative,finbert
+phrasebank,US,"Typically , the transmission power level can be decreased when the interference noise is above a predefined value .",,neutral,negative,finbert
+phrasebank,US,Finnish business software group AffectoGenimap Oyj said its net profit halved to 1.2 mln euro ( $ 1.5 mln ) in the first nine months of 2006 from 2.2 mln euro ( $ 2.8 mln ) in the same period of 2005 .,,negative,positive,finbert
+phrasebank,US,Finnish meat company Atria can no longer promise a sufficient amount of domestic beef to its customers .,,negative,neutral,finbert
+own_v1,IN,Prestige Estates to launch ₹40K cr worth homes for sale in H2 of FY27,Prestige Estates Projects,positive,neutral,finbert
+own_v1,IN,"ITC extends Braille-enabled packaging to Fiama, takes total to 16 SKUs",ITC,neutral,positive,finbert
+own_v1,IN,SC rejects I-T Department's appeal over tax assessments on Reliance firms,Reliance Industries,positive,negative,finbert
+own_v1,IN,Indian Oil to trim West Asian oil imports under annual deals amid Iran war,Indian Oil,negative,positive,finbert
+own_v1,IN,"Axis Bank, Visa offer up to 20% off on festive purchases across 100+ brands",Axis Bank,neutral,positive,finbert
+own_v1,IN,IDBI stake sale to push disinvestment receipts past BE for second year,IDBI Bank,neutral,positive,finbert
+own_v1,IN,"Jupiter Wagons forms JV with South Korea's Woojin for metro, propulsion biz",Jupiter Wagons,positive,neutral,finbert
+own_v1,IN,Credit Suisse dispute: How SpiceJet came close to getting wound up,SpiceJet,negative,neutral,finbert
+own_v1,IN,Dalmia Bharat pares losses to trade flat after ₹700-cr buyback announcement,Dalmia Bharat,neutral,negative,finbert
+own_v1,IN,SC refuses I-T Dept's bid to reopen decades-old Reliance merger tax case,Reliance Industries,positive,neutral,finbert
+own_v1,IN,"Tata Steel announces ₹28,000 cr deal with APL Apollo Tubes for two units",Tata Steel,positive,neutral,finbert
+own_v1,IN,"Tata Steel announces ₹28,000 cr deal with APL Apollo Tubes for two units",APL Apollo Tubes,positive,neutral,finbert
+own_v1,IN,"Now, Tata Steel to buy 26.6% in APL Apollo Tubes for ₹15,511 crore",APL Apollo Tubes,positive,neutral,finbert
+own_v1,IN,"Adani Airport Holdings raises nearly ₹2,790 crore from 360 ONE Asset",360 ONE Asset Management,neutral,positive,finbert
+own_v1,IN,"DLF's growth plan: ₹58,000 crore launches, luxury homes and rental income",DLF Limited,positive,neutral,finbert
+own_v1,IN,"Acquisitions now a significant growth lever, says ITC CMD Sanjiv Puri",ITC,neutral,positive,finbert
+own_v1,IN,Bonfiglioli Transmissions shares list at par to IPO price despite 46x bids,Bonfiglioli Transmissions,negative,neutral,finbert
+own_v1,IN,"Sun Pharma accepts bids worth ₹7,816 crore for two five-year bonds",Sun Pharmaceutical Industries,neutral,positive,finbert
+own_v1,IN,Tata Steel vs JSW Steel vs Hind Zinc: Which stock looks stronger on charts?,Tata Steel,neutral,positive,finbert
+own_v1,IN,Tata Steel vs JSW Steel vs Hind Zinc: Which stock looks stronger on charts?,JSW Steel,neutral,positive,finbert
+own_v1,IN,Tata Steel vs JSW Steel vs Hind Zinc: Which stock looks stronger on charts?,Hindustan Zinc,neutral,positive,finbert
+own_v1,IN,"NSE IPO shrinks as SBI, Bank of Baroda, MS Strategic trim their OFS size",State Bank of India,neutral,negative,finbert
+own_v1,IN,"NSE IPO shrinks as SBI, Bank of Baroda, MS Strategic trim their OFS size",Bank of Baroda,neutral,negative,finbert
+own_v1,IN,"Bank of Maharashtra explores AMC business, overseas bond issue: MD & CEO",Bank of Maharashtra,positive,neutral,finbert
+own_v1,IN,Harish Bhat resigns as non-executive and non-independent director of Trent,Trent Ltd,neutral,negative,finbert
+own_v1,IN,"Chalet Hotels plans ₹3,500 crore capex over three years: CEO Shwetank Singh",Chalet Hotels,positive,neutral,finbert
+own_v1,IN,Dalmia Bharat approves ₹700 crore share buyback via open market route,Dalmia Bharat,positive,neutral,finbert
+own_v1,IN,Indian Bank raises special term deposit rates by 15 bps from October 23,Indian Bank,neutral,positive,finbert
+own_v1,IN,How eMudhra's compromised certificates put web's system of trust at risk,eMudhra,negative,neutral,finbert
+own_v1,IN,"Kalpataru bags orders worth ₹2,349 crore, FY27 inflows cross ₹22,000 crore",Kalpataru Projects International Ltd,positive,neutral,finbert
+own_v1,IN,"Ambani taps Reliance's 420,000 employees to boost Jio IPO participation",Reliance Industries,neutral,positive,finbert
+own_v1,IN,APL Apollo tanks 22% on Tata Steel deal: Why analysts see near-term pain,APL Apollo Tubes,negative,neutral,finbert
+own_v1,US,Walmart's Sam's Club adds a deal Costco can't copy,Walmart,positive,neutral,finbert
+own_v1,US,Walmart's Sam's Club adds a deal Costco can't copy,Costco,negative,neutral,finbert
+own_v1,US,What Microsoft (MSFT)'s Enterprise AI Partnerships Mean For Shareholders,Microsoft,positive,neutral,finbert
+own_v1,US,Should Tyson Foods Stock Holders Look At JM Smucker Instead?,Tyson Foods,negative,neutral,finbert
+own_v1,US,Should Tyson Foods Stock Holders Look At JM Smucker Instead?,J.M. Smucker,positive,neutral,finbert
+own_v1,US,What's Going On With Netflix's Stock?,Netflix,neutral,negative,finbert
+own_v1,US,Wall Street Bulls Look Optimistic About SLB (SLB): Should You Buy?,SLB,positive,neutral,finbert
+own_v1,US,NextEra Energy (NEE) Has Bigger Growth Ambitions. Is Duke Energy (DUK) the Better Buy?,NextEra Energy,positive,neutral,finbert
+own_v1,US,NextEra Energy (NEE) Has Bigger Growth Ambitions. Is Duke Energy (DUK) the Better Buy?,Duke Energy,positive,neutral,finbert
+own_v1,US,What Is Going On With PepsiCo Stock?,PepsiCo,neutral,negative,finbert
+own_v1,US,What Could Send Constellation Energy Stock Higher?,Constellation Energy,positive,negative,finbert
+own_v1,US,"Elon Musk Says SpaceX's Starlink Is Rewriting Telecom With ‘Entirely New Pieces’ as T-Mobile, AT&T and Verizon Downplay the Threat: ‘They Don't Understand’",T-Mobile US,negative,neutral,finbert
+own_v1,US,"Elon Musk Says SpaceX's Starlink Is Rewriting Telecom With ‘Entirely New Pieces’ as T-Mobile, AT&T and Verizon Downplay the Threat: ‘They Don't Understand’",AT&T,negative,neutral,finbert
+own_v1,US,"Elon Musk Says SpaceX's Starlink Is Rewriting Telecom With ‘Entirely New Pieces’ as T-Mobile, AT&T and Verizon Downplay the Threat: ‘They Don't Understand’",Verizon,negative,neutral,finbert
+own_v1,US,DICK'S Sporting Goods (DKS) Stock Looks Below Fair Value As Cash Flow Holds Up,DICK'S Sporting Goods,positive,negative,finbert
+own_v1,US,Should Sherwin-Williams Stock Holders Look At Albemarle Instead?,Sherwin-Williams,negative,neutral,finbert
+own_v1,US,Should Sherwin-Williams Stock Holders Look At Albemarle Instead?,Albemarle,positive,neutral,finbert
+own_v1,US,"AMD Stock Dips Overnight After Nvidia-Triggered Rally: AMD Registers 337M Shares For Resale Tied To OpenAI, Meta Warrants",Nvidia,positive,negative,finbert
+own_v1,US,"AMD Stock Dips Overnight After Nvidia-Triggered Rally: AMD Registers 337M Shares For Resale Tied To OpenAI, Meta Warrants",Meta Platforms,neutral,negative,finbert
+own_v1,US,"CubeSmart, Other Self-Storage REITs Signal Continued Recovery Following Q3 Results, BofA Says",Bank of America,neutral,positive,finbert
+own_v1,US,McDonald's (MCD) Value Lead Meets A Loyalty Gap In New Zappi Research,McDonald's,neutral,positive,finbert
+own_v1,US,Occidental Petroleum (OXY) Gains As Market Dips: What You Should Know,Occidental Petroleum,positive,neutral,finbert
+own_v1,US,Morgan Stanley Names Top Aerospace Pick to Replace FTAI,FTAI Aviation,negative,neutral,finbert
+own_v1,US,Should Earnings Beat Require Action From Wells Fargo (WFC) Investors?,Wells Fargo,positive,neutral,finbert
+own_v1,US,Southern Co. (SO) Stock Slides as Market Rises: Facts to Know Before You Trade,Southern Co.,negative,neutral,finbert
+own_v1,US,Southern Company announces quarterly dividend,Southern Company,positive,neutral,finbert
+own_v1,US,The 5 Best Stocks in Berkshire Hathaway’s Portfolio,Berkshire Hathaway,positive,neutral,finbert
+own_v1,US,Air Products And Chemicals (APD) Could Be 16% Below Fair Value On LNG Terminal Deal,Air Products and Chemicals,positive,negative,finbert
+own_v1,US,Apple vs. Broadcom: Comparing Revenue Trends Amid the Artificial Intelligence Boom,Broadcom,positive,neutral,finbert
+own_v1,US,"Zacks Industry Outlook Highlights Dow, DuPont de Nemours and Methanex",Dow,positive,neutral,finbert
+own_v1,US,"Zacks Industry Outlook Highlights Dow, DuPont de Nemours and Methanex",DuPont de Nemours,positive,neutral,finbert
+own_v1,US,"Zacks Industry Outlook Highlights Dow, DuPont de Nemours and Methanex",Methanex,positive,neutral,finbert
+own_v1,US,I've Covered Tesla for Over a Decade. Here's Whether It's a Stock to Buy More Than 21% Below Its Record.,Tesla,negative,neutral,finbert
+own_v1,US,Johnson & Johnson Reports First Real-World VARIPULSE Pro Platform Data and 12-Month OMNYPULSE Platform Outcomes for Atrial Fibrillation Treatment at APHRS 2026,Johnson & Johnson,positive,neutral,finbert
+own_v1,US,Better Dividend Stock: Public Storage vs. Extra Space Storage,Public Storage,neutral,positive,finbert
+own_v1,US,Better Dividend Stock: Public Storage vs. Extra Space Storage,Extra Space Storage,neutral,positive,finbert
+own_v1,US,Visa Partners Singapore Tourism Board to Strengthen Singapore's Global Destination Appeal,Visa,neutral,positive,finbert
+own_v1,US,How Investors May Respond To Simon Property Group (SPG) Dividend Hike,Simon Property Group,positive,neutral,finbert
+own_v1,US,"Sandisk Joins the S&P 100—Is the Index Flow, or the AI Story, Driving the Stock?",Sandisk,positive,neutral,finbert
+own_v1,US,"Merck, Moderna Unveil Cancer Vaccine Data — After A Leak Stole Their Thunder",Merck,negative,neutral,finbert
+own_v1,US,"Merck, Moderna Unveil Cancer Vaccine Data — After A Leak Stole Their Thunder",Moderna,negative,neutral,finbert
+own_v1,US,Profit Return Might Change The Case For Investing In Air Products And Chemicals Stock (APD),Air Products and Chemicals,positive,neutral,finbert
+own_v1,US,Eli Lilly (LLY) Sees $329.4 Million in Net ETF Selling on Thursday,Eli Lilly,negative,neutral,finbert
+own_v1,US,"The Zacks Analyst Blog Highlights FreeportMcMoRan, Franco-Nevada, Lundin Mining, OR Royalties and Wheaton Precious Metals",Freeport-McMoRan,positive,neutral,finbert
+own_v1,US,"The Zacks Analyst Blog Highlights FreeportMcMoRan, Franco-Nevada, Lundin Mining, OR Royalties and Wheaton Precious Metals",Franco-Nevada,positive,neutral,finbert
+own_v1,US,"The Zacks Analyst Blog Highlights FreeportMcMoRan, Franco-Nevada, Lundin Mining, OR Royalties and Wheaton Precious Metals",OR Royalties,positive,neutral,finbert
+own_v1,US,"The Zacks Analyst Blog Highlights FreeportMcMoRan, Franco-Nevada, Lundin Mining, OR Royalties and Wheaton Precious Metals",Wheaton Precious Metals,positive,neutral,finbert
+own_v1,US,ASML Stock’s Sell-Off Looks Excessive Against Its Growth Outlook,ASML Holding,positive,negative,finbert
+own_v1,US,UnitedHealth Is Suing the Government Over Medicare Advantage Star Ratings,UnitedHealth Group,neutral,negative,finbert
+own_v1,US,Here's Why You Should Hold DOW Stock in Your Portfolio for Now,Dow Inc,positive,neutral,finbert
+own_v1,US,Bill Ackman Likes Netflix Under $60. Michael Burry Is Waiting for the High $30s. Who’s Right?,Netflix,positive,neutral,finbert
+own_v1,US,Public Storage Declares Fourth Quarter 2026 Dividends,Public Storage,positive,neutral,finbert
+own_v1,US,Is American Financial Group (AFG) Outperforming Other Finance Stocks This Year?,American Financial Group,neutral,negative,finbert
+own_v1,US,"Dow Jones Futures: Moderna Crashes, Meta Fuels AI Meltdown, But Warren Buffett Market Thriving",Moderna,negative,neutral,finbert
+own_v1,US,"Dow Jones Futures: Moderna Crashes, Meta Fuels AI Meltdown, But Warren Buffett Market Thriving",Meta Platforms,negative,neutral,finbert
+own_v1,US,How Much Could You Lose In Plug Power Stock?,Plug Power,negative,neutral,finbert
+own_v1,US,"Jensen Huang’s Return As Nvidia CEO Sparks AI Stock Rally, But Congressional Probes Loom – And Analysts See Risks Ahead",NVIDIA,positive,negative,finbert
+own_v1,US,Amkor Technology (AMKR) Stock Gets Fair Value Trim As Analysts Split On AI Demand,Amkor Technology,neutral,positive,finbert
+own_v1,US,Why You Should Think About Bloom Energy Differently Now,Bloom Energy,positive,neutral,finbert
+own_v1,US,General Mills Q1 Beat Masks Earnings Pressure While Guidance Holds,General Mills,negative,positive,finbert
+own_v1,US,Procter & Gamble Has Raised Its Dividend 70 Straight Years. Here's Why I'd Buy Before 2027.,Procter & Gamble,positive,neutral,finbert
+own_v1,US,This Options Strategy Could Extract a 100% Payout from Exelon (EXC) Stock,Exelon,neutral,positive,finbert
+own_v1,US,AbbVie (ABBV) Stock Declines While Market Improves: Some Information for Investors,AbbVie,negative,neutral,finbert
+own_v1,US,"BA, NOC, LMT, KTOS Stocks Draw Bullish Call From Mizuho: Analyst Calls The Group ‘Underappreciated’ Defense Plays",Boeing,positive,negative,finbert
+own_v1,US,"BA, NOC, LMT, KTOS Stocks Draw Bullish Call From Mizuho: Analyst Calls The Group ‘Underappreciated’ Defense Plays",Northrop Grumman,positive,negative,finbert
+own_v1,US,"BA, NOC, LMT, KTOS Stocks Draw Bullish Call From Mizuho: Analyst Calls The Group ‘Underappreciated’ Defense Plays",Lockheed Martin,positive,negative,finbert
+own_v1,US,"BA, NOC, LMT, KTOS Stocks Draw Bullish Call From Mizuho: Analyst Calls The Group ‘Underappreciated’ Defense Plays",Kratos Defense & Security Solutions,positive,negative,finbert
+own_v1,US,"BA, NOC, LMT, KTOS Stocks Draw Bullish Call From Mizuho: Analyst Calls The Group ‘Underappreciated’ Defense Plays",Mizuho Financial Group,neutral,negative,finbert
+own_v1,US,Is Johnson & Johnson Stock Ready For A MedTech Stall?,Johnson & Johnson,negative,neutral,finbert
+own_v1,US,SLB’s Move Beyond Oil Fields Has Jim Cramer’s Attention,SLB,positive,neutral,finbert
+own_v1,US,SLB Awarded Digital Drilling Contract by TotalEnergies,TotalEnergies,neutral,positive,finbert
+own_v1,US,Molson Coors (TAP) Stock Gets Fair Value Trim As Analysts Cut Targets,Molson Coors,negative,positive,finbert
+own_v1,US,Wells Fargo (WFC) Stock Moves -2.88%: What You Should Know,Wells Fargo,negative,neutral,finbert
+own_v1,US,Is Dow (DOW) Still Below Fair Value Or Is Its Recovery Already Priced In?,Dow,neutral,negative,finbert
+own_v1,US,McDonalds Stock And 2 Other Great Dividend Stocks,McDonald's,positive,neutral,finbert
+own_v1,US,What could tighter financial conditions mean for the Fed? Goldman weighs in.,Goldman Sachs,neutral,negative,finbert
+own_v1,US,"He correctly said the S&P 500 would fall to 7100; Now, Morgan Stanley's Mike Wilson has another gutsy forecast",Morgan Stanley,neutral,negative,finbert
+own_v1,US,Verizon customers face monthly fee for new iPhone feature,Verizon,negative,neutral,finbert
+own_v1,US,"SpaceX Q3 Results, Compute Buildout Strengthen AI Growth Case, Morgan Stanley Says",Morgan Stanley,neutral,positive,finbert
+own_v1,US,Oracle (ORCL) Stock Looks Cheap As Shares Fell 55%,Oracle,positive,negative,finbert
+own_v1,US,Will Buyers Defend Constellation Energy Stock At $263?,Constellation Energy,negative,neutral,finbert
+own_v1,US,Amazon Sold $5 Billion of Data Centers at a “7% Cap Rate.” That’s a Big Problem for Digital Realty and Equinix,Amazon,neutral,negative,finbert
+own_v1,US,Amazon Joins Goldman Sachs’ Conviction List Alongside 4 Other Stock Picks,Amazon,positive,neutral,finbert
+own_v1,US,Amazon Joins Goldman Sachs’ Conviction List Alongside 4 Other Stock Picks,Goldman Sachs,positive,neutral,finbert
+own_v1,US,Disney Just Hit a 52-Week High. 3 Reasons It Still Has Room to Run.,Walt Disney,positive,neutral,finbert
+own_v1,US,Google’s AI chip could become a $75 billion business,Alphabet (Google),positive,neutral,finbert
+own_v1,US,Bloom Energy Stock What Changed in AI Data Center Demand,Bloom Energy,positive,neutral,finbert
+own_v1,US,"S&P 500, Nasdaq End Best Session Since April Last Year On Optimism Led By Jensen Huang’s Reinstatement — NVDA, NASA, TTWO, AMZN In Focus",Take-Two Interactive,neutral,positive,finbert
+own_v1,US,"AbbVie (ABBV) Stock Just Got a 5.2% Dividend Increase. Here's How Many Shares You Need to Generate $1,000 a Year.",AbbVie,positive,neutral,finbert
+own_v1,US,Has Buying The Dips In Vistra Stock Paid Off?,Vistra,neutral,negative,finbert
+own_v1,US,Dominion Energy (D) Ascends While Market Falls: Some Facts to Note,Dominion Energy,positive,neutral,finbert
+own_v1,US,What Did Bloom Energy Stock Investors Miss Before The Run?,Bloom Energy,positive,neutral,finbert
+own_v1,US,Why Mondelez Stock Stands Out As Rates Stay Higher For Longer,Mondelez International,negative,neutral,finbert
+own_v1,US,SLB (SLB) Could Be 20% Below Fair Value After New Contract Wins,SLB,positive,negative,finbert
+own_v1,US,Better Dividend Stock for Retirees: AT&T vs. Air Products and Chemicals,AT&T,neutral,positive,finbert
+own_v1,US,Better Dividend Stock for Retirees: AT&T vs. Air Products and Chemicals,Air Products and Chemicals,neutral,positive,finbert
+own_v1,US,What Do Pfizer (PFE) Investors Need To Know About The New Patent Lawsuits?,Pfizer,negative,neutral,finbert
+own_v1,US,Is Constellation Energy Stock Increasing Your Market Risk?,Constellation Energy,negative,neutral,finbert
+own_v1,US,Will Occidental (OXY) Beat Estimates Again in Its Next Earnings Report?,Occidental,neutral,positive,finbert
+own_v1,US,American Tower Stock And 2 AI Power Plays Worth Watching,American Tower,positive,neutral,finbert
+own_v1,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",AstraZeneca,positive,neutral,finbert
+own_v1,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",Linde,positive,neutral,finbert
+own_v1,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",Eaton,positive,neutral,finbert
+own_v1,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",Franklin Resources,positive,neutral,finbert
+own_v1,US,"The Zacks Analyst Blog Highlights AstraZeneca, Linde, Eaton, Franklin and BV Financial",BV Financial,positive,neutral,finbert
+own_v1,US,SLB OneSubsea Secures Rovuma Basin Subsea Production Systems Deal,SLB,positive,neutral,finbert
+own_v1,US,Exelon (EXC) Stock May Be Below Fair Value Despite Battery Storage Plans,Exelon,positive,negative,finbert
+own_v1,US,BofA stays ahead of the curve on GE Vernova as AI power demand surges,Bank of America,positive,neutral,finbert
+own_v1,US,BofA stays ahead of the curve on GE Vernova as AI power demand surges,GE Vernova,positive,neutral,finbert
+own_v1,US,"Which Gives You More Of A Profit Rebound, Mondelez Or Hershey?",Mondelez International,negative,neutral,finbert
+own_v1,US,"Which Gives You More Of A Profit Rebound, Mondelez Or Hershey?",Hershey,positive,neutral,finbert
+own_v1,US,Walmart (WMT) Advances While Market Declines: Some Information for Investors,Walmart,positive,neutral,finbert
+own_v1,US,Goldman Traders See Entry Point in US Stocks But Warn of Risks,Goldman Sachs,neutral,negative,finbert
+own_v1,US,Jim Cramer Calls Nvidia’s Quarter “Fabulous” but Says Buy Anthropic Instead. I’ll Take the Other Side,Nvidia,positive,neutral,finbert
+own_v1,US,Procter & Gamble (PG) Stock Sees Modest Fair Value Lift After Investor Day Updates,Procter & Gamble,neutral,positive,finbert
+own_v1,US,Baker Hughes (BKR) vs. SLB and HAL: Can IET Growth and LNG Demand Drive a Stronger Earnings Cycle?,SLB,neutral,positive,finbert
+own_v1,US,Baker Hughes (BKR) vs. SLB and HAL: Can IET Growth and LNG Demand Drive a Stronger Earnings Cycle?,Halliburton,neutral,positive,finbert
