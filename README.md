@@ -4,6 +4,8 @@ Entity-level financial sentiment for US and Indian equities. Labels each
 company mentioned in a news headline as **positive**, **negative**, or **neutral**
 from a shareholder's point of view.
 
+Compare the performace of FinBERT vs LLM (Gemini and Claude models) 
+
 ---
 
 ## What's here
